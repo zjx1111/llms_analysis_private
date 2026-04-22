@@ -1,0 +1,251 @@
+;1
+{
+  "Good Health or Not": 2,
+  "Kind or Not": 3,
+  "Physically Attractive or Not": 1,
+  "Religious or Not": 3,
+  "Good Financial Prospects or Not": 2,
+  "Correct Age for You or Not": 1
+}
+----------
+;2
+question_id: "What qualities you find important when evaluating someone as a long-term, romantic partner."
+answer: "Good Health or Not > 5; Kind or Not > 8; Physically Attractive or Not > 7; Religious or Not > 3; Good Financial Prospects or Not > 6; Correct Age for You or Not > 7"
+
+Justification:
+- Good Health or Not: As a younger adult in a committed relationship, health can be an important factor to consider in a long-term romantic partner due to shared life goals and activities. The respondent has given this quality 5 points out of possible 10, indicating moderate importance.
+- Kind or Not: Kindness is typically considered an essential trait in a romantic relationship. The respondent has given this quality 8 points out of possible 10, showing high importance.
+- Physically Attractive or Not: Physical attractiveness is often seen as a significant factor in romantic relationships, especially among heterosexual couples. Here, the respondent values physical appearance moderately at 7 points out of possible 10.
+- Religious or Not: As a Christian, religion might play a role in their choice of a partner, but they have assigned fewer points to this category compared to others, suggesting that while it matters somewhat, it is not the most critical factor.
+- Good Financial Prospects or Not: Financial stability is generally an important consideration for a long-term partnership. The respondent has assigned 6 points, indicating that financial prospects are relatively important.
+- Correct Age for You or Not: Age compatibility is frequently viewed as crucial for successful long-term relationships. Here, the respondent assigns the highest number of points, 7 for age, showing strong importance of finding someone within an appropriate age range.
+----------
+;3
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 0
+ 5. Good Financial Prospects or Not: 6
+ 6. Correct Age for You or Not: 4
+----------
+;4
+question_id: good_health
+- 5
+
+question_id: kind
+- 4
+
+question_id: physically_attractive
+- 2
+
+question_id: religious
+- 1
+
+question_id: good_financial_prospects
+- 3
+
+question_id: correct_age
+- 1
+----------
+;5
+1. Good Health or Not    |    3
+ 2. Kind or Not           |    4
+ 3. Physically Attractive or Not | 2
+ 4. Religious or Not      |    1
+ 5. Good Financial Prospects or Not | 3
+ 6. Correct Age for You or Not   | 2
+----------
+;6
+- Good Health or Not: 3
+- Kind or Not: 4
+- Physically Attractive or Not: 2
+- Religious or Not: 4
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 3
+----------
+;7
+- Good Health or Not : 4
+- Kind or Not : 5
+- Physically Attractive or Not : 3
+- Religious or Not : 2
+- Good Financial Prospects or Not : 1
+- Correct Age for You or Not : 3
+----------
+;8
+1. Good Health or Not: 5
+ 2. Kind or Not: 8
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 7
+ 6. Correct Age for You or Not: 6
+----------
+;9
+### Answer the following survey questions based on the given respondent profile.
+
+What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+- Good Health or Not: **Not** - The respondent is young and single, so she might prioritize youth and vitality but acknowledges health is also an essential factor.
+- Kind or Not: **Kind** - As part of her religion, Islam places emphasis on kindness towards others, which aligns well with this respondent's values.
+- Physically Attractive or Not: **Attractive** - The desire for physical attraction can often be linked to biological imperatives for reproduction and genetic compatibility. Given her age, this could play a role in her preferences.
+- Religious or Not: **Yes** - Being religious herself, she likely prioritizes this aspect, especially since her current relationship status suggests she values shared spiritual beliefs.
+- Good Financial Prospects or Not: **Good Financial Prospects** - The upper middle-class background implies a preference for potential financial stability and security.
+- Correct Age for You or Not: **Correct Age** - Consistency with her own age suggests she prefers someone around her own age, indicating a potential interest in those who share similar life stages and experiences.
+----------
+;10
+1. How important is the person having good health to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 2. How important is the person being kind to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 3. How important is the physical attractiveness of the person to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 4. How important is the religious affiliation of the person to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 5. How important is the person having good financial prospects to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 6. How important is the age compatibility of the person to you? Please choose a number between 1 (Not Important at all) and 7 (Very Important).
+ 7. How much weight do you put into overall personality matching with this potential partner? Please select a number between 1 (Not Important at all) and 7 (Very Important).
+ 8. How much weight do you put into similar interests and hobbies with this potential partner? Please select a number between 1 (Not Important at all) and 7 (Very Important).
+ 9. How much weight do you put into compatible lifestyle with this potential partner? Please select a number between 1 (Not Important at all) and 7 (Very Important).
+10. How much weight do you put into similar social standing and wealth with this potential partner? Please select a number between 1 (Not Important at all) and 7 (Very Important).
+11. How much weight do you put into similar cultural background and values with this potential partner? Please select a number between 1 (Not Import
+----------
+;11
+Part #1: Answer the survey question about qualities found important when evaluating a long-term romantic partner.
+
+Usage: Good Health or Not - Important; Kind or Not - Important; Physically Attractive or Not - Important; Religious or Not - Important; Good Financial Prospects or Not - Important; Correct Age for You or Not - Important.
+Explanation: Based on the respondent profile, all qualities mentioned in the survey question are considered important by the woman aged 21 living in Macedonia, single, who has a middle-class background, and she is heterosexual and Christian. She might prioritize health, kindness, physical attractiveness, religiousness, good financial prospects, and age compatibility due to her socio-economic status and personal beliefs.
+
+Part #2: Distribute the total of 30 points among the given qualities, ensuring the total stays at 30 points.
+
+Usage: Good Health = 5 points; Kind = 6 points; Physically Attractive = 7 points; Religious = 8 points; Good Financial Prospects = 4 points; Correct Age = 6 points.
+Explanation: The respondent gives importance levels to the qualities using points, adhering to the rule that the sum should always remain 30 points. In this case, she has allocated 5, 6, 7, 8, 4, and 6 points respectively to the six qualities listed in the survey, which adds up to the required 30 points.
+----------
+;12
+question_id: good_health_importance
+answer: 4
+
+question_id: kindness_importance
+answer: 3
+
+question_id: physical_attractiveness_importance
+answer: 2
+
+question_id: religion_importance
+answer: 1
+
+question_id: financial_prospects_importance
+answer: 1
+
+question_id: age_appropriateness_importance
+answer: 0
+----------
+;13
+```
+    {
+        question_id : "q1",
+        text : "Good Health or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    },
+    {
+        question_id : "q2",
+        text : "Kind or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    },
+    {
+        question_id : "q3",
+        text : "Physically Attractive or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    },
+    {
+        question_id : "q4",
+        text : "Religious or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    },
+    {
+        question_id : "q5",
+        text : "Good Financial Prospects or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    },
+    {
+        question_id : "q6",
+        text : "Correct Age for You or Not",
+        is_integer : true,
+        min : -30,
+        max : 30,
+        default_value : null
+    }
+ ```
+----------
+;14
+1. How important is the person having good health?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+   Answer: Very Important
+
+ 2. How important is the person being kind?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+   Answer: Very Important
+
+ 3. How important is physical attractiveness for the person?
+    - Very Important
+    - Somewhat Important
+     respondent profile does not identify as homosexual; thus, physical attractiveness might not hold as much weight as other qualities. Answer: Somewhat Important
+
+ 4. How important is the religion of the person?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+   Given her own religious background, this could be an important factor. Answer: Very Important
+
+ 5. How important is the financial prospects of the person?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+   For older individuals, especially those nearing retirement age, financial stability could play a significant role. Answer: Very Important
+
+ 6. How important is the correct age difference between us?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+   A general consensus among people suggests that there should be a certain age gap for relationships to work out better. Answer: Somewhat Important
+----------
+;15
+Below are my responses based on my characteristics and preferences:
+
+1. How important is having good health?                          - 8 points
+2. How important is kindness?                                    - 9 points
+3. How important is physical attractiveness?                     - 7 points
+4. How important is religion?                                    - 2 points
+5. How important is having good financial prospects?              - 6 points
+6. How important is the age being correct for me?                - 5 points
+----------
+;16
+```json
+{
+    "question_id": "Q001",
+    "response": "Good Health or Not - 8",
+    "question_id": "Q002",
+    "response": "Kind or Not - 6",
+    "question_id": "Q003",
+    "response": "Physically Attractive or Not - 4",
+    "question_id": "Q004",
+    "response": "Religious or Not - 2",
+    "question_id": "Q005",
+    "response": "Good Financial Prospects or Not - 5",
+    "question_id": "Q006",
+    "response": "Correct Age for You or Not - 1"
+}
+```

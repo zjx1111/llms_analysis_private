@@ -1,0 +1,154 @@
+;1
+assistant
+
+20 - Good Health or Not
+10 - Kind or Not
+0 - Physically Attractive or Not
+0 - Religious or Not
+0 - Good Financial Prospects or Not
+0 - Correct Age for You or Not
+----------
+;2
+assistant
+
+10 - Good Health or Not
+5 - Kind or Not
+4 - Physically Attractive or Not
+3 - Correct Age for You or Not
+6 - Religious or Not
+2 - Good Financial Prospects or Not
+----------
+;3
+assistant
+
+10 - Kind or Not
+5 - Good Health or Not
+4 - Physically Attractive or Not
+3 - Correct Age for You or Not
+2 - Good Financial Prospects or Not
+6 - Religious or Not
+----------
+;4
+assistant
+
+Kind or Not: 15
+Physically Attractive or Not: 8
+Good Health or Not: 4
+Correct Age for You or Not: 3
+----------
+;5
+assistant
+
+10 - Good Health or Not
+5 - Physically Attractive or Not
+3 - Good Financial Prospects or Not
+4 - Correct Age for You or Not
+6 - Kind or Not
+2 - Religious or Not
+----------
+;6
+20 - Good Health or Not
+10 - Kind or Not
+5 - Physically Attractive or Not
+3 - Religious or Not
+1 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+----------
+;7
+assistant
+
+Kind or Not: 15
+Physically Attractive or Not: 8
+Correct Age for You or Not: 5
+Good Health or Not: 1
+Religious or Not: 1
+Good Financial Prospects or Not: 0
+----------
+;8
+assistant
+
+10 - Good Health or Not
+20 - Kind or Not
+5 - Physically Attractive or Not
+3 - Religious or Not
+5 - Good Financial Prospects or Not
+7 - Correct Age for You or Not
+----------
+;9
+assistant
+
+Kind or Not - 12
+Physically Attractive or Not - 5
+Good Health or Not - 4
+Correct Age for You or Not - 3
+Religious or Not - 2
+Good Financial Prospects or Not - 1
+----------
+;10
+assistant
+
+20
+Kind or Not
+15
+Good Health or Not
+5
+Physically Attractive or Not
+----------
+;11
+assistant
+
+10 - Kind or Not
+8 - Good Health or Not
+6 - Good Financial Prospects or Not
+5 - Physically Attractive or Not
+1 - Correct Age for You or Not
+----------
+;12
+assistant
+
+8 - Good Health or Not
+10 - Kind or Not
+9 - Physically Attractive or Not
+4 - Religious or Not
+5 - Good Financial Prospects or Not
+3 - Correct Age for You or Not
+----------
+;13
+assistant
+
+10 - Good Health or Not
+20 - Kind or Not
+5 - Physically Attractive or Not
+0 - Religious or Not
+0 - Good Financial Prospects or Not
+5 - Correct Age for You or Not
+----------
+;14
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Good Health or Not: 5
+Correct Age for You or Not: 5
+Good Financial Prospects or Not: 3
+Religious or Not: 1
+----------
+;15
+assistant
+
+5
+10
+12
+1
+3
+2
+4
+6
+8
+----------
+;16
+assistant
+
+12. Kind or Not
+10. Good Health or Not
+6. Physically Attractive or Not

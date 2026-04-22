@@ -1,0 +1,137 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 2
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;2
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5
+----------
+;3
+}
+Good Health or Not: 8
+Kind or Not: 7
+Physically Attractive or Not: 6
+Religious or Not: 2
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 3
+----------
+;4
+Good Health or Not: 8
+Kind or Not: 7
+Correct Age for You or Not: 6
+Religious or Not: 4
+Good Financial Prospects or Not: 5
+----------
+;5
+5
+ 20
+ 3
+ 8
+ 4
+ 4 
+
+Explanation:
+- Good Health: 5 - Being healthy is generally considered an important factor in a long-term relationship.
+- Kind: 20 - Kindness is a highly valued trait in a partner.
+- Physically Attractive: 3 - Physical attractiveness can contribute to overall happiness but isn't as crucial as other traits like kindness.
+- Religious: 8 - For someone from a religious background, shared values can be important.
+- Good Financial Prospects: 4 - While financial stability is important, it might not be the top priority compared to health and kindness.
+- Correct Age: 4 - Having a partner around the right age can be important but is not as critical as being kind and healthy.
+----------
+;6
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;7
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;8
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 5
+----------
+;9
+}
+Good Health or Not: 6
+Kind or Not: 8
+Physically Attractive or Not: 4
+Religious or Not: 5
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 2
+----------
+;10
+}
+Good Health or Not: 7
+Kind or Not: 8
+Physically Attractive or Not: 4
+Religious or Not: 5
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 4
+----------
+;11
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 2
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 4
+----------
+;12
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 1
+----------
+;13
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;14
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 1
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 4
+----------
+;15
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;16
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5

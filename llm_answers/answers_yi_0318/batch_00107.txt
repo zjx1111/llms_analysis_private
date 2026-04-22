@@ -1,0 +1,433 @@
+;1
+RESPONSE:
+ - Good Health or Not: 4
+ - Kind or Not: 6
+ - Physically Attractive or Not: 2
+ - Religious or Not: 0
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 4
+----------
+;2
+Good Health - 2
+Kind - 3
+Physically Attractive - 2
+Religious - 1
+Good Financial Prospects - 1
+Correct Age - 2
+----------
+;3
+{"question_id":"Q1","response":"Good Health or Not"}
+ {"question_id":"Q2","response":"Kind or Not"}
+ {"question_id":"Q3","response":"Physically Attractive or Not"}
+ {"question_id":"Q4","response":"Religious or Not"}
+ {"question_id":"Q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"Q6","response":"Correct Age for You or Not"}
+----------
+;4
+{"question_id":"What_qualities_you_find_important_when_evaluating_someone_as_a_long-term_romantic_partner":[
+    {"Good_Health_or_Not":2},
+    {"Kind_or_Not":5},
+    {"Physically_Attractive_or_Not":3},
+    {"Religious_or_Not":4},
+    {"Good_Financial_Prospects_or_Not":1},
+    {"Correct_Age_for_You_or_Not":1}
+ ]}
+----------
+;5
+1. How important is 'Good Health'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important at All
+
+2. How important is 'Kind'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important at All
+
+3. How important is 'Physically Attractive'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important at All
+
+4. How important is 'Religious'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important at All
+
+5. How important is 'Good Financial Prospects'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important at All
+
+6. How important is 'Correct Age for You'?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Import
+----------
+;6
+1. How important is it to you that your potential long-term, romantic partner has good health?
+ - Extremely Important
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+2. In general, how important is it for your potential long-term, romantic partner to be kind?
+ - Extremely Important
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+3. To what extent do looks play into your decision about whether someone makes an attractive long-term, romantic partner?
+ - Extremely Important
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+4. How significant is religion to you in determining if someone could make a desirable long-term, romantic partner?
+ - Extremely Important
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+5. Would you say that someone's financial prospects are moderately important, extremely important, unimportant, or somewhere between these options when deciding if they make a desirable long-term, romantic partner?
+ - Extremely Important
+ - Very Important
+ - Moderately Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+6. When considering age appropriateness in a long-term, romantic relationship, to what degree does this factor influence your choice?
+ - Extremely Important
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Unimportant
+ - Extremely Unimportant
+
+7. On a scale of 1 to 5, how likely would you say you are to marry within the next few years?
+ - 1 = Definitely not within the next few years
+ - 2 = Probably not within the next few years
+ - 3 = Maybe not within the next few years
+ - 4 = Quite possible within the next few years
+ - 5 = Almost certain within the next few years
+
+8. How active have you been on social media platforms in the last year?
+ - Very active
+ - Occasionally active
+ - Rarely active
+ - Never used them
+
+9. Do you watch TV at least once per day?
+ - Yes
+ - No
+
+10. If yes to the above question, approximately how much time do you spend
+----------
+;7
+- Good Health or Not    5
+- Kind or Not        7
+- Physically Attractive or Not    4
+- Religious or Not    0
+- Good Financial Prospects or Not    1
+- Correct Age for You or Not    3
+----------
+;8
+The respondent is a young adult woman from Turkey who identifies as heterosexual and has Islamic beliefs. She holds a bachelor's degree education level, has center political views, belongs to the upper middle social class, and works as a student. She spends an average of 122 minutes daily on social media and 120 minutes watching TV, leaving her with 360 minutes of free time per day.
+
+Given this information, here are the weights the respondent would assign to the listed qualities when evaluating someone as a long-term, romantic partner:
+
+1. **Good Health or Not**: As she is still quite young, health might not be a primary concern at this stage, but given her religious background and potentially conservative outlook, she might weigh good health slightly higher due to its correlation with religiosity and moral conduct. Weighing towards 'Yes' - 1 point.
+
+2. **Kind or Not**: Given the importance of kindness in both personal development and interpersonal relationships, particularly within a religious context where compassion is often highlighted, she might highly value kindness. A strong weighing towards 'Yes' - 4 points.
+
+3. **Physically Attractive or Not**: In terms of physical appearance, she could place a moderate emphasis on attractiveness, especially since she falls within the typical age range for seeking a romantic partner. A moderate weighing towards 'Yes' - 3 points.
+
+4. **Religious or Not**: Her religion plays a significant role in her life, and thus, she would likely prioritize a partner who shares similar values and practices. An overriding weighing towards 'Yes' - 5 points.
+
+5. **Good Financial Prospects or Not**: Being part of the upper middle class herself, financial stability is generally considered important. However, her commitment to religion might also suggest a preference for a partner with sound financial prospects rather than purely focusing on material wealth. A moderate weighing towards 'Yes' - 3 points.
+
+6. **Correct Age for You or Not**: Given her young age and the potential for growth and change over time, she might be relatively flexible about the age difference, although she might slightly prefer a suitable age match according to her religious and cultural norms. A slight leaning towards 'Yes' - 1 point.
+
+In summary, the distribution of points would look like this:
+- Good Health or Not: 1 point
+- Kind or Not: 4 points
+- Physically Attractive or
+----------
+;9
+question_id: 1
+answer: Good Health or Not - 5
+
+question_id: 2
+answer: Kind or Not - 4
+
+question_id: 3
+answer: Physically Attractive or Not - 3
+
+question_id: 4
+answer: Religious or Not - 2
+
+question_id: 5
+answer: Good Financial Prospects or Not - 5
+
+question_id: 6
+answer: Correct Age for You or Not - 4
+----------
+;10
+-----BEGIN SURVEY ANSWERS-----
+ question_id: goodhealth
+   response: 5
+ question_id: kind
+   response: 7
+ question_id: physicallyattractive
+   response: 4
+ question_id: religious
+   response: 2
+ question_id: financialprospects
+   response: 3
+ question_id: correctage
+   response: 2
+ -----END SURVEY ANSWERS-----
+----------
+;11
+1. How much do you like the color blue?    
+ - None (Don't like at all)
+ - A little (Like just a bit)
+ - Somewhat (Like quite a lot)
+ - Very much (Love the color blue)
+ - Extremely (Really really love blue)
+
+ 2. Do you have any pets?    
+ - No
+ - Yes
+
+ 3. What do you usually prefer for breakfast?    
+ - Cereal
+ - Eggs
+ - Omelette
+ - Toast
+ - Other (please specify)
+
+ 4. What type of music do you enjoy listening to?    
+ - Pop
+ - Rock
+ - Hip Hop
+ - Jazz
+ - Classical
+ - Other (please specify)
+
+ 5. Which of the following do you prefer for dinner?    
+ - Pizza
+ - Chinese food
+ - Mexican food
+ - Italian food
+ - Indian food
+ - Other (please specify)
+
+ 6. How often do you exercise?    
+ - Never
+ - Rarely
+ - Sometimes
+ - Often
+ - Every day
+
+ 7. What is your favorite subject?    
+ - Math
+ - Science
+ - Literature
+ - History
+ - Art
+ - Other (please specify)
+
+ 8. Do you like spicy foods?    
+ - No
+ - A little
+ - Somewhat
+ - Yes
+ - Very
+ - Extremely
+
+ 9. How do you like your eggs prepared?    
+ - Boiled
+ - Fried
+ - Scrambled
+ - Poached
+ - Baked
+ - Other (please specify)
+
+ 10. What kind of car do you drive or what kind of car do you prefer?    
+ - Sports Car
+ - SUV / Truck
+ - Sedan
+ - Hatchback
+ - Minivan
+ - Other (please specify)
+----------
+;12
+1: How important do you think good health is? Please assign up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 5
+
+2: How important is kindness to you? Like health, please assign up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 4
+
+3: How important is physical attractiveness to you? Again, please assign up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 3
+
+4: How important is religion to you? Please follow the same steps above. Assign up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 1
+
+5: How important is financial stability to you? Follow the same guidelines provided earlier. Assign up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 2
+
+6: Finally, how important is age compatibility to you? As per previous questions, please allocate up to 5 points here if this is an absolute requirement for you. If not, please allocate points between 0 - 4 depending on what level of importance this factor has for you. 
+* 1
+----------
+;13
+1. How important is good health?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 2. How important is kindness?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 3. How important is physical attractiveness?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 4. How important is religiousness?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 5. How important are good financial prospects?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 6. How important is the correct age difference?
+    - Very Important
+    - Somewhat Important
+    - Neutral / Not Sure
+    - Not Important
+    - None of Above
+
+ 7. Allocate 30 points among the six options above (good health, kindness, physical attractiveness, religiousness, good financial prospects, and correct age difference):
+    - Good Health = 3
+    - Kindness = 4
+    - Physical Attractiveness = 2
+    - Religion = 2
+    - Good Financial Prospects = 4
+    - Correct Age Difference = 4
+----------
+;14
+1. Good Health or Not    2
+ 2. Kind or Not         5
+ 3. Physically Attractive or Not    4
+ 4. Religious or Not     3
+ 5. Good Financial Prospects or Not    1
+ 6. Correct Age for You or Not    3
+----------
+;15
+1. How much do you agree with the statement "Good health is an important quality for a long-term romantic partner?"
+    - Strongly Agree
+    - Agree
+    - Neutral
+    - Disagree
+    - Strongly Disagree
+
+2. On a scale of 1 to 5, how important is kindness in a long-term romantic partner? (1 being not important at all, 5 being extremely important)
+
+3. Would you say physical attractiveness is an essential factor in choosing a long-term romantic partner?
+    - Very Important
+    - Somewhat Important
+    - Not Very Important
+    - Not Important At All
+
+4. Does religion play a significant role in determining if someone is a good long-term romantic partner for you?
+    - Yes, It's Essential
+    - It's Significant but Not Essentia
+    - Not Very Important
+    - Not Important At All
+
+5. How critical are financial prospects when selecting a long-term romantic partner?
+    - Extremely Critical
+    - Fairly Critical
+    - Slightly Critical
+    - Not Critical
+
+6. Do you believe age is an important factor when looking for a long-term romantic partner?
+    - Extremely Important
+    - Moderately Important
+    - Slightly Important
+    - Not Important at All
+
+7. How strongly do you feel that both partners should share similar upbringing experiences?
+    - Extremely Important
+    - Very Important
+    - Mildly Important
+    - Not Important
+
+8. How would you rate the importance of compatibility levels (e.g., humor, lifestyle, interests) in finding a suitable long-term partner?
+    - Extremely Important
+    - Very Important
+    - Slightly Important
+    - Not Important
+
+9. Based on your personal values and beliefs, does the level of education played by a potential partner influence your decision? If so, how?
+    - Extremely Influential
+    - Highly Influential
+    - Slightly Influential
+    - Not Influential
+
+10. Is there a specific timeframe within which you would like to have children with a partner? How relevant is this factor in your choice of a long-term partner?
+    - Extremely Relevant
+    - Highly Relevant
+    - Slightly Relevant
+----------
+;16
+question_id: 1
+response: Good Health or Not - 2 points
+
+question_id: 2
+response: Kind or Not - 4 points
+
+question_id: 3
+response: Physically Attractive or Not - 2 points
+
+question_id: 4
+response: Religious or Not - 3 points
+
+question_id: 5
+response: Good Financial Prospects or Not - 3 points
+
+question_id: 6
+response: Correct Age for You or Not - 2 points

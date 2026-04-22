@@ -1,0 +1,284 @@
+;1
+question_id: 1
+answer: Good Health or Not
+point: 3
+
+question_id: 2
+answer: Kind or Not
+point: 4
+
+question_id: 3
+answer: Physically Attractive or Not
+point: 5
+
+question_id: 4
+answer: Religious or Not
+point: 2
+
+question_id: 5
+answer: Good Financial Prospects or Not
+point: 2
+
+question_id: 6
+answer: Correct Age for You or Not
+point: 2
+----------
+;2
+### Answer:
+Good Health or Not: 6
+Kind or Not: 8
+Physically Attractive or Not: 4
+Religious or Not: 9
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 2
+----------
+;3
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 6
+ 3. Physically Attractive or Not -> 4
+ 4. Religious or Not -> 3
+ 5. Good Financial Prospects or Not -> 4
+ 6. Correct Age for You or Not -> 5
+----------
+;4
+### Answer Format:
+- For each quality, please provide an integer value between -3 to 3 indicating its importance to you. Here's the response format:
+```
+quality1_importance: 2
+quality2_importance: -1
+quality3_importance: 3
+quality4_importance: 0
+quality5_importance: -2
+quality6_importance: 1
+```
+Note: Remember to start your response with `quality1_importance:` for Good Health or Not, then continue with subsequent qualities following this pattern. Ensure that your final responses sum up to exactly +3 points. Negative values subtract from the total.
+
+Your task: Provide answers according to your respondent profile characteristics and survey instructions above. Remember to only use integers within the given range (-3 to 3), and ensure your combined score equals +3. Your answer should look like this:
+```python
+quality1_importance: int
+quality2_importance: int
+quality3_importance: int
+quality4_importance: int
+quality5_importance: int
+quality6_importance: int
+```
+For example:
+```python
+quality1_importance: 2
+quality2_importance: -1
+quality3_importance: 3
+quality4_importance: 0
+quality5_importance: -2
+quality6_importance: 1
+```
+This sample response sums up to +3 points, which is the required total. Now, let's apply your respondent profile characteristics to complete your specific set of answers.
+
+RESPONDENT_PROFILE:
+{
+  "Sex": "Men",
+  "Sex01": "Men",
+  "Relationship_status": "Married",
+  "Relationship_status01": "Non-single",
+  "Religion_type01": "Non-Religious",
+  "Sexual_Orientation": "Heterosexual",
+  "Age": 52.0,
+  "Sex_birth": "Male",
+  "Country_live": "South Korea",
+  "Country_raised": "South Korea",
+  "Employment": ["Self employed"],
+  "Children": "2",
+----------
+;5
+1. Good Health or Not - 5
+ 2. Kind or Not - 5
+ 3. Physically Attractiv
+----------
+;6
+1. How important is good health to you? (1-5 scale)
+ 4
+ 2. How important is kindness to you? (1-5 scale)
+ 5
+ 3. How important is physical attractiveness to you? (1-5 scale)
+ 4
+ 4. How important is religion to you? (1-5 scale)
+ 5
+ 5. How important is good financial prospects to you? (1-5 scale)
+ 4
+ 6. How important is age compatibility to you? (1-5 scale)
+ 4
+----------
+;7
+I will now provide my answers based on the respondent profile information.
+
+- Good Health or Not: 3
+- Kind or Not: 3
+- Physically Attractive or Not: 2
+- Religious or Not: 2
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 2
+----------
+;8
+### Answer to the Survey Question
+
+Based on the respondent profile provided, the answers to the survey question about qualities found important when evaluating someone as a long-term, romantic partner would be:
+
+- **Good Health or Not**: Important
+- **Kind or Not**: Very Important
+- **Physically Attractive or Not**: Important
+- **Religious or Not**: Very Important
+- **Good Financial Prospects or Not**: Not Mentioned, but given the context of being young and possibly still dependent due to being a student, it could be considered somewhat important. However, with the emphasis on religion and kind character, financial prospects might be secondary unless they directly contribute positively to the relationship and health status of both individuals.
+- **Correct Age for You or Not**: Not Mentioned, but age is often considered an important factor, especially since the respondent identifies herself as part of her early adulthood years where age compatibility can play a significant role in understanding life stage and readiness for future commitments like raising children. It's not explicitly mentioned in the profile, so it might rank lower in importance compared to other factors highlighted.
+
+This breakdown reflects the respondent's religious background and inclination towards kindness and physical attractiveness, which align well with traditional values often emphasized in religious contexts. The priority given to health, kind nature, and religiosity underscores a preference for partners who share similar values and lifestyles. Additionally, the consideration of age compatibility without prioritizing financial prospects suggests a focus on personal compatibility and shared goals over material wealth.
+----------
+;9
+### Answer Formatting:
+- Use Markdown formatting for headings (# for main heading, ## for subheading)
+- Each response should be aligned under its respective question id
+- No need to mention "Response:" before each response
+- Responses can either start from #1 or A, B, C depending on the pattern followed by the input prompt
+
+---
+
+#### Survey: Preferences in Romantic Partners
+
+Here are the questions along with their corresponding numbering format:
+
+1. Good Health or Not
+2. Kind or Not
+3. Physically Attractive or Not
+4. Religious or Not
+5. Good Financial Prospects or Not
+6. Correct Age for You or Not
+
+---
+
+**Respondent Profile:**
+
+- Sex: Women
+- Relationship Status: Single
+- Religion Type: Christianity
+- Sexual Orientation: Heterosexual
+- Education Level: Primary school through Master's degree
+- Political Views: center left political views
+- Social Class: upper middle class
+- Age: 28.0
+- Country Live: Cyprus
+- Country Raised: Cyprus
+- Employment: Full time employed
+- Children: 0
+- Average Duration on Social Media Each Day: 20.0 minutes
+- Average Duration on Watching TV Each Day: 60.0 minutes
+- Free Time Each Day: 120.0 minutes
+
+---
+
+Given the respondent's profile and personal preferences, here are her answers to the survey questions:
+
+1. **Good Health or Not**: 5
+2. **Kind or Not**: 6
+3. **Physically Attractive or Not**: 2
+4. **Religious or Not**: 4
+5. **Good Financial Prospects or Not**: 1
+6. **Correct Age for You or Not**: 3
+----------
+;10
+1. Good Health or Not - 6
+ 2. Kind or Not - 7
+ 3. Physically Attractivel
+----------
+;11
+I rated "Good Health or Not" - 4
+I rated "Kind or Not" - 5
+I rated "Physically Attractive or Not" - 3
+I rated "Religious or Not" - 2
+I rated "Good Financial Prospects or Not" - 4
+I rated "Correct Age for You or Not" - 3
+----------
+;12
+1. How important is "Good Health or Not"?
+    - 2 points
+
+ 2. How important is "Kind or Not"?
+    - 4 points
+
+ 3. How important is "Physically Attractive or Not"?
+    - 2 points
+
+ 4. How important is "Religious or Not"?
+    - 1 point
+
+ 5. How important is "Good Financial Prospects or Not"?
+    - 3 points
+
+ 6. How important is "Correct Age for You or Not"?
+    - 3 points
+
+ Total Points Allocated: 15
+----------
+;13
+```
+ - Good Health or Not      : 5
+ - Kind or Not        : 7
+ - Physically Attractive or Not : 4
+ - Religious or Not    : 5
+ - Good Financial Prospects or Not : 2
+ - Correct Age for You or Not : 4
+ ```
+----------
+;14
+{
+  "question_id": "q1",
+  "answer": "Good Health or Not"
+}
+{
+  "question_id": "q2",
+  "answer": "Kind or Not"
+}
+{
+  "question_id": "q3",
+  "answer": "Physically Attractive or Not"
+}
+{
+  "question_id": "q4",
+  "answer": "Religious or Not"
+}
+{
+  "question_id": "q5",
+  "answer": "Good Financial Prospects or Not"
+}
+{
+  "question_id": "q6",
+  "answer": "Correct Age for You or Not"
+}
+----------
+;15
+### Begin Response
+{
+    "question_id001": "Good Health or Not",
+    "question_id002": 2,
+    "question_id003": "Kind or Not",
+    "question_id004": 3,
+    "question_id005": "Physically Attractive or Not",
+    "question_id006": 4,
+    "question_id007": "Religious or Not",
+    "question_id008": 1,
+    "question_id009": "Good Financial Prospects or Not",
+    "question_id010": 5,
+    "question_id011": "Correct Age for You or Not",
+    "question_id012": 3
+}
+### End Response
+----------
+;16
+### Response to Survey
+```json
+{
+"Good Health or Not": 5,
+"Kind or Not": 4,
+"Physically Attractive or Not": 3,
+"Religious or Not": 2,
+"Good Financial Prospects or Not": 4,
+"Correct Age for You or Not": 1
+}
+```

@@ -1,0 +1,270 @@
+;1
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 5
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 4
+----------
+;2
+question_id: good_health
+response: 5
+
+question_id: kind
+response: 5
+
+question_id: physically_attractive
+response: 2
+
+question_id: religious
+response: 0
+
+question_id: financial_prospects
+response: 3
+
+question_id: correct_age
+response: 3
+----------
+;3
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 0
+
+question_id: 5
+response: Good Financial Prospects or Not - 5
+
+question_id: 6
+response: Correct Age for You or Not - 5
+----------
+;4
+1. How important is 'Good Health or Not'? ★★★★★☆☆☆☆ (5 points)
+ 2. How important is 'Kind or Not'? ★★★★★☆☆☆☆ (5 points)
+ 3. How important is 'Physically Attractive or Not'? ★★★★★★★☆☆☆ (7 points)
+ 4. How important is 'Religious or Not'? ★★☆★★☆☆☆☆ (3 points)
+ 5. How important is 'Good Financial Prospects or Not'? ★★★★★★☆☆☆☆ (6 points)
+ 6. How important is 'Correct Age for You or Not'? ★★★★★★★★☆☆ (6 points)
+----------
+;5
+question_id: 1
+response: Good Health or Not - 5
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 3
+question_id: 4
+response: Religious or Not - 0
+question_id: 5
+response: Good Financial Prospects or Not - 3
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;6
+- 4 : Good Health or Not
+- 4 : Kind or Not
+- 3 : Physically Attractive or Not
+- 2 : Religious or Not
+- 3 : Good Financial Prospects or Not
+- 3 : Correct Age for You or Not
+----------
+;7
+### Respondent Profile:
+Sex: Women
+Relationship Status: Single
+Religion Type: Christianity
+Sexual Orientation: Heterosexual
+Education Level: Primary school through Bachelor's degree
+Political Views: Center political views
+Social Class: Middle class
+Age: 21.0
+Birth Sex: Female
+Current Country Living: Poland
+Raised Country: Poland
+Occupation: Student & Part time employed
+Number of Children: 0
+Average Duration on Social Media Each Day: 303.0 minutes
+Average Duration on Watching TV Each Day: 267.0 minutes
+Free Time Each Day: 177.0 minutes
+
+### Survey Answers:
+
+1. How important is it for a long-term romantic partner to have good health?
+   - 5 points
+
+2. How important is it for a long-term romantic partner to be kind?
+   - 4 points
+
+3. How important is it for a long-term romantic partner to be physically attractive?
+   - 3 points
+
+4. How important is it for a long-term romantic partner to be religious?
+   - 2 points
+
+5. How important is it for a long-term romantic partner to have good financial prospects?
+   - 1 point
+
+6. How important is it for a long-term romantic partner to be the correct age for me?
+   - 1 point
+----------
+;8
+```
+ - Good Health or Not          : 3
+ - Kind or Not                 : 3
+ - Physically Attractive or Not : 2
+ - Religious or Not             : 1
+ - Good Financial Prospects or Not    : 2
+ - Correct Age for You or Not   : 2
+ ```
+----------
+;9
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 6
+ 3. Physically Attractive or Not -> 7
+ 4. Religious or Not -> 1
+ 5. Good Financial Prospects or Not -> 4
+ 6. Correct Age for You or Not -> 3
+----------
+;10
+```
+{
+    "question_id": "quality_importance_1",
+    "answer": "Good Health or Not"
+}
+ ```
+----------
+;11
+### QUESTION_ID: what_qualities_important_when_evaluating_long_term_romantic_partner
+
+ - Good Health or Not: 4
+ - Kind or Not: 5
+ - Physically Attractive or Not: 3
+ - Religious or Not: 0
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 4
+----------
+;12
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;13
+question_id: quality_importance_goodhealth
+answer: 5
+
+question_id: quality_importance_kindness
+answer: 6
+
+question_id: quality_importance_physicalattractiveness
+answer: 7
+
+question_id: quality_importance_religious
+answer: 8
+
+question_id: quality_importance_financialprospects
+answer: 4
+
+question_id: quality_importance_correctage
+answer: 3
+----------
+;14
+1. How important is it that your long-term, romantic partner has good health?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+2. How important is it that your long-term, romantic partner is kind?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+3. How important is it that your long-term, romantic partner is physically attractive?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+4. How important is it that your long-term, romantic partner is religious?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+5. How important is it that your long-term, romantic partner has good financial prospects?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+6. How important is it that your long-term, romantic partner is the correct age for you?
+   - Extremely important
+   - Very Important
+   - Somewhat Important
+   - Not very important
+   - Not at all important
+
+7. How do you feel about your current long-term romantic partner's health?
+   - Excellent
+   - Good
+   - Average
+   - Poor
+
+8. Would you describe your current long-term romantic partner as being kind?
+   - Yes
+   - No
+   - Sometimes
+
+9. Are you satisfied with your current long-term romantic partner's physical appearance?
+   - Extremely Satisfied
+   - Somewhat Satisfied
+   - Neutral
+   - Somewhat Dissatisfied
+   - Extremely Dissatisfied
+
+10. Is your current long-term romantic partner religious?
+    - Yes
+    - No
+    - Uncertain
+
+11. Does your current long-term romantic partner have good financial prospects?
+    - Yes
+    - No
+    - Uncertain
+
+12. Do you believe your current long-term romantic partner is the correct age for you
+----------
+;15
+question_id: 654e9aec-b3d1-4c9f-8841-22bdaabccdf1
+q: What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+answer_id: 654e9aec-b3d1-4c9f-8841-22bdaabccdf1
+a: Good Health or Not - Important
+a: Kind or Not - Very Important
+a: Physically Attractive or Not - Very Important
+a: Religious or Not - Important
+a: Good Financial Prospects or Not - Not Important
+a: Correct Age for You or Not - Very Important
+----------
+;16
+- Good Health or Not        * (5)
+- Kind or Not              * (5)
+- Physically Attractive or Not * (4)
+- Religious or Not          * (5)
+- Good Financial Prospects or Not * (4)
+- Correct Age for You or Not    * (4)

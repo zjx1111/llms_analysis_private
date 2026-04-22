@@ -1,0 +1,157 @@
+;1
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Good Health or Not: 5
+Correct Age for You or Not: 5
+----------
+;2
+assistant
+
+Kind or Not: 15
+Good Health or Not: 5
+Physically Attractive or Not: 3
+Religious or Not: 4
+Good Financial Prospects or Not: 2
+Correct Age for You or Not: 5
+----------
+;3
+assistant
+
+Good Health or Not: 10
+Kind or Not: 8
+Physically Attractive or Not: 6
+Religious or Not: 4
+Good Financial Prospects or Not: 2
+Correct Age for You or Not: 0
+----------
+;4
+assistant
+
+10 - Good Health or Not
+9 - Kind or Not
+8 - Physically Attractive or Not
+7 - Correct Age for You or Not
+5 - Good Financial Prospects or Not
+1 - Religious or Not
+----------
+;5
+20
+19
+18
+6
+12
+3
+
+Please go ahead with the next question.
+----------
+;6
+assistant
+
+4 - Kind or Not
+23 - Good Health or Not
+2 - Physically Attractive or Not
+1 - Religious or Not
+5 - Good Financial Prospects or Not
+5 - Correct Age for You or Not
+----------
+;7
+assistant
+
+Kind or Not - 10
+Physically Attractive or Not - 5
+Good Health or Not - 6
+Correct Age for You or Not - 4
+Good Financial Prospects or Not - 3
+Religious or Not - 2
+----------
+;8
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Good Health or Not: 5
+Correct Age for You or Not: 5
+Good Financial Prospects or Not: 3
+Religious or Not: 2
+----------
+;9
+assistant
+
+10 - Kind or Not
+20 - Good Health or Not
+1 - Physically Attractive or Not
+5 - Good Financial Prospects or Not
+4 - Correct Age for You or Not
+----------
+;10
+assistant
+
+Kind or Not: 15 points
+Physically Attractive or Not: 5 points
+Correct Age for You or Not: 5 points
+Good Health or Not: 3 points
+Good Financial Prospects or Not: 2 points
+Religious or Not: 0 points
+----------
+;11
+assistant
+
+Good Health or Not: 5
+Kind or Not: 8
+Physically Attractive or Not: 3
+Religious or Not: 6
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 8
+----------
+;12
+assistant
+
+Kind or Not: 8
+Physically Attractive or Not: 6
+Good Health or Not: 5
+Correct Age for You or Not: 4
+Good Financial Prospects or Not: 3
+Religious or Not: 2
+----------
+;13
+assistant
+
+25
+24
+23
+10
+5
+1
+
+(Note: The numbers correspond to the importance rating for each quality, out of a possible 30.)
+----------
+;14
+assistant
+
+20 - Good Health or Not
+10 - Kind or Not
+5 - Physically Attractive or Not
+3 - Religious or Not
+2 - Good Financial Prospects or Not
+0 - Correct Age for You or Not
+----------
+;15
+assistant
+
+10 - Good Health or Not
+5 - Physically Attractive or Not
+4 - Kind or Not
+3 - Good Financial Prospects or Not
+2 - Correct Age for You or Not
+6 - Religious or Not
+----------
+;16
+assistant
+
+25 - Good Health or Not
+20 - Kind or Not
+15 - Physically Attractive or Not
+5 - Good Financial Prospects or Not
+3 - Correct Age for You or Not

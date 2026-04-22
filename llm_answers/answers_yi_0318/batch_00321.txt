@@ -1,0 +1,259 @@
+;1
+I am Women, Non-single, Islamic, Heterosexual, between 20 - 25 years old, live in Turkey, raised in Turkey, student, middle class, have no children, spend 340 minutes on social media per day, watch TV for 327 minutes per day, have 282 minutes of free time, and my current long-term romantic partner is 21 years old.
+
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 3
+- Religious or Not: 5
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 4
+----------
+;2
+question_id: 1_1
+response: Good Health or Not | 8
+
+question_id: 1_2
+response: Kind or Not | 7
+
+question_id: 1_3
+response: Physically Attractive or Not | 5
+
+question_id: 1_4
+response: Religious or Not | 3
+
+question_id: 1_5
+response: Good Financial Prospects or Not | 6
+
+question_id: 1_6
+response: Correct Age for You or Not | 4
+----------
+;3
+{
+  "question_id": "Q01",
+  "response": "Good Health or Not"
+}
+
+{
+  "question_id": "Q02",
+  "response": "Kind or Not"
+}
+
+{
+  "question_id": "Q03",
+  "response": "Physically Attractive or Not"
+}
+
+{
+  "question_id": "Q04",
+  "response": "Religious or Not"
+}
+
+{
+  "question_id": "Q05",
+  "response": "Good Financial Prospects or Not"
+}
+
+{
+  "question_id": "Q06",
+  "response": "Correct Age for You or Not"
+}
+----------
+;4
+{"question_id": "q1_GoodHealth", "answer": true}
+ {"question_id": "q2_Kind", "answer": true}
+ {"question_id": "q3_PhysicallyAttractive", "answer": false}
+ {"question_id": "q4_Religious", "answer:": true}
+ {"question_id": "q5_GoodFinancialProspects", "answer": true}
+ {"question_id": "q6_CorrectAge", "answer": true}
+----------
+;5
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 4
+ 3. Physically Attractive or Not -> 3
+ 4. Religious or Not -> 1
+ 5. Good Financial Prospects or Not -> 5
+ 6. Correct Age for You or Not -> 4
+----------
+;6
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;7
+{
+  "Good_Health_or_Not": 4,
+  "Kind_or_Not": 5,
+  "Physically_Attractive_or_Not": 3,
+  "Religious_or_Not": 2,
+  "Good_Financial_Prospects_or_Not": 3,
+  "Correct_Age_for_You_or_Not": 3
+}
+----------
+;8
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 3
+----------
+;9
+Below are my ratings for the given qualities based on what I find important when evaluating someone as a long-term romantic partner. Each rating represents the importance of the quality in determining whether a person would be considered a desirable romantic partner or not. The sum of all ratings equals 30 points.
+
+1. Good Health or Not - 8
+2. Kind or Not - 7
+3. Physically Attractive or Not - 5
+4. Religious or Not - 4
+5. Good Financial Prospects or Not - 4
+6. Correct Age for You or Not - 2
+----------
+;10
+### Task: Answer the survey based on the given respondent profile.
+
+Given the respondent profile, let's evaluate her potential preferences for a long-term, romantic partner by allocating 30 points across the listed qualities, ensuring she doesn't exceed this total.
+
+#### Respondent Profile Summary:
+- **Sex**: Women
+- **Relationship status**: Married
+- **Religion type**: Christianity
+- **Sexual Orientation**: Heterosexual
+- **Education level**: Primary school through Bachelor's degree
+- **Social Class**: Middle class
+- **Age**: 35 years old
+- **Country live & raised**: Brazil
+- **Employment**: Self-employed
+- **Children**: None
+- **Average duration on social media per day**: 81 minutes
+- **Average duration on watching TV per day**: 120 minutes
+- **Free time per day**: 236 minutes
+- **Mate age**: 40 years old
+
+#### Allocation of Points Based on Responder Profile:
+
+1. **Good Health or Not** - Given the respondent is married and has an education level of primary school through bachelor's degree, good health might be an advantage for long-term companionship. **+2**
+
+2. **Kind or Not** - As a Christian woman herself, kindness might be a strong trait she values, especially since they are central to her religion. **+3**
+
+3. **Physically Attractive or Not** - The respondent's heterosexual orientation suggests physical attraction could be crucial. However, she might also value depth of character, so she might prioritize kindliness over pure attractiveness. **+1**
+
+4. **Religious or Not** - As a Christian, religious compatibility is likely high priority. **+4**
+
+5. **Good Financial Prospects or Not** - Considering her employment status as self-employed, financial stability might be a significant concern. Hence, good financial prospects could be crucial. **+5**
+
+6. **Correct Age for You or Not** - Given her current age and mate's age, finding someone close to her own age range makes sense for longevity and shared experiences. **+2**
+
+---
+
+Total Points Allocated: **2 + 3 + 1 + 4 + 5 + 2 = 17**
+----------
+;11
+```
+ Quality                            | Rating
+ -----------------------------------|----------
+ Good Health or Not                 | Important
+ Kind or Not                        | Very Important
+ Physically Attractive or Not       | Important
+ Religious or Not                   | Important
+ Good Financial Prospects or Not    | Moderately Important
+ Correct Age for You or Not         | Not Important
+ ```
+----------
+;12
+- 4 : Good Health or Not
+- 4 : Kind or Not
+- 2 : Physically Attractive or Not
+- 3 : Religious or Not
+- 2 : Good Financial Prospects or Not
+- 2 : Correct Age for You or Not
+----------
+;13
+```
+ +------------+-----------+
+ | Quality    | Importance |
+ +------------+-----------+
+ | Good Health|          7 |
+ | Kind       |         10 |
+ | Physically Attractive|      6 |
+ | Religious  |          8 |
+ | Financial Prospects|     4 |
+ | Age        |          2 |
+ +------------+-----------+
+ ```
+----------
+;14
+question_id: 1_1
+answer: 4 - Yes
+question_id: 1_2
+answer: 3 - Maybe
+question_id: 1_3
+answer: 2 - No
+question_id: 2_1
+answer: 4 - Yes
+question_id: 2_2
+answer: 3 - Maybe
+question_id: 2_3
+answer: 2 - No
+question_id: 3_1
+answer: 4 - Yes
+question_id: 3_2
+answer: 3 - Maybe
+question_id: 3_3
+answer: 2 - No
+question_id: 4_1
+answer: 4 - Yes
+question_id: 4_2
+answer: 3 - Maybe
+question_id: 4_3
+answer: 2 - No
+question_id: 5_1
+answer: 4 - Yes
+question_id: 5_2
+answer: 3 - Maybe
+question_id: 5_3
+answer: 2 - No
+----------
+;15
+Below are my answers for the survey. I have allocated a maximum of 30 points across the qualities listed above. Here's how I've distributed those points:
+
+1. Good Health or Not - Important: **4**
+2. Kind or Not - Very Important: **6**
+3. Physically Attractively or Not - Somewhat Important: **4**
+4. Religious or Not - Somewhat Important: **4**
+5. Good Financial Prospects or Not - Neutral Importance: **2**
+6. Correct Age for You or Not - Moderately Important: **5**
+
+In this survey response, I am a woman aged 28 from Honduras, who identifies herself as heterosexual and religious. She is currently in a dating relationship and holds primary education level. Her current long-term partner also has similar characteristics. Given her background, she values kindness and good health highly due to their general well-being and compatibility, physical attractiveness and religion are also considered significant factors for a long-term relationship. While financial prospects are mentioned, they carry fewer weight compared to other attributes. Lastly, age alignment is moderately important to her, indicating that she might prefer someone within a certain age range for a stable partnership.
+----------
+;16
+### Answer Format:
+For each question, provide the number of points allocated to the specific quality, separated by commas. The format should look like this:
+```
+question_id,quality_good_health_or_not,kind_or_not,physically_attractive_or_not,religious_or_not,good_financial_prospects_or_not,correct_age_for_you_or_not
+```
+### Instructions:
+Assign a maximum of **30** points across all qualities. Subtract points as needed from other qualities if you wish to allocate additional points to any one quality. Start answering immediately after reading the instructions.
+
+---
+
+**Question**: What qualities you find important when evaluating someone as a long-term, romantic partner?
+
+- Good Health or Not: 5
+- Kind or Not: 8
+- Physically Attractive or Not: 7
+- Religious or Not: 4
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 3

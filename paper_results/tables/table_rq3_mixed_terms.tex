@@ -1,0 +1,27 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & term & coef & p\_value & model\_type\\
+\midrule
+overall & C(model\_name)[T.Mistral-7B] & -0.0000 & 1.0000 & fixed\_effects\_ols\\
+overall & C(model\_name)[T.Qwen2.5-7B] & -0.0000 & 1.0000 & fixed\_effects\_ols\\
+overall & C(model\_name)[T.human] & 0.0010 & 0.9623 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B] & 0.4477 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B] & 0.3750 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human] & 0.6341 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B]:C(question\_id)[T.attractive] & -0.1828 & 0.0611 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B]:C(question\_id)[T.attractive] & -0.7027 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human]:C(question\_id)[T.attractive] & 0.0918 & 0.2119 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B]:C(question\_id)[T.financial] & 1.1944 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B]:C(question\_id)[T.financial] & 0.8628 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human]:C(question\_id)[T.financial] & 1.0274 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B]:C(question\_id)[T.health] & -2.0376 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B]:C(question\_id)[T.health] & -0.8742 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human]:C(question\_id)[T.health] & -1.8799 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B]:C(question\_id)[T.kind] & -1.9794 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B]:C(question\_id)[T.kind] & -1.4824 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human]:C(question\_id)[T.kind] & -2.5503 & 0.0000 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Mistral-7B]:C(question\_id)[T.religious] & 0.3191 & 0.0011 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.Qwen2.5-7B]:C(question\_id)[T.religious] & -0.0535 & 0.4684 & fixed\_effects\_ols\\
+dimension\_interaction & C(model\_name)[T.human]:C(question\_id)[T.religious] & -0.4876 & 0.0000 & fixed\_effects\_ols\\
+\bottomrule
+\end{tabular}

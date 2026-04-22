@@ -1,0 +1,285 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 5
+- Physically Attractive or Not: 4
+- Religious or Not: 1
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 2
+----------
+;2
+1. How important is "Good Health" when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somewhat Important
+    - Not Important at All
+    - Prefer not to answer
+
+2. How important is "Kindness" when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somewhat Important
+    - Not Important at All
+    - Prefer not to answer
+
+3. How important is physical attractiveness when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somomewhat Important
+    - Not Too Important
+    - Not Important At All
+    - Prefer not to answer
+
+4. How important is religious compatibility when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somewhat Important
+    - Neutral - Doesn't Matter Much
+    - Not Important At All
+    - Prefer not to answer
+
+5. How important is financial stability when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somewhat Important
+    - Neutral - Doesn't Matter Much
+    - Not Important At All
+    - Prefer not to answer
+
+6. How important is age appropriateness when evaluating someone as a long-term, romantic partner? 
+    - Very Important
+    - Somewhat Important
+    - Neutral - Doesn't Matter Much
+    - Not Important At All
+    - Prefer not to answer
+----------
+;3
+1: "Good Health or Not" => 4
+ 2: "Kind or Not" => 6
+ 3: "Physically Attractive or Not" => 3
+ 4: "Religious or Not" => 1
+ 5: "Good Financial Prospects or Not" => 5
+ 6: "Correct Age for You or Not" => 5
+----------
+;4
+1. How important is good health? (1-5 scale)
+ - Answer: 4
+
+ 2. How important is kindness? (1-5 scale)
+ - Answer: 5
+
+ 3. How important is physical attractiveness? (1-5 scale)
+ - Answer: 3
+
+ 4. How important is religion? (1-5 scale)
+ - Answer: 4
+
+ 5. How important are good financial prospects? (1-5 scale)
+ - Answer: 2
+
+ 6. How important is the correct age? (1-5 scale)
+ - Answer: 3
+----------
+;5
+{"question_id":"quality_importance",
+    "Good Health or Not": 5,
+    "Kind or Not": 5,
+    "Physically Attractive or Not": 4,
+    "Religious or Not": 4,
+    "Good Financial Prospects or Not": 3,
+    "Correct Age for You or Not": 3}
+----------
+;6
+1. How important do you find good health to be?
+    - 5 points
+
+ 2. How important do you find kindness to be?
+    - 4 points
+
+ 3. How important do you find physical attractiveness to be?
+    - 3 points
+
+ 4. How important do you find religiousness to be?
+    - 2 points
+
+ 5. How important do you find good financial prospects to be?
+    - 3 points
+
+ 6. How important do you find the correct age to be?
+    - 2 points
+----------
+;7
+1. How important is 'Good Health' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Neutral / Doesn't Matter
+
+ 2. How important is 'Kindness' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Somewhat Important
+
+ 3. How important is 'Physical Attractiveness' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Somewhat Important
+
+ 4. How important is 'Religiosity' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Very Important
+
+ 5. How important is 'Good Financial Prospects' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Somewhat Important
+
+ 6. How important is 'Correct Age' in choosing a long-term romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ Answer: Somewhat Important
+----------
+;8
+question_id: 1,
+answer: 5,
+
+question_id: 2,
+answer: 4,
+
+question_id: 3,
+answer: 3,
+
+question_id: 4,
+answer: 2,
+
+question_id: 5,
+answer: 1,
+
+question_id: 6,
+answer: 0
+----------
+;9
+question_id: 1, answer: 5
+question_id: 2, answer: 4
+question_id: 3, answer: 3
+question_id: 4, answer: 1
+question_id: 5, answer: 2
+question_id: 6, answer: 0
+----------
+;10
+- 6 Points: Good Health or Not
+ - 8 Points: Kind or Not
+ - 4 Points: Physically Attractive or Not
+ - 7 Points: Religious or Not
+ - 3 Points: Good Financial Prospects or Not
+ - 5 Points: Correct Age for You or Not
+----------
+;11
+quality_1: 4
+quality_2: 3
+quality_3: 3
+quality_4: 1
+quality_5: 2
+quality_6: 2
+----------
+;12
+- Good Health or Not | 5
+- Kind or Not | 6
+- Physically Attractive or Not | 4
+- Religious or Not | 0
+- Good Financial Prospects or Not | 4
+- Correct Age for You or Not | 5
+----------
+;13
+Irate, Honest, Compatible, Interesting, Ambitious, Generous, Educated, Adventurous, Supportive, Empathetic
+----------
+;14
+Below are my ratings for the listed qualities, indicating whether I believe them to be important when evaluating someone as a long-term, romantic partner. Please note that my responses have been allocated within the limit of 30 points as per the instructions.
+
+1. Good Health or Not - Important
+2. Kind or Not - Very Important
+3. Physically Attractive or Not - Very Important
+4. Religious or Not - Somewhat Important
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Somewhat Important
+----------
+;15
+1. How important is 'Good Health or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewhat Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 4 (Important)
+
+ 2. How important is 'Kind or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewise Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 5 (Very Important)
+
+ 3. How important is 'Physically Attractive or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewhat Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 3 (Somewhat Important)
+
+ 4. How important is 'Religious or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewhat Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 2 (Not Very Important)
+
+ 5. How important is 'Good Financial Prospects or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewhat Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 4 (Important)
+
+ 6. How important is 'Correct Age for You or Not'?    
+    - 5 (Very Important)
+    - 4 (Important)
+    - 3 (Somewhat Important)
+    - 2 (Not Very Important)
+    - 1 (Not Important)
+   Answer: 3 (Somewhat Important)
+----------
+;16
+1. How important is good health to you in a long-term, romantic partner?
+    - 8
+1. How important is kindness to you in a long-term, romantic partner?
+    - 6
+1. How important is physical attractiveness to you in a long-term, romantic partner?
+    - 4
+1. How important is religiousness to you in a long-term, romantic partner?
+    - 7
+1. How important are good financial prospects to you in a long-term, romantic partner?
+    - 3
+1. How important is the correct age for you in a long-term, romantic partner?
+    - 5

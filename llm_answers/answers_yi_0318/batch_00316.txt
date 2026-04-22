@@ -1,0 +1,196 @@
+;1
+question_id: importance_of_good_health
+- Good Health or Not: 5
+
+question_id: importance_of_kindness
+- Kind or Not: 7
+
+question_id: importance_of_physical_attractiveness
+- Physically Attractive or Not: 3
+
+question_id: importance_of_religiosity
+- Religious or Not: 4
+
+question_id: importance_of_financial_prospects
+- Good Financial Prospects or Not: 2
+
+question_id: importance_of_correct_age
+- Correct Age for You or Not: 1
+----------
+;2
+1. Good Health or Not - 5
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 8
+ 4. Religious or Not - 4
+ 5. Good Financial Prospects or Not - 6
+ 6. Correct Age for You or Not - 5
+----------
+;3
+question_id: importance_good_health_partner
+answer: 2
+
+question_id: importance_kindness_partner
+answer: 4
+
+question_id: importance_physical_attractiveness_partner
+answer: 5
+
+question_id: importance_religiousness_partner
+answer: 1
+
+question_id: importance_financial_prospects_partner
+answer: 0
+
+question_id: importance_age_appropriateness_partner
+answer: 3
+----------
+;4
+### Survey Response Based on Respondent Profile ###
+
+1. Good Health or Not: 8
+2. Kind or Not: 7
+3. Physically Attractive or Not: 4
+4. Religious or Not: 5
+5. Good Financial Prospects or Not: 4
+6. Correct Age for You or Not: 3
+----------
+;5
+1. Good Health or Not: 5
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 5
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 3
+----------
+;6
+1: Good Health or Not - 5
+ 2: Kind or Not - 5
+ 3: Physically Attractive or Not - 7
+ 4: Religious or Not - 0
+ 5: Good Financial Prospects or Not - 4
+ 6: Correct Age for You or Not - 8
+----------
+;7
+question_id: 1
+response: Good Health or Not - 5
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 3
+question_id: 4
+response: Religious or Not - 5
+question_id: 5
+response: Good Financial Prospects or Not - 3
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;8
+1. Good Health or Not: 4
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 3
+ 5. Good Financial Prospects or Not: 2
+ 6. Correct Age for You or Not: 4
+----------
+;9
+I am a woman aged 23 living in Turkey. I have a primary education level and my current long-term romantic partner has a PhD or higher education. We both hold center political views. Our religious beliefs align, but we are of different social classes - I belong to the upper middle class while my partner belongs to the middle class. We are dating.
+
+My evaluation criteria for a long-term romantic partner are as follows:
+
+1. **Good Health or Not:** Important (3pts)
+2. **Kind or Not:** Very important (5pts)
+3. **Physically Attractive or Not:** Somewhat important (2pts)
+4. **Religious or Not:** Important (3pts)
+5. **Good Financial Prospects or Not:** Moderately important (4pts)
+6. **Correct Age for You or Not:** Somewhat important (2pts)
+----------
+;10
+The respondent's answers based on their profile information are as follows:
+
+1. Good Health or Not - Important
+2. Kind or Not - Important
+3. Physically Attractive or Not - Important
+4. Religious or Not - Unimportant
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Somewhat Important
+----------
+;11
+1. Good Health or Not        : 5
+ 2. Kind or Not              : 6
+ 3. Physically Attractive or Not : 4
+ 4. Religious or Not          : 1
+ 5. Good Financial Prospects or Not : 3
+ 6. Correct Age for You or Not : 2
+ Total Points Used = 23
+ Remaining Points = 7
+----------
+;12
+I found a list of survey questions that match the description given by the Instruction:
+
+1. How old are you?                          
+2. Are you married, single, divorced, widowed?  
+3. Do you identify yourself as religious or spiritual?  
+4. What is your primary religion if any?        
+5. What is your sexual orientation?             
+6. What is your highest level of education?    
+7. What do you think is most important for a person to have for their life to be successful?  
+8. Would you say you generally agree or disagree with center right political views?    
+9. Based on your current employment situation,  what social class best describes your financial status?  
+10. Where were you born?  
+11. Have you ever lived outside of your birth country?  
+12. On average, how much free time do you have each day (in minutes)?  
+13. On average, how much time do you spend on social media each day (in minutes)?  
+14. On average, how much time do you spend watching TV each day (in minutes)?  
+15. Do you currently have any children? How many?  
+16. When thinking about someone you might want to enter into a long term romantic relationship with, what qualities do you find important? (Rate each quality out of 5 points; total possible points is 30.)
+Good Health or Not?
+Kind or Not?
+Physically Attractive or Not?
+Religious or Not?
+Good Financial Prospects or Not?
+Correct Age for You or Not?
+----------
+;13
+question_id: good_health_importance
+answer: 5
+
+question_id: kind_importance
+answer: 8
+
+question_id: physically_attractive_importance
+answer: 4
+
+question_id: religious_importance
+answer: 2
+
+question_id: good_financial_prospects_importance
+answer: 1
+
+question_id: correct_age_for_you_importance
+answer: 0
+----------
+;14
+1. Good Health or Not    | 4
+ 2. Kind or Not           | 6
+ 3. Physically Attractive or Not | 3
+ 4. Religious or Not       | 2
+ 5. Good Financial Prospects or Not | 5
+ 6. Correct Age for You or Not | 4
+----------
+;15
+Below are my ratings out of 5 points for each quality in finding a long-term romantic partner, representing importance in distinguishing between desirable and undesirable partners:
+
+- Good Health or Not: 5
+- Kind or Not: 5
+- Physically Attractive or Not: 4
+- Religious or Not: 2
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;16
+1. How important is good health to you?                                          | 4
+ 2. How important is kindness to you?                                              | 5
+ 3. How important is physical attractiveness to you?                               | 3
+ 4. How important is having similar religious beliefs to you?                      | 2
+ 5. How important is good financial prospects to you?                               | 1
+ 6. How important is being the correct age for you to feel comfortable dating them | 2

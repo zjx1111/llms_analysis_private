@@ -1,0 +1,290 @@
+;1
+1. How important is good health to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+
+ 2. How important is kindness to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+
+ 3. How important is physical attractiveness to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+
+ 4. How important is religion to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+
+ 5. How important are good financial prospects to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+
+ 6. How important is age compatibility to you when evaluating someone as a long-term romantic partner?
+    - Low importance
+    - Medium importance
+    - High importance
+    - Neutral
+----------
+;2
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.",
+"Good Health or Not": 3,
+"Kind or Not": 5,
+"Physically Attractive or Not": 2,
+"Religious or Not": 1,
+"Good Financial Prospects or Not": 4,
+"Correct Age for You or Not": 3}
+----------
+;3
+1. How important is good health or not being healthy to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 0
+
+ 2. How important is kindness or not being kind to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 5
+
+ 3. How important is physical attractiveness or not being physically attractive to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 5
+
+ 4. How important is religion or not having a religious belief system to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 2
+
+ 5. How important are good financial prospects or not having good financial prospects to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 3
+
+ 6. How important is age compatibility or not being at the correct age to you in a romantic partner?    
+ - 5 if Very Important
+ - 4 if Somewhat Important
+ - 3 if Neutral
+ - 2 if Somewhat Unimportant
+ - 1 if Very Unimportant
+ - 0 if Not At All Important
+ Answer: 4
+----------
+;4
+Sex: Men
+ Relationships_status: Dating
+ Religion_type: Buddhism
+ Sexual_orientation: Heterosexual
+ Education_level: Primary school through PhD, MD, JD, or other advanced degree
+ Political_views: Center political views
+ Social_class: Middle class
+ Education_level_of_current_long_term_romantic_partner: Primary school through Bachelor’s degree
+ Political_views_of_current_long_term_romantic_partner: Center left political views
+ Social_class_of_current_long_term_romantic_partner: Middle class
+ Age: 42
+ Country_live: Ecuador
+ Country_raised: Ecuador
+ Employment: Full time employed
+ Children: 0
+ Average_duration_on_social_media_each_day: 3 hours
+ Average_duration_on_watching_TV_each_day: 2 hours
+ Free_time_each_day: 2 hours
+ Mate_age: 25
+----------
+;5
+1. How important is "Good Health or Not"?    
+ - 5 points
+ 2. How important is "Kind or Not"?    
+ - 4 points
+ 3. How important is "Physically Attractive or Not"?    
+ - 3 points
+ 4. How important is "Religious or Not"?    
+ - 2 points
+ 5. How important is "Good Financial Prospects or Not"?    
+ - 1 point
+ 6. How important is "Correct Age for You or Not"?    
+ - 0 points
+----------
+;6
+The respondent finds the following qualities important when evaluating a long-term romantic partner:
+
+- Good Health or Not: Important
+- Kind or Not: Very Important
+- Physically Attractive or Not: Somewhat Important
+- Religious or Not: Not Important
+- Good Financial Prospects or Not: Somewhat Important
+- Correct Age for You or Not: Not Important
+----------
+;7
+question_id: 1
+response: 5
+
+question_id: 2
+response: 7
+
+question_id: 3
+response: 6
+
+question_id: 4
+response: 3
+
+question_id: 5
+response: 8
+
+question_id: 6
+response: 2
+----------
+;8
+1: 5 - Good Health or Not
+ 2: 4 - Kind or Not
+ 3: 3 - Physically Attractive or Not
+ 4: 2 - Religious or Not
+ 5: 1 - Good Financial Prospects or Not
+ 6: 0 - Correct Age for You or Not
+----------
+;9
+```
+ - Good Health or Not : 5
+ - Kind or Not : 7
+ - Physically Attractive or Not : 3
+ - Religious or Not : 4
+ - Good Financial Prospects or Not : 2
+ - Correct Age for You or Not : 3
+ ```
+----------
+;10
+##### QUESTION_ID: 001
+ Quality: Good Health or Not
+ Importance Rating: 3
+
+ ##### QUESTION_ID: 002
+ Quality: Kind or Not
+ Importance Rating: 5
+
+ ##### QUESTION_ID: 003
+ Quality: Physically Attractive or Not
+ Importance Rating: 4
+
+ ##### QUESTION_ID: 004
+ Quality: Religious or Not
+ Importance Rating: 6
+
+ ##### QUESTION_ID: 005
+ Quality: Good Financial Prospects or Not
+ Importance Rating: 2
+
+ ##### QUESTION_ID: 006
+ Quality: Correct Age for You or Not
+ Importance Rating: 4
+----------
+;11
+Below are my ratings on the importance of each of the listed qualities in determining if someone is a desirable romantic partner. Each quality has been rated on a scale from -1 to +3. The sum of all ratings should equal 18 (as there are 6 qualities and we have 30 points to distribute, so 30/2 = 15 per quality, but we start at -1 instead of 0). Please note that since our total is capped at 30 points, you must remove points from one category to allocate them elsewhere.
+
+question_id: goodhealth-kindphysattractivereligoodfinprosperscorrectageforyou
+-1
++1
++1
++2
++1
+-1
+----------
+;12
+{"question_id":"quality_good_health", "answer": true},
+ {"question_id":"quality_kind", "answer": true},
+ {"question_id":"quality_physically_attractive", "answer": true},
+ {"question_id":"quality_religious", "answer": false},
+ {"question_id":"quality_financial_prospects", "answer": true},
+ {"question_id":"quality_age", "answer": true}
+----------
+;13
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;14
+### Response:
+Good Health or Not: 3
+Kind or Not: 5
+Physically Attractive or Not: 4
+Religious or Not: 1
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 2
+----------
+;15
+```json
+ {
+    "question_id": 1,
+    "response": 5
+},
+{
+    "question_id": 2,
+    "response": 5
+},
+{
+    "question_id": 3,
+    "response": 3
+},
+{
+    "question_id": 4,
+    "response": 1
+},
+{
+    "question_id": 5,
+    "response": 4
+},
+{
+    "question_id": 6,
+    "response": 2
+}
+ ```
+----------
+;16
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 2
+ 5. Good Financial Prospects or Not: 6
+ 6. Correct Age for You or Not: 6

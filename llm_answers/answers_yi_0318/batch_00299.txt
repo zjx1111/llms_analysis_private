@@ -1,0 +1,231 @@
+;1
+### Task: Answer the survey questions based on the provided respondent profile.
+
+Given the respondent profile, here are the answers:
+
+```json
+{
+  "question_id_1": "Important", // Good Health or Not
+  "question_id_2": "Important", // Kind or Not
+  "question_id_3": "Not Important", // Physically Attractive or Not
+  "question_id_4": "Important", // Religious or Not
+  "question_id_5": "Important", // Good Financial Prospects or Not
+  "question_id_6": "Important", // Correct Age for You or Not
+}
+```
+
+**Explanation:**
+
+1. **Good Health or Not**: As the respondent is relatively young and mentions being in a committed relationship, health could be an important factor to ensure longevity and well-being together.
+
+2. **Kind or Not**: Being in a committed relationship suggests the importance of kindness and compatibility as a basis for the partnership.
+
+3. **Physically Attractive or Not**: The respondent does not mention physical attraction as a priority, suggesting it might not be as crucial for her.
+
+4. **Religious or Not**: Given the respondent identifies as Christian, religion could play a significant role in their life and in whom they choose to commit to romantically.
+
+5. **Good Financial Prospects or Not**: Financial stability and prospects can significantly impact a relationship's stability and future planning, making this an important consideration.
+
+6. **Correct Age for You or Not**: Age compatibility is often seen as important in relationships, especially given the specific age difference noted in the profile (the respondent is 20, while their mate is 21).
+----------
+;2
+### Answer Format:
+Each response should follow this format:
+- `question_id`: score
+
+### Survey Answers Based on Respondent Profile:
+
+- **Good Health or Not**: 4
+- **Kind or Not**: 6
+- **Physically Attractive or Not**: 7
+- **Religious or Not**: 1
+- **Good Financial Prospects or Not**: 5
+- **Correct Age for You or Not**: 9
+
+Total Points Allocated: 30
+----------
+;3
+{"Good Health or Not": -1, "Kind or Not": 4, "Physically Attractiv
+
+Note: As an AI, I am unable to make assumptions about personal preferences based on the given profile. The above response reflects an attempt to balance the importance of various qualities according to the general perception among young individuals, keeping in mind the respondent's religion type (Islam), sexual orientation (Heterosexual), age (20 years old), and relationship status (Single). However, individual preferences can vary greatly, so actual answers could differ significantly.
+----------
+;4
+question_id: 1
+answer: "Good Health or Not" - 6 points
+
+question_id: 2
+answer: "Kind or Not" - 7 points
+
+question_id: 3
+answer: "Physically Attractive or Not" - 5 points
+
+question_id: 4
+answer: "Religious or Not" - 3 points
+
+question_id: 5
+answer: "Good Financial Prospects or Not" - 6 points
+
+question_id: 6
+answer: "Correct Age for You or Not" - 4 points
+----------
+;5
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;6
+{"Good_Health_or_Not": 2, "Kind_or_Not": 5, "Physically_Attractive_or_Not": 3, "Religious_or_Not": 2, "Good_Financial_Prospects_or_Not": 1, "Correct_Age_for_You_or_Not": 2}
+----------
+;7
+question_id: 1
+response: 8
+
+question_id: 2
+response: 9
+
+question_id: 3
+response: 7
+
+question_id: 4
+response: 5
+
+question_id: 5
+response: 6
+
+question_id: 6
+response: 4
+----------
+;8
+question_id: good_health
+answer: 7
+
+question_id: kindness
+answer: 7
+
+question_id: physically_attractive
+answer: 4
+
+question_id: religious
+answer: 5
+
+question_id: financial_prospects
+answer: 5
+
+question_id: age
+answer: 4
+----------
+;9
+question_id: 1
+response: Good Health or Not - 3
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 6
+question_id: 4
+response: Religious or Not - 3
+question_id: 5
+response: Good Financial Prospects or Not - 2
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;10
+question_id: 1
+response: Good Health or Not - Important
+
+question_id: 2
+response: Kind or Not - Somewhat Important
+
+question_id: 3
+response: Physically Attractive or Not - Very Important
+
+question_id: 4
+response: Religious or Not - Somewhat Important
+
+question_id: 5
+response: Good Financial Prospects or Not - Not Important
+
+question_id: 6
+response: Correct Age for You or Not - Very Important
+----------
+;11
+- 5 points - Good Health or Not
+- 4 points - Kind or Not
+- 3 points - Physically Attractive or Not
+- 3 points - Religious or Not
+- 2 points - Good Financial Prospects or Not
+- 2 points - Correct Age for You or Not
+----------
+;12
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;13
+### Begin Response
+{
+    "Good Health or Not": 5,
+    "Kind or Not": 6,
+    "Physically Attractive or Not": 2,
+    "Religious or Not": 1,
+    "Good Financial Prospects or Not": 7,
+    "Correct Age for You or Not": 3
+}
+### End Response
+----------
+;14
+{
+  "question_id": "q01",
+  "response": "Good Health or Not"
+}
+
+{
+  "question_id": "q02",
+  "response": "Kind or Not"
+}
+
+{
+  "question_id": "q03",
+  "response": "Physically Attractive or Not"
+}
+
+{
+  "question_id": "q04",
+  "response": "Religious or Not"
+}
+
+{
+  "question_id": "q05",
+  "response": "Good Financial Prospects or Not"
+}
+
+{
+  "question_id": "q06",
+  "response": "Correct Age for You or Not"
+}
+----------
+;15
+question_id: 57d4a8f88c7e85ef6bfbce8b
+- Good Health or Not: 10
+- Kind or Not: 10
+- Physically Attractive or Not: 8
+- Religious or Not: 2
+- Good Financial Prospects or Not: 7
+- Correct Age for You or Not: 6
+----------
+;16
+### Begin Responding ###
+1. Good Health or Not - 5
+2. Kind or Not - 7
+3. Physically Attractive or Not - 4
+4. Religious or Not - 1
+5. Good Financial Prospects or Not - 4
+6. Correct Age for You or Not - 6
+
+TOTAL POINTS = 27 /= 30
+### End Responding ###

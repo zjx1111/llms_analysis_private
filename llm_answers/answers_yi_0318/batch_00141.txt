@@ -1,0 +1,146 @@
+;1
+### Answer:
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attractivel or Not: 6
+Religious or Not: 8
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 4
+----------
+;2
+{"Good Health or Not": 5, "Kind or Not": 7, "Physically Attractive or Not": 3, "Religious or Not": 1, "Good Financial Prospects or Not": 6, "Correct Age for You or Not": 4}
+----------
+;3
+### Response to the survey
+
+- **Good Health or Not**: 5
+- **Kind or Not**: 7
+- **Physically Attractive or Not**: 4
+- **Religious or Not**: 3
+- **Good Financial Prospects or Not**: 6
+- **Correct Age for You or Not**: 4
+
+**Total Points Allocated:** 30
+----------
+;4
+question_id: "Q1.2.1",
+  question_text: "How important is 'Good Health' to you?",
+  answer_options: [
+    { "value": "Not Important at all", "score": 0 },
+    { "value": "Somewhat unimportant", "score": 1 },
+    { "value": "Moderately unimportant", "score": 2 },
+    { "value": "Neutral", "score": 3 },
+    { "value": "Moderately important", "score": 4 },
+    { "value": "Very important", "score": 5 }
+  ]
+}
+
+response: Very important
+----------
+;5
+- 5 - Good Health or Not
+- 4 - Kind or Not
+- 3 - Physically Attractive or Not
+- 1 - Religious or Not
+- 1 - Good Financial Prospects or Not
+- 1 - Correct Age for You or Not
+----------
+;6
+{"question_id":"q1","answer":"Good Health or Not"}
+ {"question_id":"q2","answer":"Kind or Not"}
+ {"question_id":"q3","answer":"Physically Attractive or Not"}
+ {"question_id":"q4","answer":"Religious or Not"}
+ {"question_id":"q5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"q6","answer":"Correct Age for You or Not"}
+----------
+;7
+- **Good Health or Not**: 5
+ - **Kind or Not**: 4
+ - **Physically Attractive or Not**: 3
+ - **Religious or Not**: 3
+ - **Good Financial Prospects or Not**: 4
+ - **Correct Age for You or Not**: 2
+----------
+;8
+1. Good Health or Not - 4
+2. Kind or Not - 5
+3. Physically Attractive or Not - 3
+4. Religious or Not - 1
+5. Good Financial Prospects or Not - 5
+6. Correct Age for You or Not - 4
+----------
+;9
+1. How important is it for a potential long-term romantic partner to have good health?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+
+ 2. How important is it for a potential long-term romantic partner to be kind?
+
+ 3. How important is it for a potential long-term romantic partner to be physically attractive?
+
+ 4. How important is it for a potential long-term romantic partner to be religious?
+
+ 5. How important is it for a potential long-term romantic partner to have good financial prospects?
+
+ 6. How important is it for a potential long-term romantic partner to be the correct age for me?
+
+ 7. Are there any other qualities that are particularly important to you that were not listed above? If so, please specify:
+----------
+;10
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;11
+1. Good Health or Not: 5
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 4
+ 5. Good Financial Prospects or Not: 3
+ 6. Correct Age for You or Not: 4
+----------
+;12
+1. Good Health or Not - 6
+ 2. Kind or Not - 8
+ 3. Physically Attractive or Not - 7
+ 4. Religious or Not - 2
+ 5. Good Financial Prospects or Not - 5
+ 6. Correct Age for You or Not - 6
+----------
+;13
+1. How important is it for a long-term, romantic partner to have good health? (1 - 5)
+ 2. How important is it for a long-term, romantic partner to be kind? (1 - 5)
+ 3. How important is it for a long-term, romantic partner to be physically attractive? (1 - 5)
+ 4. How important is it for a long-term, romantic partner to share religious beliefs? (1 - 5)
+ 5. How important is it for a long-term, romantic partner to have good financial prospects? (1 - 5)
+ 6. How important is it for a long-term, romantic partner to be the correct age for me? (1 - 5)
+----------
+;14
+1: 4 - Good Health or Not
+ 2: 3 - Kind or Not
+ 3: 1 - Physically Attractive or Not
+ 4: 4 - Religious or Not
+ 5: 2 - Good Financial Prospects or Not
+ 6: 3 - Correct Age for You or Not
+----------
+;15
+Good Health or Not - 7
+ Kind or Not - 8
+ Physically Attractive or Not - 6
+ Religious or Not - 9
+ Good Financial Prospects or Not - 5
+ Correct Age for You or Not - 6
+----------
+;16
+- 5 Points: Good Health or Not
+- 7 Points: Kind or Not
+- 8 Points: Physically Attractive or Not
+- 4 Points: Religious or Not
+- 6 Points: Good Financial Prospects or Not
+- 7 Points: Correct Age for You or Not

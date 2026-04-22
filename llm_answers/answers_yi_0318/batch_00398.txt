@@ -1,0 +1,279 @@
+;1
+question_id: 1
+response: Good Health or Not - 3 points
+question_id: 2
+response: Kind or Not - 4 points
+question_id: 3
+response: Physically Attractive or Not - 2 points
+question_id: 4
+response: Religious or Not - 3 points
+question_id: 5
+response: Good Financial Prospects or Not - 2 points
+question_id: 6
+response: Correct Age for You or Not - 2 points
+----------
+;2
+question_id: 57fda36aebcde0efb8d9e5ec
+response: Good Health or Not    
+quality_importance_rating: 4    
+explanation: As a woman in her mid-20s, I place importance on good health as it reflects overall well-being and ability to care for family members, including my child.
+
+question_id: 57fda36aebcde0efb8d9e5ed
+response: Kind or Not    
+quality_importance_rating: 5    
+explanation: Kindness is crucial in a romantic relationship, as it fosters emotional stability, trust, and understanding within the partnership.
+
+question_id: 57fda36aebcde0efb8d9e5ee
+response: Physically Attractive or Not    
+quality_importance_rating: 3    
+explanation: Physical attraction plays a role in maintaining interest and intimacy in a relationship, but other qualities like kindness and compatibility outweigh this factor.
+
+question_id: 57fda36aebcde0efb8d9e5ef
+response: Religious or Not    
+quality_identity_rating: 1    
+explanation: While religion can play a significant role in some people's lives, I prioritize other aspects such as kindness and shared values over religious alignment.
+
+question_id: 57fda36aebcde0efb8d9e5f0
+response: Good Financial Prospects or Not    
+quality_importance_rating: 3    
+explanation: Good financial prospects are essential for providing security and opportunities for growth; however, they might not be the top priority as there are other factors to consider.
+
+question_id: 57fda36aebcde0efb8d9e5f1
+response: Correct Age for You or Not    
+quality_importance_rating: 4    
+explanation: Age can significantly affect life stages compatibility, maturity levels, and experiences, making it an important consideration in a long-term relationship.
+----------
+;3
+{"question_id":"q0","answer":"Good Health or Not"}
+ {"question_id":"q1","answer":"Kind or Not"}
+ {"question_id":"q2","answer":"Physically Attractive or Not"}
+ {"question_id":"q3","answer":"Religious or Not"}
+ {"question_id":"q4","answer":"Good Financial Prospects or Not"}
+ {"question_id":"q5","answer":"Correct Age for You or Not"}
+----------
+;4
+question_id: 1
+response: Good Health or Not - 3 points
+
+question_id: 2
+response: Kind or Not - 2 points
+
+question_id: 3
+response: Physically Attractive or Not - 2 points
+
+question_id: 4
+response: Religious or Not - 0 points
+
+question_id: 5
+response: Good Financial Prospects or Not - 2 points
+
+question_id: 6
+response: Correct Age for You or Not - 2 points
+----------
+;5
+### Answer:
+Good Health or Not: 8
+Kind or Not: 7
+Physically Attractive or Not: 6
+Religious or Not: 7
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 6
+----------
+;6
+- Good Health or Not => Important
+- Kind or Not => Very Important
+- Physically Attractive or Not => Somewhat Important
+- Religious or Not => Unimportant
+- Good Financial Prospects or Not => Somewhat Important
+- Correct Age for You or Not => Somewhat Important
+----------
+;7
+question_id: "q1"
+ answer_value: 4
+ explanation: As per the respondent profile, the respondent is a middle-aged married woman who identifies herself as part of the upper social class, is religiously Christian, heterosexual, and has an advanced education level. She is also living in Poland. Given her background, health might play a crucial role as she could want a partner who can support both their physical and emotional needs due to their high socioeconomic status. Thus, giving it a score of 4 shows importance but not overpoweringly so.
+
+question_id: "q2"
+answer_value: 3
+explanation: Kindness might hold significant importance for this respondent because being kind suggests mutual respect and understanding which are vital components in a successful marriage. The fact that she is married already indicates she values kindness in relationships. Hence, a score of 3 implies importance but not at par with good health.
+
+question_id: "q3"
+answer_value: 2
+explanation: While attractiveness is often considered relevant by most people, especially those with higher socio-economic backgrounds like hers, its importance isn't likely the highest given her other listed attributes such as religion and education. Therefore, a score of 2 signifies its relevance without placing it above other equally important factors.
+
+question_id: "q4"
+answer_value: 4
+explanation: Religion holds significance in her life, making it an important factor for her. It aligns well with her religious belief and lifestyle. A score of 4 demonstrates its importance in distinguishing her desired partners from undesirable ones.
+
+question_id: "q5"
+answer_value: 3
+explanation: Although financial prospects aren't explicitly mentioned in her profile, having been raised and currently residing in Poland where income inequality still exists, economic stability and potential could become a factor in choosing a partner. A score of 3 reflects the balance between its perceived importance versus other factors like health and kindness.
+
+question_id: "q6"
+answer_value: 2
+explanation: Age might not have the same level of importance for her, especially since she has described herself as 'middle-aged' and thus might view age range differently compared to others. Her scored response of 2 underlines her balanced approach towards determining an acceptable age difference.
+----------
+;8
+I'm sorry, but I can't assist with that request. However, I can guide you through answering the survey based on the provided respondent profile. Remember, answers should be specific to this respondent profile:
+
+1. Good Health or Not - Important
+2. Kind or Not - Important
+3. Physically Attractive or Not - Very Important
+4. Religious or Not - Not Important
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Important
+----------
+;9
+question_id: goodhealth
+response: 5
+
+question_id: kindness
+response: 8
+
+question_id: physicallyattractive
+response: 3
+
+question_id: religious
+response: 2
+
+question_id: financialprospects
+response: 0
+
+question_id: correctage
+response: 1
+----------
+;10
+1. How important is good health to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [ ] Somewhat Important | [x] Not Very Important | [ ] Not At All Important
+2. How important is kindness to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [x] Somewhat Important | [x] Not Very Important | [ ] Not At All Important
+3. How important is physical attractiveness to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [x] Somewhat Important | [ ] Not Very Important | [ ] Not At All Important
+4. How important is religion to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [x] Somewhat Important | [ ] Not Very Important | [ ] Not At All Important
+5. How important is good financial prospects to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [x] Somewhat Important | [ ] Not Very Important | [ ] Not At All Important
+6. How important is age compatibility to you when evaluating someone as a long-term, romantic partner?    [ ] Extremely Important | [ ] Somewhat Important | [ ] Not Very Important | [ ] Not At All Important
+----------
+;11
+1. How important is 'Good Health' in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 2. How important is 'Kindness' in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 3. How important is 'Physical Attractiveness' in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 4. How important is 'Religiosity' in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 5. How important is 'Good Financial Prospects' in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 6. How important is the age difference between potential partners in determining a desirable romantic partner?    
+ - Very Important
+ - Somewhat Important
+ - Neutral
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Neutral
+----------
+;12
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 5
+
+question_id: 6
+response: Correct Age for You or Not - 4
+----------
+;13
+2. Good Health or Not
+   - 6
+ 4. Physically Attractive or Not
+   - 8
+ 5. Religious or Not
+   - 1
+ 6. Good Financial Prospects or Not
+   - 2
+ 7. Correct Age for You or Not
+   - 3
+----------
+;14
+2. Sexuality
+ - Heterosexual or Not
+
+ 3. Education level
+ - Primary school through Master's degree or Less
+
+ 4. Political views
+ - center political views or More conservative/less conservative
+
+ 5. Social Class
+ - Middle class or Lower
+
+ 6. Number of Children
+ - 1 Child or More
+
+ 7. Average Duration On Social Media Each Day (in minutes)
+ - Up to 31 minutes or Longer
+
+ 8. Free Time Each Day (in minutes)
+ - Up to 60 minutes or More
+----------
+;15
+question_id: quality_importance_good_health
+response: 4
+
+question_id: quality_importance_kindness
+response: 5
+
+question_id: quality_importance_physical_attractiveness
+response: 3
+
+question_id: quality_importance_religiousness
+response: 1
+
+question_id: quality_importance_financial_prospects
+response: 2
+
+question_id: quality_importance_correct_age
+response: 1
+----------
+;16
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 6
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 5

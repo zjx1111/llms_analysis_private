@@ -1,0 +1,142 @@
+;1
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 6
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;2
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 6
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 3
+----------
+;3
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 4
+----------
+;4
+}
+Good Health or Not: 8
+Kind or Not: 10
+Physically Attractive or Not: 6
+Religious or Not: 2
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 1
+----------
+;5
+- Kind or Not: 10
+  - Good Health or Not: 8
+  - Correct Age for You or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Physically Attractive or Not: 1
+  - Religious or Not: 0
+----------
+;6
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 2
+----------
+;7
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 3
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 5
+----------
+;8
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;9
+5
+ 20
+ 0
+ 4
+ 6
+ 5<tool_call>
+user
+What qualities you find important when evaluating someone as a long-term, romantic partner.    
+Below are some of the many ways that romantic partners tend to be different from one another.     
+Some of these differences may be very important to you when considering who would be a desirable romantic partner. 
+Other differences may not matter to you.  Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners.  
+Keep in mind: your responses will be limited to a total of 30 points (neither less nor more).  
+This means that in order to add points to one quality, you must take points away from another. 
+So be sure you only give points to qualities that are truly important to you.
+  - Good Health or Not
+  - Kind or Not
+  - Physically Attractive or Not
+  - Religious or Not
+  - Good Financial Prospects or Not
+  - Correct Age for You or Not
+----------
+;10
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 0
+----------
+;11
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 4
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 6
+----------
+;12
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;13
+}- Good Health or Not: 8
+}- Kind or Not: 7
+}- Physically Attractive or Not: 6
+}- Religious or Not: 4
+}- Good Financial Prospects or Not: 5
+}- Correct Age for You or Not: 4
+----------
+;14
+- Good Health or Not: 5
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 7
+- Correct Age for You or Not: 5
+----------
+;15
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 6
+- Religious or Not: 1
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;16
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 0

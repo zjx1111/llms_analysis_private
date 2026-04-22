@@ -1,0 +1,162 @@
+;1
+assistant
+
+10 - Good Health or Not
+8 - Kind or Not
+6 - Physically Attractive or Not
+4 - Religious or Not
+1 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+----------
+;2
+assistant
+
+15
+14
+13
+1
+7
+2
+8
+9
+10
+11
+----------
+;3
+assistant
+
+9
+4
+8
+2
+5
+1
+
+Please go ahead with the next question.
+----------
+;4
+10 - Good Health or Not
+5 - Kind or Not
+4 - Physically Attractive or Not
+3 - Correct Age for You or Not
+2 - Good Financial Prospects or Not
+6 - Religious or Not
+----------
+;5
+assistant
+
+Kind or Not: 8
+Physically Attractive or Not: 6
+Good Health or Not: 5
+Correct Age for You or Not: 4
+Good Financial Prospects or Not: 3
+Religious or Not: 2
+----------
+;6
+assistant
+
+10 - Good Health or Not
+8 - Kind or Not
+6 - Physically Attractive or Not
+4 - Religious or Not
+2 - Good Financial Prospects or Not
+0 - Correct Age for You or Not
+----------
+;7
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Correct Age for You or Not: 6
+Good Health or Not: 4
+Good Financial Prospects or Not: 2
+Religious or Not: 3
+----------
+;8
+assistant
+
+Kind or Not: 15
+Physically Attractive or Not: 5
+Good Health or Not: 5
+Correct Age for You or Not: 3
+Good Financial Prospects or Not: 2
+----------
+;9
+assistant
+
+10 - Good Health or Not
+20 - Kind or Not
+5 - Physically Attractive or Not
+4 - Religious or Not
+8 - Good Financial Prospects or Not
+3 - Correct Age for You or Not
+----------
+;10
+assistant
+
+15
+Kind or Not
+13
+Good Health or Not
+6
+Physically Attractive or Not
+4
+Correct Age for You or Not
+2
+Religious or Not
+1
+Good Financial Prospects or Not
+----------
+;11
+assistant
+
+Kind or Not - 8
+Physically Attractive or Not - 4
+Good Health or Not - 5
+Correct Age for You or Not - 6
+Good Financial Prospects or Not - 3
+Religious or Not - 2
+----------
+;12
+assistant
+
+10 - Kind or Not
+20 - Good Health or Not
+5 - Physically Attractive or Not
+----------
+;13
+assistant
+
+Kind or Not: 10 points
+Physically Attractive or Not: 5 points
+Good Health or Not: 5 points
+Correct Age for You or Not: 4 points
+Good Financial Prospects or Not: 3 points
+Religious or Not: 2 points
+Note: As a single woman aged 22, I prioritize kindness, physical attractiveness, good health, and being around the correct age for me. Financial prospects and religious beliefs play a relatively smaller role in my evaluation of a potential romantic partner.
+----------
+;14
+assistant
+
+15 - Good Health or Not
+10 - Kind or Not
+4 - Physically Attractive or Not
+1 - Religious or Not
+----------
+;15
+assistant
+
+Kind or Not - 10
+Physically Attractive or Not - 5
+Correct Age for You or Not - 5
+Good Health or Not - 5
+Religious or Not - 3
+Good Financial Prospects or Not - 2
+----------
+;16
+assistant
+
+9. Kind or Not
+10. Good Health or Not
+11. Physically Attractive or Not
+20. Correct Age for You or Not

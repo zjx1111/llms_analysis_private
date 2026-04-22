@@ -1,0 +1,18 @@
+# 忽略虚拟环境
+venv/
+output/
+large_scale_cross_cultural_dataset/
+__pycache__/
+*.pyc
+
+# 忽略模型缓存和中间文件
+*.bin
+*.pt
+*.ckpt
+*.log
+*.xlsx
+*.csv
+
+# 忽略本地运行文件
+.env
+.DS_Store

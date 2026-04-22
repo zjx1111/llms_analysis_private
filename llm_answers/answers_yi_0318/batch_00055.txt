@@ -1,0 +1,277 @@
+;1
+### Answer:
+question_id: 1
+Good Health or Not : 4
+question_id: 2
+Kind or Not : 5
+question_id: 3
+Physically Attractive or Not : 3
+question_id: 4
+Religious or Not : 7
+question_id: 5
+Good Financial Prospects or Not : 2
+question_id: 6
+Correct Age for You or Not : 3
+----------
+;2
+question_id: 1
+answer: Good Health or Not - 7
+
+question_id: 2
+answer: Kind or Not - 6
+
+question_id: 3
+answer: Physically Attractive or Not - 5
+
+question_id: 4
+answer: Religious or Not - 6
+
+question_id: 5
+answer: Good Financial Prospects or Not - 5
+
+question_id: 6
+answer: Correct Age for You or Not - 4
+----------
+;3
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 1
+
+question_id: 6
+response: Correct Age for You or Not - 1
+----------
+;4
+### Respondent Profile:
+- Sex: Women
+- Relationship status: In a committed relationship
+- Religion type: Non-Religious
+- Sexual Orientation: Heterosexual
+- Education level: Primary school through Bachelor's degree
+- Political views: Center left political views
+- Social class: Middle class
+- Age: 19.0
+- Birth sex: Female
+- Country lived in: France
+- Employment: Student
+- Children: 0
+- Average duration on social media each day: 360.0 minutes
+- Average duration on watching TV each day: 62.0 minutes
+- Free time each day: 360.0 minutes
+- Mate age: 21.0
+
+---
+
+### Survey Answers:
+
+- **Good Health or Not**: 5 points
+- **Kind or Not**: 4 points
+- **Physically Attractive or Not**: 2 points
+- **Religious or Not**: 1 point
+- **Good Financial Prospects or Not**: 3 points
+- **Correct Age for You or Not**: 4 points
+----------
+;5
+### Task: Answer the survey based on the given respondent profile.
+
+Given the respondent profile, we have the following information about our respondent:
+- **Sex**: Women
+- **Relationship Status**: In a committed relationship
+- **Religion Type**: Non-Religious
+- **Sexual Orientation**: Bisexual
+- **Education Level**: Primary school through Bachelor's degree
+- **Social Class**: Middle class
+- **Age**: 18 years old
+- **Country of Live & Raised**: Greece
+- **Occupation**: Student
+- **Number of Children**: None
+- **Average Duration on Social Media Each Day**: 180 minutes
+- **Average Duration on Watching TV Each Day**: 180 minutes
+- **Free Time Each Day**: 151 minutes
+
+Now, let's evaluate the qualities according to her profile:
+
+1. **Good Health or Not**: Given she has been raised and currently lives in Greece, which might have access to healthcare and social services suitable for all ages, including those with special needs, she might prioritize good health, but it could vary depending on personal experiences or preferences, so I assign this 2 points.
+
+2. **Kind or Not**: Being in a committed relationship suggests she values kindness, possibly giving more importance due to interpersonal dynamics within relationships; hence, I allocate 6 points here.
+
+3. **Physically Attractive or Not**: As someone who identifies as bisexual and living in an environment where physical attraction can play a role in societal interactions, she might place higher value on physical attractiveness, receiving 7 points.
+
+4. **Religious or Not**: As mentioned non-religious, religion wouldn't be a significant factor in her choice of partners, so she receives 0 points here.
+
+5. **Good Financial Prospects or Not**: Considering she is a student, financial prospects might not be the primary concern at this stage of life, thus receiving 4 points.
+
+6. **Correct Age for You or Not**: Given she is 18 years old, age compatibility is likely a consideration, assigning 5 points to this attribute.
+
+The allocated points across all attributes sum up to 2 + 6 + 7 + 0 + 4 + 5 = 24 points, leaving 6 points unallocated. These remaining points should be distributed among the categories most
+----------
+;6
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 6
+
+question_id: 5
+response: Good Financial Prospects or Not - 7
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;7
+question_id: "What qualities you find important when evaluating someone as a long-term, romantic partner."
+    answer: "Good Health or Not -> Important (5 points)",
+    "Kind or Not -> Very Important (10 points)",
+    "Physically Attractive or Not -> Very Important (10 points)",
+    "Religious or Not -> Important (5 points)",
+    "Good Financial Prospects or Not -> Important (5 points)",
+    "Correct Age for You or Not -> Important (5 points)"
+----------
+;8
+### Important Qualities in Long-term Romantic Partner Evaluation
+
+- **Good Health or Not**: 6
+- **Kind or Not**: 8
+- **Physically Attractive or Not**: 3
+- **Religious or Not**: 9
+- **Good Financial Prospects or Not**: 5
+- **Correct Age for You or Not**: 7
+----------
+;9
+### Answer:
+question_id: good_health
+   - Good Health or Not: 4
+question_id: kind
+   - Kind or Not: 5
+question_id: physically_attractive
+   - Physically Attractive or Not: 3
+question_id: religious
+   - Religious or Not: 4
+question_id: financial_prospects
+   - Good Financial Prospects or Not: 2
+question_id: correct_age
+   - Correct Age for You or Not: 1
+----------
+;10
+The respondent profile indicates she identifies as a 22-year-old female from Turkey who practices Islam, has no children, spends about 3 minutes per day on social media and TV, and has approximately 5 hours of free time each day. She's currently a student and identifies as heterosexual. Considering her age, background, religious beliefs, and lifestyle habits, here are her ratings on how important each of the given qualities is when evaluating someone as a long-term romantic partner:
+
+- **Good Health or Not**: 4 Points
+- **Kind or Not**: 6 Points
+- **Physically Attractive or Not**: 3 Points
+- **Religious or Not**: 7 Points
+- **Good Financial Prospects or Not**: 2 Points
+- **Correct Age for You or Not**: 5 Points
+
+Total Points Allocated: 27 / 30
+
+These points represent the importance ranking of each characteristic according to the respondent's personal values and preferences at this point in time. Remember, individual priorities can change over time, so her perspective might evolve as she gains new experiences and learns more about herself.
+----------
+;11
+- Good Health or Not: 4
+ - Kind or Not: 3
+ - Physically Attractive or Not: 3
+ - Religious or Not: 2
+ - Good Financial Prospects or Not: 4
+ - Correct Age for You or Not: 3
+----------
+;12
+Below are my ratings of how important I think each of the listed qualities is in distinguishing desirable partners from undesirable partners. Please note that due to the constraint of a total of 30 points, I have allocated points to those qualities that I believe are most relevant given my own characteristics and life situation.
+
+1. Good Health - 5
+2. Kind - 7
+3. Physically Attractive - 3
+4. Religious - 5
+5. Good Financial Prospects - 2
+6. Correct Age - 4
+
+In this survey, I prioritize aspects such as health, kindness, and religiousness because they align well with my current self and what I value in a romantic partner. Additionally, age appropriateness seems important to me since I am in an established relationship. Physical attractiveness has been rated lower than others, reflecting a belief in other traits being more critical for a lasting partnership. Financial prospects have also been ranked relatively low, indicating that I might place a higher emphasis on personal compatibility and values rather than financial status.
+----------
+;13
+question_id: 1
+response: Good Health or Not - 4 points
+question_id: 2
+response: Kind or Not - 5 points
+question_id: 3
+response: Physically Attractive or Not - 3 points
+question_id: 4
+response: Religious or Not - 6 points
+question_id: 5
+response: Good Financial Prospects or Not - 2 points
+question_id: 6
+response: Correct Age for You or Not - 1 point
+----------
+;14
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 7
+ 3. Physically Attractive or Not -> 4
+ 4. Religious or Not -> 4
+ 5. Good Financial Prospects or Not -> 4
+ 6. Correct Age for You or Not -> 6
+----------
+;15
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 6
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 7
+
+question_id: 5
+response: Good Financial Prospects or Not - 4
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;16
+The task requires me to create an AI responder that answers a set of survey questions based on the given respondent profile. The respondent's information includes their sex, relationship status, religion type, sexual orientation, age, country of residence and upbringing, employment status, number of children, average duration spent on social media and TV per day, and free time available daily.
+
+The task also outlines a survey about qualities that are important when evaluating someone as a long-term romantic partner. It provides a list of six factors that respondents might prioritize when looking for such a partner, including health, kindness, physical attractiveness, religiousness, financial prospects, and compatibility in age. Respondents are instructed to allocate 30 points among these factors, indicating which ones they deem most crucial in determining whether a potential partner is desirable.
+
+Given this context, here is the guideline approach for the responder:
+
+**1. Align with Gender Preference:** Women generally prefer men, so when it comes to Physical Attractiveness, Kindness, and Religion, we should give higher priority.
+
+**2. Consider Relationship Status:** Being Married makes Faithfulness a significant factor, hence we need to assign high importance to 'Kind' and 'Religious'.
+
+**3. Religious Background:** As she is a Christian, 'Religious' could be rated highly.
+
+**4. Age Matters:** For younger adults like her, age can vary significantly, thus 'Correct Age for You' becomes important.
+
+**5. Children:** She has one child; therefore, 'Good Financial Prospects' become relevant because of the need to support a family.
+
+**6. Time Spent on Media and TV:** Her low spending on social media indicates her preference towards traditional forms of entertainment, reducing the weightage for 'Physically Attractive'.
+
+Applying these guidelines:
+
+```
+{
+    "Good Health or Not": 2,
+    "Kind or Not": 8,
+    "Physically Attractive or Not": 3,
+    "Religious or Not": 7,
+    "Good Financial Prospects or Not": 5,
+    "Correct Age for You or Not": 6
+}
+```
+This is just a simple example according to the guideline I outlined. In actual scenarios, the AI responder would require more complex algorithms and possibly data analysis to accurately reflect individual preferences based on the provided

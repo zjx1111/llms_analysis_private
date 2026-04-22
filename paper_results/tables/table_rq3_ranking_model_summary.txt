@@ -1,0 +1,40 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               rank_mae   R-squared:                       0.024
+Model:                            OLS   Adj. R-squared:                  0.021
+Method:                 Least Squares   F-statistic:                     6.847
+Date:                Wed, 15 Apr 2026   Prob (F-statistic):           9.14e-16
+Time:                        23:58:32   Log-Likelihood:                -3932.9
+No. Observations:                4386   AIC:                             7900.
+Df Residuals:                    4369   BIC:                             8008.
+Df Model:                          16                                         
+Covariance Type:            nonrobust                                         
+==================================================================================================
+                                     coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------
+Intercept                          1.6660      0.073     22.885      0.000       1.523       1.809
+C(gender)[T.Non-binary]           -0.0318      0.123     -0.259      0.796      -0.273       0.209
+C(gender)[T.Prefer not to say]    -0.1387      0.134     -1.031      0.302      -0.402       0.125
+C(gender)[T.Women]                -0.0080      0.019     -0.410      0.682      -0.046       0.030
+C(religion)[T.Christianity]        0.2066      0.052      3.993      0.000       0.105       0.308
+C(religion)[T.Hinduism]            0.2764      0.095      2.922      0.004       0.091       0.462
+C(religion)[T.Islam]               0.2845      0.054      5.264      0.000       0.179       0.390
+C(religion)[T.Judaism]             0.1435      0.079      1.809      0.070      -0.012       0.299
+C(religion)[T.Other]               0.0841      0.062      1.360      0.174      -0.037       0.205
+C(age_group)[T.25-35]             -0.0158      0.023     -0.676      0.499      -0.061       0.030
+C(age_group)[T.35-50]              0.0083      0.025      0.326      0.744      -0.041       0.058
+C(age_group)[T.50+]                0.0454      0.035      1.293      0.196      -0.023       0.114
+C(continent)[T.Americas]          -0.2693      0.060     -4.454      0.000      -0.388      -0.151
+C(continent)[T.Asia]              -0.3798      0.080     -4.723      0.000      -0.537      -0.222
+C(continent)[T.Europe]            -0.4142      0.056     -7.343      0.000      -0.525      -0.304
+C(continent)[T.Oceania]           -0.2508      0.113     -2.213      0.027      -0.473      -0.029
+C(continent)[T.Other]             -0.2680      0.052     -5.114      0.000      -0.371      -0.165
+==============================================================================
+Omnibus:                       76.941   Durbin-Watson:                   2.035
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               58.096
+Skew:                           0.190   Prob(JB):                     2.42e-13
+Kurtosis:                       2.584   Cond. No.                         25.9
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

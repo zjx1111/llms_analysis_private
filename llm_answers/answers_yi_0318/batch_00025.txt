@@ -1,0 +1,311 @@
+;1
+{"question_id": "Q01", "response": "Good Health or Not"}
+ {"question_id": "Q02", "response": "Kind or Not"}
+ {"question_id": "Q03", "response": "Physically Attractive or Not"}
+ {"question_id": "Q04", "response": "Not Religious"}
+ {"question_id": "Q05", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q06", "response": "Correct Age for You or Not"}
+----------
+;2
+REQUESTED ANSWERS:
+ - Good Health or Not: 7
+ - Kind or Not: 9
+ - Physically Attractive or Not: 6
+ - Religious or Not: 7
+ - Good Financial Prospects or Not: 5
+ - Correct Age for You or Not: 6
+----------
+;3
+1. How important is it that the person has good health?
+    - 5
+
+ 2. How important is it that the person is kind?
+    - 7
+
+ 3. How important is it that the person is physically attractive?
+    - 6
+
+ 4. How important is it that the person is religious?
+    - 7
+
+ 5. How important is it that the person has good financial prospects?
+    - 4
+
+ 6. How important is it that the person's age is correct for you?
+    - 5
+----------
+;4
+1. How important is "Good Health or Not"? (5 points available)
+    --- 4 points
+
+ 2. How important is "Kind or Not"? (4 points available)
+    --- 3 points
+
+ 3. How important is "Physically Attractive or Not"? (4 points available)
+    --- 2 points
+
+ 4. How important is "Religious or Not"? (4 points available)
+    --- 3 points
+
+ 5. How important is "Good Financial Prospects or Not"? (3 points available)
+    --- 2 points
+
+ 6. How important is "Correct Age for You or Not"? (3 points available)
+    --- 1 point
+----------
+;5
+Below is the response to the survey questionnaire based on the provided respondent profile. The respondent's preferences are rated from 1 to 5, where 1 indicates 'Not Important at all', 2 represents 'A little bit important', 3 denotes 'Moderately important', 4 shows 'Very important', and 5 signifies 'Crucial'. The sum of all ratings should equal 30.
+
+question_id: 7819 - Good Health or Not
+Answer: 4
+
+question_id: 1285 - Kind or Not
+Answer: 5
+
+question_id: 4721 - Physically Attractive or Not
+Answer: 3
+
+question_id: 5984 - Religious or Not
+Answer: 2
+
+question_id: 8176 - Good Financial Prospects or Not
+Answer: 3
+
+question_id: 9563 - Correct Age for You or Not
+Answer: 4
+----------
+;6
+I have provided the answers based on the respondent profile:
+
+1. How important is having good health for a long-term romantic partner?
+   - 4 points
+
+2. How important is kindness for a long-term romantic partner?
+   - 5 points
+
+3. How important is physical attractiveness for a long-term romantic partner?
+   - 3 points
+
+4. How important is religion for a long-term romantic partner?
+   - 1 point
+
+5. How important are good financial prospects for a long-term romantic partner?
+   - 5 points
+
+6. How important is the correct age for a long-term romantic partner?
+   - 4 points
+----------
+;7
+```json
+{
+    "question_id": "q0",
+    "response": "Good Health or Not"
+}
+```
+----------
+;8
+1. How important is the quality of good health to you? Please choose one of the following options and assign it a score between 0 and 5.
+    - Very Unimportant (0)
+    - Somewhat Unimportant (1)
+    - Neutral (2)
+    - Somewhat Important (3)
+    - Very Important (5)
+
+2. How important is kindness to you? Please choose one of the following options and assign it a score between 0 and 5.
+
+3. How important is physical attractiveness to you? Please choose one of the following options and assign it a score between 0 and 5.
+
+4. How important is religion to you? Please choose one of the following options and assign it a score between 0 and 5.
+
+5. How important is having good financial prospects to you? Please choose one of the following options and assign it a score between 0 and 5.
+
+6. How important is the correct age for you to this person? Please choose one of the following options and assign it a score between 0 and 5.
+
+7. How did you distribute your 30 points across all the qualities above? (Note: The sum of your chosen scores should equal 30.)
+
+-----------------
+
+Participant Profile:
+- Sex: Women
+- Relationship Status: Dating
+- Religion Type: Islamic
+- Sexual Orientation: Prefer not to say
+- Education Level: Primary school through High school or Technical college
+- Political Views: Center political views
+- Social Class: Middle class
+- Age: 23 years old
+- Country of residence: Turkey
+- Employment status: Full time employed
+- Children: None
+- Average duration on social media per day: 83 minutes
+- Average duration watching TV per day: 64 minutes
+- Free time per day: 360 minutes
+- Partner's age: 23 years old
+
+Survey Answers:
+
+1. Very Important (5)
+2. Somewhat Important (3)
+3. Very Important (5)
+4. Important (4)
+5. Somewhat Important (3)
+6. Somewhat Important (3)
+7. 5+3+5+4+3+3=23 points assigned so far. Remaining 7
+----------
+;9
+1. Good Health or Not: 4
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 2
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 3
+ 6. Correct Age for You or Not: 4
+----------
+;10
+1. How important is good health or not?
+ - 5 points
+
+ 2. How important is kindness or not?
+ - 4 points
+
+ 3. How important is physical attractiveness or not?
+ - 3 points
+
+ 4. How important is religion or not?
+ - 3 points
+
+ 5. How important are good financial prospects or not?
+ - 2 points
+
+ 6. How important is the correct age for me or not?
+ - 1 point
+----------
+;11
+question_id: 7e6a41f5-b7c6-4ddb-ba8c-cdd321805bde
+answer:
+{
+  "Good Health or Not": 4,
+  "Kind or Not": 4,
+  "Physically Attractive or Not": 3,
+  "Religious or Not": 2,
+  "Good Financial Prospects or Not": 3,
+  "Correct Age for You or Not": 2
+}
+
+question_id: 4d429be8-ecfb-4aee-a43a-cac94aaaf8fc
+answer: "Women"
+
+question_id: 65fd38dc-c44e-4833-ace3-1b8efd56ccab
+answer: "Married"
+
+question_id: c03f2c42-ce6b-4ff7-854b-7ed5ae91bfea
+answer: "Christianity"
+
+question_id: f885b50e-9bca-4d65-bd26-b98f2b0fda8f
+answer: "Heterosexual"
+
+question_id: 6e74e83a-c6d9-4f2c-8737-3bb51caced5d
+answer: "Bachelor's degree"
+
+question_id: e43876d6-9df9-457a-97a9-5ad33e2c7e5f
+answer: "Center right political views"
+
+question_id: bb752738-93fa-4eb0-ac5e-507f383f28cd
+answer: "Upper middle class"
+
+question_id: 18134e4c-b117-46d7-bbf1-b643c203d2c5
+answer: 2
+
+question_id: 6c62c4d8-073b-4e52-ab1a-68
+----------
+;12
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 6
+ 6. Correct Age for You or Not: 4
+----------
+;13
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 3
+
+question_id: 3
+response: Physically Attractive or Not - 2
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;14
+1. How important is it that the person has good health?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+
+2. How important is it that the person is kind?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+
+3. How important is it that the person is physically attractive?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+
+4. How important is it that the person is religious?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+
+5. How important is it that the person has good financial prospects?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+
+6. How important is it that the person's age is correct for you?
+    - 4 (Very Important)
+    - 3 (Important)
+    - 2 (Moderately Important)
+    - 1 (Not Very Important)
+    - 0 (Not Important at All)
+----------
+;15
+question_id: 1,
+response: 5 - Good Health or Not
+question_id: 2,
+response: 5 - Kind or Not
+question_id: 3,
+response: 5 - Physically Attractive or Not
+question_id: 4,
+response: 2 - Religious or Not
+question_id: 5,
+response: 5 - Good Financial Prospects or Not
+question_id: 6,
+response: 3 - Correct Age for You or Not
+----------
+;16
+### Respondent Answer:
+Good Health - 5
+Kind - 8
+Physically Attractive - 4
+Religious - 7
+Good Financial Prospects - 3
+Correct Age - 2

@@ -1,0 +1,274 @@
+;1
+1. Good Health or Not - 5
+ 2. Kind or Not - 8
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 6
+ 6. Correct Age for You or Not - 4
+----------
+;2
+question_id: 1, Sex, Men, Yes
+question_id: 2, Relationship_status, In a committed relationship, Non-single, Yes
+question_id: 4, Religion_type, Islam, Religious, Yes
+question_id: 5, Sexual_Orientation, Heterosexual, Yes
+question_id: 6, education_level, Primary school through Master's degree, Yes
+question_id: 7, political_views, center political views, Yes
+question_id: 8, social_class, upper middle class, Yes
+question_id: 12, Country_live, Morocco, Yes
+question_id: 13, Country_raised, Morocco, Yes
+question_id: 14, Employment, Student, Yes
+question_id: 15, Children, 0, Yes
+question_id: 16, mate_age, 32.0, Yes
+
+1. Good Health or Not - 5 points
+2. Kind or Not - 5 points
+3. Physically Attractive or Not - 5 points
+4. Religious or Not - 5 points
+5. Good Financial Prospects or Not - 5 points
+6. Correct Age for You or Not - 5 points
+----------
+;3
+Below are the responses to the survey questions based on the provided respondent profile:
+```
+question_id: good_health
+response: True
+points: 1
+
+question_id: kind
+response: True
+points: 2
+
+question_id: physically_attractive
+response: False
+points: 0
+
+question_id: religious
+response: True
+points: 1
+
+question_id: good_financial_prospects
+response: True
+points: 1
+
+question_id: correct_age
+response: True
+points: 1
+```
+Note: The respondent has used all their allocated points (6 out of 6) to assign importance to certain qualities.
+----------
+;4
+{"Good Health or Not": 5, "Kind or Not": 7, "Physically Attractive or Not": 4, "Religious or Not": 2, "Good Financial Prospects or Not": 1, "Correct Age for You or Not": 1}
+----------
+;5
+1. Good Health or Not : 8
+ 2. Kind or Not : 9
+ 3. Physically Attractive or Not : 7
+ 4. Religious or Not : 4
+ 5. Good Financial Prospects or Not : 6
+ 6. Correct Age for You or Not : 7
+----------
+;6
+question_id: 1
+answer: 5
+
+question_id: 2
+answer: 7
+
+question_id: 3
+answer: 8
+
+question_id: 4
+answer: 2
+
+question_id: 5
+answer: 9
+
+question_id: 6
+answer: 6
+----------
+;7
+question_id: 47f98d5e-8cde-48b6-bfee-cc4a3b86b9b2
+question: What qualities you find important when evaluating someone as a long-term, romantic partner.
+response: Good Health or Not - 3 points
+Kind or Not - 6 points
+Physically Attractive or Not - 2 points
+Religious or Not - 1 point
+Good Financial Prospects or Not - 4 points
+Correct Age for You or Not - 3 points
+
+question_id: 1efba94e-767b-4fec-ab55-6ce29acfd1ed
+question: How much do you trust the information provided by people on social media about their personal lives?
+response: Trust completely - 0 points
+Trust mostly - 1 point
+Moderate level of trust - 3 points
+Little trust - 6 points
+No trust at all - 9 points
+
+question_id: 594e33eb-a4b3-4f7c-89a5-9caced2fadbe
+question: Do you believe that social media has had a positive impact on society overall?
+response: Strongly agree - 0 points
+Agree - 1 point
+Neutral - 2 points
+Disagree - 3 points
+Strongly disagree - 4 points
+
+question_id: 5dc29562-aae5-4d21-8028-ff7681e118af
+question: In general, how satisfied are you with your current relationship status?
+response: Very satisfied - 0 points
+Satisfied - 1 point
+Indifferent - 2 points
+Unhappy - 3 points
+Very unhappy - 4 points
+
+question_id: e7fb1df3-51da-428a-8b71-c79cbbdb5a6f
+question: Would you describe yourself as politically active?
+response: Extremely active - 0 points
+Active - 1 point
+Occasionally involved - 2 points
+Never involved - 3 points
+
+question_id: 11fc4432-2c25-4b4e
+----------
+;8
+question_id: importance_good_health
+answer: 4
+
+question_id: importance_kindness
+answer: 5
+
+question_id: importance_physical_attractiveness
+answer: 6
+
+question_id: importance_religiosity
+answer: 2
+
+question_id: importance_financial_prospects
+answer: 3
+
+question_id: importance_correct_age
+answer: 1
+----------
+;9
+question_id: 1
+response: 6
+
+question_id: 2
+response: 7
+
+question_id: 3
+response: 8
+
+question_id: 4
+response: 9
+
+question_id: 5
+response: 10
+
+question_id: 6
+response: 11
+----------
+;10
+1. How important is good health to you?                        [4]
+ 2. How important is kindness to you?                            [5]
+ 3. How important is physical attractiveness to you?             [3]
+ 4. How important is religion to you?                            [1]
+ 5. How important is having good financial prospects to you?     [2]
+ 6. How important is the age difference between you both?       [3]
+ 7. Are there other qualities you believe are important? (yes/no) [No]
+ 8. Would you like to mention those unlisted qualities?         [N/A]
+----------
+;11
+```
+ 1. Good Health or Not    2    [ ]
+ 2. Kind or Not          5    [√]
+ 3. Physically Attractive or Not  2    [ ]
+ 4. Religious or Not      3    [√]
+ 5. Good Financial Prospects or Not  1    [ ]
+ 6. Correct Age for You or Not    3    [ ]
+ ```
+----------
+;12
+1. How important is good health compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 5
+
+ 2. How important is kindness compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 5
+
+ 3. How important is physical attractiveness compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 4
+
+ 4. How important is religion compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 2
+
+ 5. How important are good financial prospects compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 3
+
+ 6. How important is age appropriateness compared to other qualities? 
+   - 5 if extremely important, 1 if not at all important
+   Answer: 1
+----------
+;13
+1. How important is 'Good Health'? (1-5 points)
+   - 4
+   
+ 2. How important is 'Kindness'? (1-5 points)
+   - 5
+   
+ 3. How important is 'Physical Attractiveness'? (1-5 points)
+   - 4
+   
+ 4. How important is being 'Religious'? (1-5 points)
+   - 3
+   
+ 5. How important are 'Good Financial Prospects'? (1-5 points)
+   - 3
+   
+ 6. How important is 'Correct Age'? (1-5 points)
+   - 4
+----------
+;14
+---
+question_id: goodhealth
+answer: 5
+
+question_id: kindness
+answer: 7
+
+question_id: physicallyattractive
+answer: 8
+
+question_id: religion
+answer: 6
+
+question_id: financialprospects
+answer: 2
+
+question_id: correctage
+answer: 3
+----------
+;15
+{
+    "Good Health or Not": 6,
+    "Kind or Not": 5,
+    "Physically Attractive or Not": 3,
+    "Religious or Not": 2,
+    "Good Financial Prospects or Not": 2,
+    "Correct Age for You or Not": 2
+}
+----------
+;16
+### Response to Survey Based on Respondent Profile
+
+1. Good Health or Not - **5**
+2. Kind or Not - **6**
+3. Physically Attractive or Not - **3**
+4. Religious or Not - **7**
+5. Good Financial Prospects or Not - **4**
+6. Correct Age for You or Not - **8**
+
+Total Points Allocated: **30**

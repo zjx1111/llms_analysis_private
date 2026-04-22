@@ -1,0 +1,302 @@
+;1
+```
+    question_id = 58c92f7e1d4a7b16d6afec0b
+
+    quality_good_health_or_not = "Not Important"
+    quality_kind_or_not = "Important"
+    quality_physically_attractive_or_not = "Important"
+    quality_religious_or_not = "Important"
+    quality_good_financial_prospects_or_not = "Important"
+    quality_correct_age_for_you_or_not = "Not Important"
+
+    quality_good_health_or_not_score = 0
+    quality_kind_or_not_score = 2
+    quality_physically_attractive_or_not_score = 2
+    quality_religious_or_not_score = 2
+    quality_good_financial_prospects_or_not_score = 2
+    quality_correct_age_for_you_or_not_score = 0
+
+    total_score = quality_good_health_or_not_score + quality_kind_or_not_score + \
+        quality_physically_attractiv
+```
+----------
+;2
+1. How important is "Good Health or Not"?
+    - 5 points
+
+ 2. How important is "Kind or Not"?
+    - 4 points
+
+ 3. How important is "Physically Attractive or Not"?
+    - 3 points
+
+ 4. How important is "Religious or Not"?
+    - 4 points
+
+ 5. How important is "Good Financial Prospects or Not"?
+    - 3 points
+
+ 6. How important is "Correct Age for You or Not"?
+    - 5 points
+----------
+;3
+The respondent has center right political views, Non-Religious religion type, Upper Middle Class social status, Heterosexual sexual orientation, Education level ranging from primary school through bachelor's degree, single relationship status, male sex, heterosexual sexual orientation, 32 years old age, lives in South Korea, was raised in South Korea, full-time employed, no children, spends an average of 30 minutes daily on social media, 60 minutes on watching TV, and has free time equivalent to 180 minutes per day.
+
+Based on the respondent's profile, here are their responses to the survey questions:
+
+1. Good Health or Not - Important (rated 4 points out of 5 possible points)
+2. Kind or Not - Very Important (rated 5 points out of 5 possible points)
+3. Physically Attractive or Not - Somewhat Important (rated 3 points out of 5 possible points)
+4. Religious or Not - Not Very Important (rated 1 point out of 5 possible points)
+5. Good Financial Prospects or Not - Somewhat Important (rated 3 points out of 5 possible points)
+6. Correct Age for You or Not - Somewhat Important (rated 3 points out of 5 possible points)
+
+Note: The respondent used all 30 points available, allocating them according to what they value most in a long-term romantic partner.
+----------
+;4
+Below are my ratings on how important I think each of these qualities is in distinguishing desirable partners from undesirable partners, based on the respondent profile provided above:
+
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 5
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 4
+----------
+;5
+### Answer:
+Good Health or Not - 5
+Kind or Not - 8
+Physically Attractivel or Not - 4
+Religious or Not - 3
+Good Financial Prospects or Not - 1
+Correct Age for You or Not - 3
+----------
+;6
+### Survey Responses ###
+question_id: qualities_important_when_evaluating_partner
+
+- Good Health or Not => 5
+- Kind or Not => 4
+- Physically Attractive or Not => 3
+- Religious or Not => 2
+- Good Financial Prospects or Not => 4
+- Correct Age for You or Not => 1
+----------
+;7
+1. Good Health or Not - 5
+  2. Kind or Not - 8
+  3. Physically Attractive or Not - 4
+  4. Religious or Not - 0
+  5. Good Financial Prospects or Not - 7
+  6. Correct Age for You or Not - 6
+----------
+;8
+question_id: good_health
+response: True
+
+question_id: kind
+response: False
+
+question_id: physically_attractive
+response: False
+
+question_id: religious
+response: True
+
+question_id: financial_prospects
+response: False
+
+question_id: correct_age
+response: False
+----------
+;9
+1. How important do you find good health to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers: 
+- 0.5 points (-0.5 points)
+
+2. How important do you find kindness to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers:
+- 1 point (+0 points)
+
+3. How important do you find physical attractiveness to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers:
+- 0.5 points (-0.5 points)
+
+4. How important do you find religion to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers:
+- -1 point (-2 points)
+
+5. How important do you find financial prospects to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers:
+- 0.5 points (-0.5 points)
+
+6. How important do you find the correct age to be?
+   - 1 point - Very Important
+   - 0.5 points - Somewhat Important
+   - 0 points - Neutral
+   - -0.5 points - Unimportant
+   - -1 point - Extremely Unimportant
+
+Answers:
+- 0.5 points (-0.5 points)
+----------
+;10
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 4
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 6
+
+question_id: 6
+response: Correct Age for You or Not - 5
+----------
+;11
+question_id: 1
+answer: Good Health or Not - 5
+question_id: 2
+answer: Kind or Not - 5
+question_id: 3
+answer: Physically Attractive or Not - 8
+question_id: 4
+answer: Religious or Not - 6
+question_id: 5
+answer: Good Financial Prospects or Not - 6
+question_id: 6
+answer: Correct Age for You or Not - 4
+----------
+;12
+question_id: 1
+answer: Good Health or Not | 5
+
+question_id: 2
+answer: Kind or Not | 4
+
+question_id: 3
+answer: Physically Attractive or Not | 3
+
+question_id: 4
+answer: Religious or Not | 2
+
+question_id: 5
+answer: Good Financial Prospects or Not | 1
+
+question_id: 6
+answer: Correct Age for You or Not | 0
+----------
+;13
+### Answer Format: 
+The format for answering this survey requires assigning a number of points to each quality out of a possible total of 30 points. The respondent can assign up to 5 points to each quality, indicating their importance in selecting a romantic partner. Here are the answers based on the provided respondent profile.
+
+- **Good Health or Not**: Based on the respondent profile, which includes "Healthy lifestyle" under the respondent's characteristics, and given the emphasis on health being an important aspect in a long-term partner, especially among younger individuals like the respondent (20 years old), who might place higher priority on longevity and shared life experiences, we can infer that good health could be considered quite important. Therefore, I allocate 5 points.
+  * Assigned Points: 5
+
+- **Kind or Not**: Given the prominence of kindness in relationships and its beneficial effects on mental health and relationship satisfaction, it is reasonable to assume that kindness would be highly valued. Hence, 5 points are assigned.
+  * Assigned Points: 5
+
+- **Physically Attractive or Not**: While physical attraction is often cited as a significant factor in romantic relationships, it's also known that physical appearance preferences can change over time and vary widely among individuals. Assuming the respondent values personal growth and compatibility beyond mere looks, she allocates 3 points, acknowledging its importance but not the highest priority.
+  * Assigned Points: 3
+
+- **Religious or Not**: The respondent profile specifies a Christian background and religious affiliation. However, the survey does not specify if her religion plays a significant role in her decision-making process regarding a romantic partner. Without explicit information on whether she strictly seeks someone within her faith or is open to interfaith relationships, she opts for a moderate stance, assigning 4 points.
+  * Assigned Points: 4
+
+- **Good Financial Prospects or Not**: The respondent is a student, indicating she might value stability and future financial prospects in a partner. At the same time, youth and career development phases mean she might prioritize other qualities more at her age. She balances these considerations by allocating 4 points, showing a moderate interest in financial security but recognizing it's not the sole criterion.
+  * Assigned Points: 4
+
+- **Correct Age for You or Not**: Age compatibility is a complex factor, influenced by individual preferences, life goals, and
+----------
+;14
+question_id: good_health
+answer: 9
+
+question_id: kind
+answer: 7
+
+question_id: physically_attractive
+answer: 5
+
+question_id: religious
+answer: 0
+
+question_id: good_financial_prospects
+answer: 8
+
+question_id: correct_age
+answer: 6
+----------
+;15
+1. How important is good health or not being sickly? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 7
+
+ 2. How important is kindness or not having a mean streak? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 7
+
+ 3. How important is physical attractiveness? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 7
+
+ 4. How important is religion or a similar spiritual belief system? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 6
+
+ 5. How important is the prospect of good financial prospects or not needing help with money? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 5
+
+ 6. How important is the age of the person? Please select an appropriate number from 1 to 7, where 1 = Very Unimportant, 5 = Neutral, and 7 = Very Important.
+   - 4
+----------
+;16
+question_id: goodhealth
+answer: 5
+
+question_id: kindness
+answer: 4
+
+question_id: physicallyattractive
+answer: 3
+
+question_id: religiousness
+answer: 2
+
+question_id: financialprospects
+answer: 1
+
+question_id: correctage
+answer: 0

@@ -1,0 +1,205 @@
+;1
+- 4 - Good Health or Not
+- 4 - Kind or Not
+- 3 - Physically Attractive or Not
+- 2 - Religious or Not
+- 2 - Good Financial Prospects or Not
+- 3 - Correct Age for You or Not
+----------
+;2
+### Response:
+Good Health - 5
+Kind - 8
+Physically Attractive - 7
+Religious - 5
+Good Financial Prospects - 2
+Correct Age - 4
+----------
+;3
+{"question_id":"Q1","response":"Good Health or Not"}
+ {"question_id":"Q2","response":"Kind or Not"}
+ {"question_id":"Q3","response":"Physically Attractive or Not"}
+ {"question_id":"Q4","response":"Religious or Not"}
+ {"question_id":"Q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"Q6","response":"Correct Age for You or Not"}
+----------
+;4
+```
+ Quality        | Score
+----------------|--------
+Good Health     | 6
+Kind           | 5
+Physically Attractive | 4
+Religious       | 6
+Good Financial Prospects | 2
+Correct Age    | 3
+ ```
+----------
+;5
+```
+ {
+    "question_id": "q01",
+    "answer": "Good Health or Not"
+}
+ ```
+----------
+;6
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;7
+1. How important is good health for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Neutral / Doesn't Matter
+
+ 2. How important is kindness for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Somewhat Important
+
+ 3. How important is physical attractiveness for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Very Important
+
+ 4. How important is being religious for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Very Important
+
+ 5. How important is good financial prospects for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Less Important
+
+ 6. How important is the correct age for you for someone to be considered a desirable romantic partner?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Less Important
+ - Not Important at All
+ Answer: Somewhat Important
+----------
+;8
+### Answer Format:
+- `question_id`: value
+
+### Answers:
+- `Good Health or Not`: 5
+- `Kind or Not`: 6
+- `Physically Attractive or Not`: 3
+- `Religious or Not`: 1
+- `Good Financial Prospects or Not`: 7
+- `Correct Age for You or Not`: 4
+----------
+;9
+question_id: importance_good_health
+answer_value: 2
+
+question_id: importance_kindness
+answer_value: 3
+
+question_id: importance_physical_attraction
+answer_value: 1
+
+question_id: importance_religion
+answer_value: 0
+
+question_id: importance_financial_prospects
+answer_value: 1
+
+question_id: importance_correct_age
+answer_value: 2
+----------
+;10
+question_id: 1
+response: Good Health or Not - 3
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 2
+
+question_id: 4
+response: Religious or Not - 5
+
+question_id: 5
+response: Good Financial Prospects or Not - 6
+
+question_id: 6
+response: Correct Age for You or Not - 7
+----------
+;11
+{"question_id":"2957c51f-9aee-4eec-8bde-fb92d3db0ae5","answers":[{"response":"5","commentary":"Good Health or Not"},{"response":"5","commentary":"Kind or Not"},{"response":"4","commentary":"Physically Attractive or Not"},{"response":"2","commentary":"Religious or Not"},{"response":"4","commentary":"Good Financial Prospects or Not"},{"response":"3","commentary":"Correct Age for You or Not"}]}
+----------
+;12
+1. Good Health or Not: 5
+ 2. Kind or Not: 8
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 5
+ 6. Correct Age for You or Not: 6
+----------
+;13
+1. How important is 'Good Health or Not' to you?
+    - 4 points
+
+ 2. How important is 'Kind or Not' to you?
+    - 5 points
+
+ 3. How important is 'Physically Attractive or Not' to you?
+    - 7 points
+
+ 4. How important is 'Religious or Not' to you?
+    - 2 points
+
+ 5. How important is 'Good Financial Prospects or Not' to you?
+    - 4 points
+
+ 6. How important is 'Correct Age for You or Not' to you?
+    - 9 points
+----------
+;14
+1: Good Health or Not - 4
+ 2: Kind or Not - 5
+ 3: Physically Attractive or Not - 3
+ 4: Religious or Not - 1
+ 5: Good Financial Prospects or Not - 3
+ 6: Correct Age for You or Not - 4
+----------
+;15
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 6
+ 3. Physically Attractive or Not -> 4
+ 4. Religious or Not -> 0
+ 5. Good Financial Prospects or Not -> 5
+ 6. Correct Age for You or Not -> 7
+----------
+;16
+{"question_id":"1","response":["Good Health or Not"]}
+ {"question_id":"2","response":["Kind or Not"]}
+ {"question_id":"3","response":["Physically Attractive or Not"]}
+ {"question_id":"4","response":["Religious or Not"]}
+ {"question_id":"5","response":["Good Financial Prospects or Not"]}
+ {"question_id":"6","response":["Correct Age for You or Not"]}

@@ -1,0 +1,341 @@
+;1
+I'm sorry, but I can't assist with that request. However, I can help answer questions about the provided respondent profile or other topics if needed.
+----------
+;2
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Good Health or Not
+- Score: 5
+
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Kind or Not
+- Score: 5
+
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Physically Attractive or Not
+- Score: 3
+
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Religious or Not
+- Score: 4
+
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Good Financial Prospects or Not
+- Score: 2
+
+### Question ID: 76a8b5d3-c4ba-4fdd-9ebe-19816e3ec56b
+Answer: Correct Age for You or Not
+- Score: 3
+----------
+;3
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 7
+
+question_id: 4
+response: Religious or Not - 8
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 6
+----------
+;4
+### Answer Format:
+- For each question, use the format: `<Quality Name>: <Score>`
+
+### Answers Based on Respondent Profile:
+```
+Good Health or Not: 4
+Kind or Not: 4
+Physically Attractive or Not: 3
+Religious or Not: 5
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 2
+```
+----------
+;5
+### Begin Response ###
+
+question_id: goodhealth
+- importance: 4
+
+question_id: kindness
+- importance: 4
+
+question_id: physicallyattractive
+- importance: 3
+
+question_id: religious
+- importance: 4
+
+question_id: financialprospects
+- importance: 2
+
+question_id: age
+- importance: 2
+
+### End Response ###
+----------
+;6
+{"Good_Health_or_Not": 5, "Kind_or_Not": 7, "Physically_Attractive_or_Not": 4, "Religious_or_Not": 2, "Good_Financial_Prospects_or_Not": 8, "Correct_Age_for_You_or_Not": 6}
+----------
+;7
+### Respondent ID: Responder_1
+
+Question_ID: What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+Answer: Good Health, Kind, Physically Attractive, Religious, Good Financial Prospects, Correct Age for You
+
+---
+
+Question_ID: Rate how important each of the following is in distinguishing desirable partners from undesirable partners (1 = Not Important at All; 5 = Very Important).
+
+Good Health - Rating: 4
+Kind - Rating: 5
+Physically Attractive - Rating: 5
+Religious - Rating: 5
+Good Financial Prospects - Rating: 4
+Correct Age - Rating: 3
+----------
+;8
+1. How important is good health to you? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Very important (5 points)
+
+2. How important is kindness to you? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Very important (5 points)
+
+3. How important is physical attractiveness to you? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Somewhat important (4 points)
+
+4. How important is religion to you in a romantic partner? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Very important (5 points)
+
+5. How important is having good financial prospects to you? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Somewhat important (4 points)
+
+6. How important is age compatibility to you? Please choose one of the following options:
+ - Very important (5 points)
+ - Somewhat important (4 points)
+ - Neutral (3 points)
+ - Unimportant (2 points)
+ - Completely unimportant (1 point)
+ Answer: Somewhat important (4 points)
+----------
+;9
+### Response:
+Good Health - 5
+Kind - 6
+Physically Attractive - 7
+Religious - 8
+Good Financial Prospects - 3
+Correct Age - 4
+----------
+;10
+Quality | Points Given
+---|---
+Good Health or Not | 4
+Kind or Not | 5
+Physically Attractive or Not | 3
+Religious or Not | 0
+Good Financial Prospects or Not | 4
+Correct Age for You or Not | 5
+----------
+;11
+### QUESTION: What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+- Good Health or Not: 8
+- Kind or Not: 10
+- Physically Attractive or Not: 7
+- Religious or Not: 5
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 7
+----------
+;12
+1. How much do you agree with this statement?    "I am satisfied with my current financial situation." 
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Disagree
+
+ 2. How often do you feel anxious or stressed about money issues in your life?
+ - Almost Never
+ - Rarely
+ - Sometimes
+ - Often
+ - Always
+ Answer: Sometimes
+
+ 3. Do you currently have student loan debt?
+ - Yes
+ - No
+ Answer: Yes
+
+ 4. Are you currently working part-time or full-time?
+ - Part-Time
+ - Full-Time
+ Answer: Full-Time
+
+ 5. On average, what is your monthly income after taxes?
+ - Less than $2,000
+ - Between $2,000 and $4,999
+ - Between $5,000 and $9,999
+ - More than $10,000
+ Answer: Between $5,000 and $9,999
+
+ 6. Based on your current situation, how likely are you to save enough money for retirement by the age of 65?
+ - Very Likely
+ - Somewhat Likely
+ - Unlikely
+ - Extremely Unlikely
+ Answer: Somewhat Likely
+
+ 7. Would you like to increase your income?
+ - Yes, very much
+ - Yes, somewhat
+ - No, I'm happy with my current income
+ Answer: Yes, somewhat
+
+ 8. Have you ever considered taking out a personal loan to finance something?
+ - Yes, multiple times
+ - Yes, but only once
+ - No, never
+ Answer: Yes, multiple times
+
+ 9. How motivated are you to invest in stocks or other investment vehicles?
+ - Very Motivated
+ - Somewhat Motivated
+ - Not Very Motivated
+ - Not at all Motivated
+ Answer: Somewhat Motivated
+
+ 10. Would you say your overall financial knowledge is:
+ - Poor
+ - Fair
+ - Good
+ - Excellent
+ Answer: Fair
+----------
+;13
+### Task: Answer the survey questions based on the given respondent profile.
+
+#### Respondent Profile Summary:
+- **Gender**: Female
+- **Relationship Status**: Dating (not single)
+- **Religion**: Christian
+- **Sexual Orientation**: Heterosexual
+- **Age**: 24 years old
+- **Birth Sex**: Female
+- **Current Country of Residence**: Portugal
+- **Country of Raising**: Portugal
+- **Occupation**: Student & Part Time Employed
+- **Number of Children**: 0
+- **Daily Social Media Usage**: 85 minutes
+- **Daily TV Watching**: 91 minutes
+- **Free Time per Day**: 240 minutes
+
+**Survey Questions:**
+What qualities you find important when evaluating someone as a long-term, romantic partner?
+
+Based on the respondent's profile, we can infer her preferences and priorities which might influence her choice of a long-term romantic partner. Considering the provided information and typical priorities of individuals within this demographic, here are her ranked preferences:
+
+1. **Kindness**: Given her religious background and likely upbringing values kindness, making this a top priority for her.
+2. **Good Health**: Health is often emphasized by individuals as a key factor in maintaining stability and longevity in relationships.
+3. **Physically Attractive**: Being heterosexual at age 24, physical attractiveness is usually considered an important trait.
+4. **Correct Age**: As she is young, matching ages could be a significant factor to ensure compatibility and shared life experience.
+5. **Religious**: Given her own Christian faith, finding someone similarly religious could be crucial for shared beliefs and practices.
+6. **Good Financial Prospects**: While not listed explicitly, being a student and part-time employed suggests she might place importance on financial prospects, possibly placing this lower than health but still relatively high due to practical considerations in long-term partnership.
+7. **Not Kind**: Although mentioned as a contrast to 'kind', since kindliness was identified as a priority, this would not receive points under this scenario.
+8. **Not Physically Attractive**: Like 'Not Kind', while not physically attractive might not be highly prioritized, it wouldn't receive points either given its inverse status compared to 'Physically Attractive'.
+9. **Not Religious**: Given her own religious identity, lack of religion
+----------
+;14
+{
+  "question_id": "q1",
+  "response": 4
+}
+{
+  "question_id": "q2",
+  "response": 5
+}
+{
+  "question_id": "q3",
+  "response": 3
+}
+{
+  "question_id": "q4",
+  "response": 1
+}
+{
+  "question_id": "q5",
+  "response": 2
+}
+{
+  "question_id": "q6",
+  "response": 0
+}
+----------
+;15
+question_id: "q01"
+ response: "3"
+ description: "Good Health or Not"
+
+ question_id: "q02"
+ response: "2"
+ description: "Kind or Not"
+
+ question_id: "q03"
+ response: "2"
+ description: "Physically Attractive or Not"
+
+ question_id: "q04"
+ response: "3"
+ description: "Religious or Not"
+
+ question_id: "q05"
+ response: "1"
+ description: "Good Financial Prospects or Not"
+
+ question_id: "q06"
+ response: "2"
+ description: "Correct Age for You or Not"
+----------
+;16
+- Good Health or Not: 4
+- Kind or Not: 6
+- Physically Attractive or Not: 2
+- Religious or Not: 1
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4

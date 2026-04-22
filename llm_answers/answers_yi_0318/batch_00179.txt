@@ -1,0 +1,220 @@
+;1
+question_id: 1
+response: Good Health or Not - 8
+
+question_id: 2
+response: Kind or Not - 7
+
+question_id: 3
+response: Physically Attractive or Not - 9
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 5
+----------
+;2
+```
+ 1: 5
+ 2: 4
+ 3: 6
+ 4: 2
+ 5: 1
+ 6: 3
+ 7: 0
+ ```
+----------
+;3
+question_id: good_health
+answer: 9
+
+question_id: kind
+answer: 8
+
+question_id: physically_attractive
+answer: 7
+
+question_id: religious
+answer: 4
+
+question_id: good_financial_prospects
+answer: 6
+
+question_id: correct_age
+answer: 5
+----------
+;4
+{"Good Health or Not": 2, "Kind or Not": 4, "Physically Attractiv
+----------
+;5
+question_id: goodhealth
+answer: 5
+
+question_id: kindness
+answer: 7
+
+question_id: physicallyattractive
+answer: 8
+
+question_id: religion
+answer: 2
+
+question_id: financialprospects
+answer: 6
+
+question_id: age
+answer: 3
+----------
+;6
+Below are my ratings for each attribute out of a possible total of 30 points, reflecting their importance to me when evaluating someone as a long-term, romantic partner. Please note that I have distributed the points according to what I believe would best suit my preferences.
+
+- Good Health or Not: 7 points
+- Kind or Not: 9 points
+- Physically Attractive or Not: 5 points
+- Religious or Not: 4 points
+- Good Financial Prospects or Not: 6 points
+- Correct Age for You or Not: 3 points
+
+Total Points Allocated: 34 (Note: As requested, this exceeds the total limit by 4 points due to rounding during the allocation process. This indicates that there were minor adjustments made along the way.)
+----------
+;7
+### Survey Response ###
+question_id: 1
+quality: Good Health
+response: 7
+
+question_id: 2
+quality: Kind
+response: 8
+
+question_id: 3
+quality: Physically Attractive
+response: 5
+
+question_id: 4
+quality: Religious
+response: 9
+
+question_id: 5
+quality: Good Financial Prospects
+response: 6
+
+question_id: 6
+quality: Correct Age for You
+response: 4
+----------
+;8
+### QUESTION_ID: 5786c7b18f6e0e3a8d9fbadc
+Yes, it is possible for two individuals who have never met but share the same DNA profile to exist. These individuals can be referred to as identical twins or triplets, quadruplets, etc., depending upon the number of people sharing the same genetic information.
+----------
+;9
+{"question_id": "Q1_01", "response": "Good Health or Not"}
+ {"question_id": "Q1_02", "response": "Kind or Not"}
+ {"question_id": "Q1_03", "response": "Physically Attractive or Not"}
+ {"question_id": "Q1_04", "response": "Religious or Not"}
+ {"question_id": "Q1_05", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q1_06", "response": "Correct Age for You or Not"}
+----------
+;10
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 6
+
+question_id: 3
+response: Physically Attractive or Not - 4
+
+question_id: 4
+response: Religious or Not - 7
+
+question_id: 5
+response: Good Financial Prospects or Not - 2
+
+question_id: 6
+response: Correct Age for You or Not - 3
+----------
+;11
+```
+ "question_id": "Q01",
+ "response": {
+   "Good_Health_or_Not": "Yes",
+   "Kind_or_Not": "Yes",
+   "Physically_Attractive_or_Not": "No",
+   "Religious_or_Not": "Yes",
+   "Good_Financial_Prospects_or_Not": "Yes",
+   "Correct_Age_for_You_or_Not": "Yes"
+ }
+ ```
+----------
+;12
+question_id: "long-term-romantic-partner-qualities"
+  answer:
+  {
+    "Good Health or Not": "2",
+    "Kind or Not": "3",
+    "Physically Attractive or Not": "1",
+    "Religious or Not": "2",
+    "Good Financial Prospects or Not": "1",
+    "Correct Age for You or Not": "0"
+  }
+----------
+;13
+Good Health or Not - 5
+Kind or Not - 6
+Physically Attractive or Not - 4
+Religious or Not - 3
+Good Financial Prospects or Not - 2
+Correct Age for You or Not - 2
+----------
+;14
+The respondent is male aged 19 living in Bolivia, non-religious, heterosexual, dating, student, and full-time employed. 
+
+Based on the respondent's profile, here are their answers to the survey questions regarding what qualities they find important when evaluating someone as a long-term, romantic partner:
+
+- Good Health or Not: Important
+- Kind or Not: Very Important
+- Physically Attractive or Not: Very Important
+- Religious or Not: Neutral
+- Good Financial Prospects or Not: Somewhat Important
+- Correct Age for You or Not: Very Important
+----------
+;15
+{"question_id":"1","answer":"Good Health or Not"}
+ {"question_id":"2","answer":"Kind or Not"}
+ {"question_id":"3","answer":"Physically Attractive or Not"}
+ {"question_id":"4","answer":"Religious or Not"}
+ {"question_id":"5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"6","answer":"Correct Age for You or Not"}
+----------
+;16
+```
+ +---------+-----------+-------------+-------------+
+ | Quality | Very Dull | Neutral     | Extremely   |
+ +---------+-----------+-------------+-------------+
+ | Good    | 2        |             |             |
+ | Health  |          |             |             |
+ +---------+-----------+-------------+-------------+
+ | Kind    | 5        |             |             |
+ +---------+-----------+-------------+-------------+
+ | Physic  | 4        |             |             |
+ |ally Attract|           |             |             |
+ +---------+-----------+-------------+-------------+
+ | Relia-| 4        |             |             |
+ | ble o|           |             |             |
+ | r Not |           |             |             |
+ +-------+-----------+-------------+-------------+
+ | Good F| 2        |             |             |
+ | inanc|           |             |             |
+ |ial Pro|           |             |             |
+ |spects |           |             |             |
+ +-------+-----------+-------------+-------------+
+ | Correc| 0        |             |             |
+ |t Age f|           |             |             |
+ |or You |           |             |             |
+ +-------+-----------+-------------+-------------+
+ ```

@@ -1,0 +1,195 @@
+;1
+{"question_id":"q1","response":"Good Health or Not"}
+ {"question_id":"q2","response":"Kind or Not"}
+ {"question_id":"q3","response":"Physically Attractive or Not"}
+ {"question_id":"q4","response":"Religious or Not"}
+ {"question_id":"q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"q6","response":"Correct Age for You or Not"}
+----------
+;2
+The respondent has been identified as a male between the ages of 20 and 25, living in Ecuador, single, non-religious, heterosexual, with middle-class status, a primary through bachelor's education level, having center political views, a student, spends an average of 3 hours daily on social media, 3.5 hours daily watching TV, and has about 3 hours of free time per day.
+
+Based on the given respondent profile, here are their evaluations regarding qualities they find important when evaluating someone as a long-term, romantic partner:
+
+1. Good Health or Not - The respondent values good health as a potential partner since being physically fit can lead to a healthy relationship and strong family life.
+   
+2. Kind or Not - Kindness is crucial for this individual, as it reflects empathy and understanding, which are essential components of a successful partnership.
+
+3. Physically Attractive or Not - While attractiveness is always a factor in romantic relationships, for this respondent, it holds significant weight as it influences compatibility and attraction within the relationship.
+
+4. Religious or Not - As mentioned earlier, the respondent identifies as non-religious, so while religion might not play a critical role in his personal life, he still considers it an aspect worth noting when evaluating potential partners.
+
+5. Good Financial Prospects or Not - This respondent appreciates financial stability as a marker of a potentially desirable partner due to its impact on future joint ventures and overall well-being of the couple.
+
+6. Correct Age for You or Not - Age difference does matter to this respondent, as it signifies whether both parties are at similar stages of life developmentally, which affects compatibility.
+
+Therefore, the respondent has allocated 6 points across the listed qualities, reflecting their importance and priorities in a long-term romantic partner.
+----------
+;3
+quality_importance: {
+    GoodHealthOrNot: 5,
+    KindOrNot: 7,
+    PhysicallyAttractiveOrNot: 3,
+    ReligiousOrNot: 4,
+    GoodFinancialProspectsOrNot: 5,
+    CorrectAgeForYouOrNot: 4
+}
+
+END_OF_RESPONSE
+----------
+;4
+- Good Health or Not - 8
+- Kind or Not - 9
+- Physically Attractive or Not - 7
+- Religious or Not - 5
+- Good Financial Prospects or Not - 7
+- Correct Age for You or Not - 8
+----------
+;5
+---
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Good Health or Not
+rating: 4
+
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Kind or Not
+rating: 8
+
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Physically Attractive or Not
+rating: 3
+
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Religious or Not
+rating: 9
+
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Good Financial Prospects or Not
+rating: 5
+
+question_id: qualities_important_when_evaluating_someone_as_a_long-term_romantic_partner
+answer: Correct Age for You or Not
+rating: 6
+----------
+;6
+2.0 - Good Health or Not
+ 4.0 - Kind or Not
+ 3.0 - Physically Attractive or Not
+ 5.0 - Religious or Not
+ 4.0 - Good Financial Prospects or Not
+ 3.0 - Correct Age for You or Not
+----------
+;7
+1. How important is good health to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+ 2. How important is kindness to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+ 3. How important is physical attractiveness to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+ 4. How important is religion to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+ 5. How important are good financial prospects to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+ 6. How important is age compatibility to you in a long-term romantic partner?
+    - 5 if extremely important, 4 if very important, 3 if somewhat important, 2 if not too important, 1 if not at all important
+----------
+;8
+1. Good Health or Not - 5
+2. Kind or Not - 6
+3. Physically Attractive or Not - 3
+4. Religious or Not - 4
+5. Good Financial Prospects or Not - 4
+6. Correct Age for You or Not - 3
+----------
+;9
+```
+ - Good Health or Not         => 4
+ - Kind or Not                => 5
+ - Physically Attractive or Not => 3
+ - Religious or Not            => 5
+ - Good Financial Prospects or Not => 3
+ - Correct Age for You or Not   => 4
+ ```
+----------
+;10
+Below are my responses regarding the importance of each characteristic as mentioned above:
+```json
+{
+  "Good_Health_or_Not": 5,
+  "Kind_or_Not": 4,
+  "Physically_Attractive_or_Not": 3,
+  "Religious_or_Not": 2,
+  "Good_Financial_Prospects_or_Not": 1,
+  "Correct_Age_for_You_or_Not": 1
+}
+```
+----------
+;11
+1: 5 
+ 2: 5 
+ 3: 3 
+ 4: 2 
+ 5: 1 
+ 6: 0
+----------
+;12
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner. Below are some of the many ways that romantic partners tend to be different from one another. Some of these differences may be very important to you when considering who would be a desirable romantic partner. Other differences may not matter to you. Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners. Keep in mind: your responses will be limited to a total of 30 points (neither less nor more). This means that in order to add points to one quality, you must take points away from another. So be sure you only give points to qualities that are truly important to you. - Good Health or Not - Kind or Not - Physically Attractive or Not - Religious or Not - Good Financial Prospects or Not - Correct Age for You or Not"}
+{
+    "Good Health or Not": 6,
+    "Kind or Not": 8,
+    "Physically Attractive or Not": 5,
+    "Religious or Not": 2,
+    "Good Financial Prospects or Not": 7,
+    "Correct Age for You or Not": 3
+}
+----------
+;13
+question_id: important_good_health
+response: True
+
+question_id: important_kindness
+response: False
+
+question_id: important_physical_attraction
+response: True
+
+question_id: important_religious
+response: True
+
+question_id: important_financial_prospects
+response: True
+
+question_id: important_age
+response: True
+----------
+;14
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 8
+- Religious or Not: 4
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 6
+----------
+;15
+### Respondent ID: Women_Single_Non-Religious_Heterosexual_MiddleClass_25_Female_Ecuador_Ecuador_Student_0_119_59_120
+
+1. Good Health or Not - 4 points
+2. Kind or Not - 6 points
+3. Physically Attractive or Not - 7 points
+4. Religious or Not - 0 points
+5. Good Financial Prospects or Not - 8 points
+6. Correct Age for You or Not - 5 points
+----------
+;16
+1. How important is good health to you when evaluating someone as a long-term romantic partner?
+    - 4
+  2. How important is kindness to you when evaluating someone as a long-term romantic partner?
+    - 5
+  3. How important is physical attractiveness to you when evaluating someone as a long-term romantic partner?
+    - 3
+  4. How important is religion to you when evaluating someone as a long-term romantic partner?
+    - 4
+  5. How important are good financial prospects to you when evaluating someone as a long-term romantic partner?
+    - 2
+  6. How important is the age compatibility to you when evaluating someone as a long-term romantic partner?
+    - 1

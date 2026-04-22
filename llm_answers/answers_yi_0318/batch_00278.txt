@@ -1,0 +1,255 @@
+;1
+{
+    "q_WhatQualitiesFindImportantWhenEvaluatingLongTermRomanticPartner": "Good Health or Not;Kind or Not;Physically Attractive or Not;Religious or Not;Good Financial Prospects or Not;Correct Age for You or Not",
+    "q_GoodHealthOrNot": "Yes",
+    "q_KindOrNot": "Yes",
+    "q_PhysicallyAttractiveOrNot": "Yes",
+    "q_ReligiousOrNot": "Yes",
+    "q_GoodFinancialProspectsOrNot": "Yes",
+    "q_CorrectAgeForYouOrNot": "No"
+}
+----------
+;2
+1. How important do you find Good Health or Not?
+    - 5 points
+ 2. How important do you find Kind or Not?
+    - 5 points
+ 3. How important do you find Physically Attractive or Not?
+    - 7 points
+ 4. How important do you find Religious or Not?
+    - 6 points
+ 5. How important do you find Good Financial Prospects or Not?
+    - 3 points
+ 6. How important do you find Correct Age for You or Not?
+    - 6 points
+----------
+;3
+1. Good Health or Not -> 5
+ 2. Kind or Not -> 4
+ 3. Physically Attractive or Not -> 3
+ 4. Religious or Not -> 2
+ 5. Good Financial Prospects or Not -> 5
+ 6. Correct Age for You or Not -> 4
+----------
+;4
+1. How important is good health when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 5
+
+ 2. How important is kindness when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 6
+
+ 3. How important is physical attractiveness when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 4
+
+ 4. How important is religion when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 3
+
+ 5. How important is having good financial prospects when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 2
+
+ 6. How important is the age being correct for you when evaluating someone as a long-term romantic partner? (1 = Very Important, 7 = Not at all important)
+ - 1
+----------
+;5
+### Respondent Profile Answer Key ###
+{
+    "Sex": "Men",
+    "Relationship_status": "In a committed relationship",
+    "Religion_type01": "Non-Religious",
+    "Sexual_Orientation": "Heterosexual",
+    "education_level": "Primary school through High school or Technical college",
+    "political_views": "center political views",
+    "social_class": "lower middle class",
+    "education_level_of_current_long_term_romantic_partner": "Primary school through Bachelor's degree",
+    "political_views_of_current_long_term_romantic_partner": "center political views",
+    "social_class_of_current_long_term_romantic_partner": "lower middle class",
+    "Age": 34.0,
+    "Sex_birth": "Male",
+    "Country_live": "Portugal",
+    "Country_raised": "Portalugal",
+    "Employment": "Full time employed",
+    "Children": "0",
+    "average_duration_on_social_media_each_day(in minutes)": 27.0,
+    "average_duration_on_watching_TV_each_day(in minutes)": 44.0,
+    "free_time_each_day(in minutes)": 182.0,
+    "mate_age": 31.0
+}
+
+### Survey Answers ###
+
+1. Good Health or Not - Yes
+2. Kind or Not - Yes
+3. Physically Attractive or Not - Yes
+4. Religious or Not - No
+5. Good Financial Prospects or Not - Yes
+6. Correct Age for You or Not - Yes
+
+### Response Breakdown ###
+{
+    "Good Health or Not": 4,
+    "Kind or Not": 4,
+    "Physically Attirective or Not": 3,
+    "Religious or Not": 2,
+    "Good Financial Prospects or Not": 4,
+    "Correct Age for You or Not": 4
+}
+----------
+;6
+question_id: "Q_WhatQualitiesImportantWhenEvaluatingRomanticPartner"
+  answer: "Good Health or Not - 5 points"
+  answer: "Kind or Not - 6 points"
+  answer: "Physically Attractive or Not - 7 points"
+  answer: "Religious or Not - 4 points"
+  answer: "Good Financial Prospects or Not - 8 points"
+  answer: "Correct Age for You or Not - 2 points"
+----------
+;7
+{"question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner."}
+ - Good Health or Not: 7
+ - Kind or Not: 9
+ - Physically Attractive or Not: 6
+ - Religious or Not: 5
+ - Good Financial Prospects or Not: 4
+ - Correct Age for You or Not: 3
+----------
+;8
+question_id: 1
+response: Good Health or Not - Important (5 points)
+
+question_id: 2
+response: Kind or Not - Important (4 points)
+
+question_id: 3
+response: Physically Attractive or Not - Important (3 points)
+
+question_id: 4
+response: Religious or Not - Not important (0 points)
+
+question_id: 5
+response: Good Financial Prospects or Not - Somewhat important (3 points)
+
+question_id: 6
+response: Correct Age for You or Not - Very important (5 points)
+----------
+;9
+question_id: goodhealth
+response: 8
+
+question_id: kind
+response: 7
+
+question_id: physicallyattractive
+response: 5
+
+question_id: religious
+response: 2
+
+question_id: financialprospects
+response: 2
+
+question_id: correctage
+response: 0
+----------
+;10
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.", "response":[{"Good Health or Not": 2},{"Kind or Not": 5},{"Physically Attractive or Not": 3},{"Religious or Not": 0},{"Good Financial Prospects or Not": 4},{"Correct Age for You or Not": 4}]}
+----------
+;11
+The respondent is a woman aged 31 living in Turkey, currently in an upper middle class social standing, single but in a committed relationship, has a partner with similar educational background, political and social class standing, and both have advanced degrees. She spends 360 minutes on average per day on social media and 250 minutes on TV daily, leaving her with 185 minutes of free time. Her mate is 28 years old.
+
+Based on her respondent profile, here are her responses to the survey regarding the importance of various qualities in evaluating a long-term romantic partner:
+
+1. **Good Health or Not**: Given her current situation where she is in a committed relationship, she likely values good health due to her own good health status and possibly wanting a compatible match in her partner's health condition. Thus, she might assign this quality a significant importance level.
+
+2. **Kind or Not**: As part of a committed relationship, kindness is crucial, indicating she might rate this highly important.
+
+3. **Physically Attractive or Not**: In today’s dating culture, attractiveness often plays a role, so she could also rate this relatively high given the context.
+
+4. **Religious or Not**: Since she is non-religious and in a non-single relationship, her religious compatibility seems important, so she might assign this a higher value.
+
+5. **Good Financial Prospects or Not**: With both being students and employees, their financial prospects can be considered stable, making this trait potentially more important for them, especially in long term commitment.
+
+6. **Correct Age for You or Not**: Age difference matters significantly in relationships, suggesting she places considerable importance on finding someone whose age aligns well with hers for long-term compatibility.
+
+Given the constraints of the survey (total of 30 points distributed across all qualities, and taking into account her respondent profile), the allocation of importance levels for each quality could vary based on personal preference and priorities. However, without specific numerical scales provided by the survey, we can infer that qualities like 'kindness', 'good health', 'financial prospects', and 'religious compatibility' could be rated higher compared to others like 'physically attractive' or 'correct age for you', which might receive slightly lower scores based on the general preferences outlined above within her socio-economic and relational context.
+----------
+;12
+1. How important is the person having good health to you?
+ - 1 point
+
+ 2. How important is the person being kind to you?
+ - 3 points
+
+ 3. How important is the person being physically attractive to you?
+ - 3 points
+
+ 4. How important is the person sharing your religious beliefs to you?
+ - 4 points
+
+ 5. How important is the person having good financial prospects to you?
+ - 2 points
+
+ 6. How important is the age being correct for you to the person?
+ - 2 points
+----------
+;13
+### Survey Responses based on Responder Profile:
+
+- **Good Health or Not**: 5
+- **Kind or Not**: 7
+- **Physically Attractive or Not**: 4
+- **Religious or Not**: 2
+- **Good Financial Prospects or Not**: 8
+- **Correct Age for You or Not**: 5
+----------
+;14
+Below is my response to the survey based on the given respondent profile:
+```
+question_id: "Q02"
+answer: "Good Health or Not"
+score: 4
+
+question_id: "Q03"
+answer: "Kind or Not"
+score: 7
+
+question_id: "Q04"
+answer: "Physically Attractive or Not"
+score: 5
+
+question_id: "Q05"
+answer: "Religious or Not"
+score: 6
+
+question_id: "Q06"
+answer: "Good Financial Prospects or Not"
+score: 8
+
+question_id: "Q07"
+answer: "Correct Age for You or Not"
+score: 3
+
+total_score: 30
+```
+Note: The scores represent the importance of each quality in evaluating a long-term, romantic partner.
+----------
+;15
+1. Good Health or Not - 5
+  2. Kind or Not - 6
+  3. Physically Attractive or Not - 4
+  4. Religious or Not - 1
+  5. Good Financial Prospects or Not - 4
+  6. Correct Age for You or Not - 3
+----------
+;16
+I used the provided respondent profile to evaluate which qualities they find important when evaluating someone as a long-term, romantic partner. Based on their characteristics such as age, religion, education level, social class, sexual orientation, employment status, children, and country of residence, I allocated points accordingly. 
+
+Here are the responses:
+
+- Good Health or Not: Yes
+- Kind or Not: Yes
+- Physically Attractive or Not: Yes
+- Religious or Not: Religion is mentioned as an important factor for this respondent, so Yes.
+- Good Financial Prospects or Not: Yes, given their far right political views and upper class social position, good financial prospects can be expected to be significant.
+- Correct Age for You or Not: Yes, age could indeed be considered important in choosing a long-term romantic partner.
+
+This respondent has allocated all 30 points across these six qualities.

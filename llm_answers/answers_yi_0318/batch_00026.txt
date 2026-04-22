@@ -1,0 +1,311 @@
+;1
+1. How much do you trust the information you receive from friends?  
+    - Very Trustworthy  
+    - Somewhat Trustworthy  
+    - Not Really Trustworthy  
+    - Never Trustworthy  
+    - Don’t Know  
+    Answer: Very Trustworthy  
+  
+2. On a scale of 1 to 5, how likely are you to visit a restaurant because of a friend recommendation?  
+    - 1 - Extremely unlikely  
+    - 2 - Highly unlikely  
+    - 3 - Somewhat likely  
+    - 4 - Highly likely  
+    - 5 - Extremely likely  
+    Answer: Extremely likely  
+  
+3. Do you often seek advice from friends regarding significant life decisions?  
+    - Always  
+    - Usually  
+    - Sometimes  
+    - Rarely  
+    - Never  
+    Answer: Always  
+  
+4. In terms of sharing personal experiences, what role do friends play in your life?  
+    - They are my primary source of emotional support  
+    - They are a significant but not primary source of emotional support  
+    - Their input occasionally helps me process emotions  
+    - I don’t typically share personal experiences with friends  
+    Answer: They are my primary source of emotional support  
+  
+5. Based on the options provided, which do you value more in friendships?  
+    - Shared interests and hobbies  
+    - Emotional support and understanding  
+    - Physical proximity and availability  
+    - Sense of humor and fun times  
+    - Mutual respect and admiration  
+    Answer: Emotional support and understanding  
+  
+6. When choosing friends, what aspect matters most to you?  
+    - Loyalty and consistency  
+    - Similar background and upbringing  
+    - Similar values and morals  
+    - Similar education level and intellectual compatibility  
+    - Similar age and generation  
+    Answer: Loyalty and consistency  
+  
+7. Which of the following best describes your approach towards making new friends?  
+    - I am naturally open and inviting  
+    - I am cautious and selective  
+    - I am indifferent and don't make new friends easily  
+    - I am outgoing and always looking to meet new people  
+    - I prefer existing friends over making new ones
+----------
+;2
+question_id: "quality_good_health_important",
+ response: "Not Important",
+ rationale: The respondent is already in a committed relationship, so good health might not be a primary concern in choosing a romantic partner.
+
+ question_id: "quality_kind_important",
+ response: "Very Important",
+ rationale: Being kind is often considered an essential trait in relationships, and this trait could help strengthen her current relationship as well.
+
+ question_id: "quality_physically_attractive_important",
+ response: "Somewhat Important",
+ rationale: Physical attractiveness can play a role in a romantic partnership, but given she's already in a committed relationship, it might not be at the top of her list compared to other factors like kindness and compatibility.
+
+ question_id: "quality_religious_important",
+ response: "Somewhat Important",
+ rationale: Although the respondent identifies as religious, it doesn't necessarily mean that all potential romantic partners need to share the same religion. It could still vary depending on individual beliefs and values.
+
+ question_id: "quality_financial_prospects_important",
+ response: "Neutral",
+ rationale: The respondent has been identified as being in full-time employment, suggesting she might have a stable financial situation herself. Therefore, the financial prospects of a potential partner wouldn't be her primary concern.
+
+ question_id: "quality_age_appropriate_important",
+ response: "Not Important",
+ rationale: Given that the respondent is non-single, age might not be a critical factor in her romantic preferences beyond what feels right and compatible between her and her partner.
+----------
+;3
+### Response to the Survey Based on Respondent Profile
+
+- **Good Health or Not**: 6 (Reason: Christian background values good health; being young also prioritizes health)
+- **Kind or Not**: 5 (Reason: Christianity promotes kindness towards others)
+- **Physically Attractive or Not**: 4 (Reason: Basic human instinct might prioritize attractiveness)
+- **Religious or Not**: 8 (Reason: Responder identifies as Christian, religion plays a significant role in her upbringing and personal life)
+- **Good Financial Prospects or Not**: 3 (Reason: At 21 years old, financial prospects can change rapidly; education level might be considered more relevant than current employment status at this age)
+- **Correct Age for You or Not**: 5 (Reason: Important for compatibility and mutual understanding but not heavily weighted compared to religious beliefs and physical attraction)
+----------
+;4
+### Response:
+Good Health or Not: 4
+Kind or Not: 6
+Physically Attractive or Not: 2
+Religious or Not: 3
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 2
+----------
+;5
+question_id: 1
+response: 5 - Good Health or Not
+
+question_id: 2
+response: 8 - Kind or Not
+
+question_id: 3
+response: 7 - Physically Attractive or Not
+
+question_id: 4
+response: 3 - Religious or Not
+
+question_id: 5
+response: 6 - Good Financial Prospects or Not
+
+question_id: 6
+response: 4 - Correct Age for You or Not
+----------
+;6
+Below are my ratings of importance for each of the listed qualities in determining a desirable romantic partner:
+
+- Good Health or Not: 1 point
+- Kind or Not: 2 points
+- Physically Attractive or Not: 2 points
+- Religious or Not: 0 points
+- Good Financial Prospects or Not: 3 points
+- Correct Age for You or Not: 2 points
+----------
+;7
+question_id: good_health
+response: 5
+
+question_id: kindness
+response: 4
+
+question_id: physical_attraction
+response: 3
+
+question_id: religion
+response: 4
+
+question_id: financial_prospects
+response: 2
+
+question_id: age
+response: 1
+----------
+;8
+The respondent's profile indicates they are a woman aged 26 from Turkey, in a committed relationship, identifies as heterosexual, and practices Islam. She is full-time employed with no children, spending an average of 98 minutes per day on social media, 44 minutes on watching TV, and has 60 minutes of free time each day. Based on this information, here are her ratings for the importance of various qualities in a long-term romantic partner:
+
+1. Good Health or Not - Not mentioned, so not rated
+2. Kind or Not - Not mentioned, so not rated
+3. Physically Attractive or Not - Not mentioned, so not rated
+4. Religious or Not - Important (rated 5 points out of 10 possible)
+5. Good Financial Prospects or Not - Not mentioned, so not rated
+6. Correct Age for You or Not - Not mentioned, so not rated
+
+Total Points Assigned: 5/10
+Total Points Remaining: 25/30
+----------
+;9
+question_id: 597e614d45f0a00da1df8c8e
+quality_good_health: true
+question_id: 597e614d45f0a00da1df8c90
+quality_kind: true
+question_id: 597e614d45f0a00da1df8c91
+quality_physically_attractive: true
+question_id: 597e614d45f0a00da1df8c92
+quality_religious: true
+question_id: 597e614d45f0a00da1df8c93
+quality_financial_prospects: true
+question_id: 597e614d45f0a00da1df8c94
+quality_correct_age: false
+----------
+;10
+{"question_id": "Q1", "response": "Good Health or Not"}
+ {"question_id": "Q2", "response": "Kind or Not"}
+ {"question_id": "Q3", "response": "Physically Attractive or Not"}
+ {"question_id": "Q4", "response": "Religious or Not"}
+ {"question_id": "Q5", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q6", "response": "Correct Age for You or Not"}
+----------
+;11
+question_id: 1
+response: Good Health or Not - 7 points
+
+question_id: 2
+response: Kind or Not - 6 points
+
+question_id: 3
+response: Physically Attractive or Not - 8 points
+
+question_id: 4
+response: Religious or Not - 3 points
+
+question_id: 5
+response: Good Financial Prospects or Not - 5 points
+
+question_id: 6
+response: Correct Age for You or Not - 4 points
+----------
+;12
+Here are the responses based on the provided respondent profile:
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: -1
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 5
+----------
+;13
+1. How important is it that the person has good health?                        [ ]
+ 2. How important is it that the person is kind?                               [ ]
+ 3. How important is it that the person is physically attractive?              [ ]
+ 4. How important is it that the person is religious?                         [ ]
+ 5. How important is it that the person has good financial prospects?           [ ]
+ 6. How important is it that the age difference between you is just right?    [ ]
+ 7. How important is it that the person's hobbies match yours?                [ ]
+ 8. How important is it that the person likes traveling?                     [ ]
+ 9. How important is it that the person values family life?                  [ ]
+ 10. How important is it that the person enjoys outdoor activities?            [ ]
+ 11. How important is it that the person has an adventurous spirit?          [ ]
+ 12. How important is it that the person has similar cultural background?   [ ]
+ 13. How important is it that the person shares my political views?         [ ]
+ 14. How important is it that the person is career oriented?                 [ ]
+ 15. How important is it that the person prefers quiet over loud?             [ ]
+
+ [ ]
+----------
+;14
+The respondent is a 41-year-old married woman from Argentina. She identifies as other religion and prefers not to specify her sexual orientation. She has two children and is unemployed. She spends an average of 257 minutes per day on social media and 127 minutes on watching TV daily, leaving her with 138 minutes of free time.
+
+Based on the respondent's profile, we can infer the following priorities for her ideal romantic partner:
+
+1. **Good Health or Not**: Given her current health status and presumably desire for a healthy relationship, she might assign this higher points. However, without specific information about her own health or the perceived health of potential partners, it's hard to gauge exact points but it could start at 5.
+
+2. **Kind or Not**: As part of her marital status and possibly reflecting a preference for kindness, she might allocate more points here. Starting point: 6.
+
+3. **Physically Attractive or Not**: There isn't explicit mention of physical attractiveness being a priority for her, so it might be balanced out by other factors. Starting point: 4.
+
+4. **Religious or Not**: Since she identifies as religious herself, she might prioritize religious compatibility, though her personal statement about preferring not to say about her own sexuality suggests a caution in making broad generalizations about her preferences. Starting point: 5.
+
+5. **Good Financial Prospects or Not**: Without specific details on her financial situation or the perceived financial prospects of potential partners, it's difficult to assess her priorities on this. However, given her unemployment status, it might not be a top concern unless related to childcare responsibilities or family dynamics. Starting point: 3.
+
+6. **Correct Age for You or Not**: Age compatibility might be considered, but without detailed age demographics of those she interacts with, it's speculative. Starting point: 4.
+
+**Total Points Allocated:** 5+6+4+5+3+4 = 27 / 30
+
+This allocation leaves room for further adjustments depending on individual circumstances not covered in the initial assessment, such as shared hobbies, intellectual compatibility, sense of humor, and other attributes not listed.
+----------
+;15
+question_id: 1
+response: 4
+
+question_id: 2
+response: 5
+
+question_id: 3
+response: 3
+
+question_id: 4
+response: 2
+
+question_id: 5
+response: 1
+
+question_id: 6
+response: 3
+----------
+;16
+1. How important is "Good Health or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+2. How important is "Kind or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+3. How important is "Physically Attractive or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+4. How important is "Religious or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+5. How important is "Good Financial Prospects or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewly Unimportant
+    - Unimportant
+
+6. How important is "Correct Age for You or Not"?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant

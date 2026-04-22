@@ -1,0 +1,212 @@
+;1
+1. Good Health or Not    | Rating: 6
+ 2. Kind or Not            | Rating: 7
+ 3. Physically Attractive or Not | Rating: 5
+ 4. Religious or Not       | Rating: 8
+ 5. Good Financial Prospects or Not | Rating: 4
+ 6. Correct Age for You or Not | Rating: 5
+----------
+;2
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.","answer":[{"good_health":4},{"kind":6},{"physically_attractive":3},{"religious":5},{"good_financial_prospects":0},{"correct_age":4}]}
+----------
+;3
+1. How much do you agree or disagree with the statement "All people should have equal opportunities in life regardless of their background or circumstances"?                    
+- Strongly Agree
+- Agree
+- Neutral
+- Disagree
+- Strongly Disagree
+
+2. Which political party best represents your views?                    
+- PT (Workers Party)
+- PMDB (National Democratic Union Party)
+- Dilma’s Party - PTB (Dilma Rousseff’s Party)
+- PSOL (Socialist Workers Party)
+- PFL (Labor Party Federative)
+- PSC (Communist Party)
+- Podemos (We Can)
+- Other (please specify)
+
+3. Do you believe Brazil has made progress towards achieving racial equality since 2014?                    
+- Yes, definitely
+- Somewhat
+- No
+
+4. What is your opinion on same-sex marriage legalization?                    
+- Completely against
+- Mostly against
+- Indifferent
+- Mostly for
+- Completely for
+
+5. What is your opinion about abortion being legal in Brazil?                    
+- Totally against
+- Mostly against
+- Neutral
+- Mostly for
+- Totally for
+
+6. How often do you consume social media?                    
+- Daily
+- Weekly
+- Monthly
+- Rarely
+- Never
+
+7. How old were you when you last voted in an election?                    
+- Less than 18
+- Between 18 and 24
+- Between 25 and 30
+- Over 30
+
+8. Would you say you follow politics closely?                    
+- Very closely
+- Somewhat closely
+- Not at all
+
+9. Which political group do you feel closest to?                    
+- Socialists / Marxists
+- Populists / Fascists
+- Left-wing liberals
+- Right-wing conservatives
+- Centrists / Moderates
+- Anarchists / Anti-capitalists
+- Others (specify): Far left libertarians
+
+10. On a scale of 1 to 10, how passionate are you about your political beliefs?
+----------
+;4
+1. Good Health or Not: 4
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 4
+ 5. Good Financial Prospects or Not: 2
+ 6. Correct Age for You or Not: 4
+----------
+;5
+1. Good Health or Not: 4
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 7
+ 4. Religious or Not: 8
+ 5. Good Financial Prospects or Not: 3
+ 6. Correct Age for You or Not: 5
+----------
+;6
+question_id: 1
+ response: Good Health or Not - 4
+
+ question_id: 2
+ response: Kind or Not - 3
+
+ question_id: 3
+ response: Physically Attractive or Not - 2
+
+ question_id: 4
+ response: Religious or Not - 1
+
+ question_id: 5
+ response: Good Financial Prospects or Not - 4
+
+ question_id: 6
+ response: Correct Age for You or Not - 3
+----------
+;7
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;8
+1. Good Health or Not    | 5
+ 2. Kind or Not           | 6
+ 3. Physically Attractive or Not | 4
+ 4. Religious or Not       | 5
+ 5. Good Financial Prospects or Not | 3
+ 6. Correct Age for You or Not | 4
+----------
+;9
+```
+ quality_good_health: 2
+ quality_kind: 3
+ quality_physically_attractive: 2
+ quality_religious: 2
+ quality_financial_prospects: 2
+ quality_age: 2
+ ```
+----------
+;10
+{
+  "Good_Health_or_Not": 4,
+  "Kind_or_Not": 2,
+  "Physically_Attractive_or_Not": 3,
+  "Religious_or_Not": 1,
+  "Good_Financial_Prospects_or_Not": 3,
+  "Correct_Age_for_You_or_Not": 2
+}
+
+I used the respondent's profile information to determine which qualities she might find important when evaluating a long-term, romantic partner. Since the respondent is married and has children, good health and kind nature could be crucial for her long-term relationship stability. As a woman, attractiveness can also play a role, but since the respondent doesn't specify any preference regarding physical appearance, I gave a lower rating compared to other factors. Religion was marked as less important due to her non-religious background. The correct age for her would also be significant, indicating compatibility in life stages. Finally, good financial prospects were rated higher because self-employment suggests an interest in stability and financial security in a partnership.
+----------
+;11
+The task requires me to only respond based on the provided respondent profile and adhere strictly to the format requested. Therefore, I'll allocate the available points (30) according to the respondent's characteristics. Given her profile, here's my response:
+
+- Good Health or Not: Allocate 5 points. As she is young and likely part of student life, health could be considered an essential aspect due to potential health risks faced by students.
+- Kind or Not: Allocate 5 points. Being kind is a universal trait appreciated in all relationships, regardless of age or background, hence its importance.
+- Physically Attractive or Not: Allocate 3 points. Physical appearance can play a role in attraction but might not be as critical at this stage of life compared to other factors like character and personality.
+- Religious or Not: Allocate 3 points. Since she identifies as Non-Religious, it's unlikely religion plays a significant role in her choice of partner, thus allocating fewer points.
+- Good Financial Prospects or Not: Allocate 7 points. For a student with aspirations and no established job yet, financial stability and prospects could significantly impact their lifestyle and future plans together.
+- Correct Age for You or Not: Allocate 3 points. Age difference could be a factor in maturity level and understanding each other better, but since she's quite young, the 'correct age' might not hold too much weight right now.
+
+This allocation reflects the respondent's youthfulness, current status as a student, and lack of religious inclination, showing that she prioritizes aspects like health, kindness, and financial prospects over others.
+----------
+;12
+{"question_id":"q1","answer_text": "Good Health or Not"}
+ {"question_id":"q2","answer_text": "Kind or Not"}
+ {"question_id":"q2","answer_text": "Physically Attractive or Not"}
+ {"question_id":"q2","answer_text": "Religious or Not"}
+ {"question_id":"q2","answer_text": "Good Financial Prospects or Not"}
+ {"question_id":"q3","answer_text": "Correct Age for You or Not"}
+----------
+;13
+{"question_id":"q1","response":"Good Health or Not"}
+ {"question_id":"q2","response":"Kind or Not"}
+ {"question_id":"q3","response":"Physically Attractive or Not"}
+ {"question_id":"q4","response":"Religious or Not"}
+ {"question_id":"q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"q6","response":"Correct Age for You or Not"}
+----------
+;14
+### Question 1: Good Health or Not
+Based on the respondent's profile where they belong to middle class and have no specific religious beliefs, their priority might lean towards physical health rather than just focusing on financial prospects. They also live in New Zealand, which generally has good healthcare services, making this quality relatively important. Therefore, the respondent rates this quality as 'Important'.
+
+### Question 2: Kind or Not
+The respondent is described as single, which suggests they value kindness in potential partners since being kind can help build strong relationships. Additionally, the absence of any negative attributes mentioned in the respondent's profile indicates that kindness is likely highly valued. Thus, the respondent rates this quality as 'Very Important'.
+
+### Question 3: Physically Attractive or Not
+Given that the respondent is female aged 38, she might place importance on physical attractiveness in a romantic partner due to societal norms around appearance and attraction at her age bracket. However, since other factors like kindness and financial stability could be equally or more critical for a long-term partnership, the respondent rates this quality as 'Moderately Important'.
+
+### Question 4: Religious or Not
+The respondent is identified as non-religious, indicating that religion does not play a significant role in their life. As such, she might not consider religiousness a crucial factor when evaluating potential romantic partners, except if aligning with the same level of religiosity were to strengthen the relationship. Hence, the respondent rates this quality as 'Not Very Important'.
+
+### Question 5: Good Financial Prospects or Not
+Despite not being unemployed, the respondent's employment status is listed as part-time. This implies that she might prioritize stable financial prospects in a romantic partner to ensure both personal security and perhaps even future family planning. Therefore, the respondent rates this quality as 'Important'.
+
+### Question 6: Correct Age for You or Not
+While age compatibility is an essential aspect in long-term relationships, there's no specific mention of what age range she prefers. Given the lack of clear preferences regarding age, this quality is rated as 'Neutral Importance' by the respondent.
+----------
+;15
+- Good Health or Not: 2
+- Kind or Not: 3
+- Physically Attractive or Not: 1
+- Religious or Not: 2
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 1
+----------
+;16
+1. Good Health or Not - 5
+ 2. Kind or Not - 8
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 6
+ 6. Correct Age for You or Not - 4

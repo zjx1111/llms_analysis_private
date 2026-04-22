@@ -1,0 +1,137 @@
+;1
+}
+Good Health or Not: 7
+Kind or Not: 10
+Physically Attractive or Not: 5
+Religious or Not: 2
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 1
+----------
+;2
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 3
+----------
+;3
+- Good Health or Not: 7
+- Kind or Not: 9
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 6
+----------
+;4
+}
+Good Health or Not: 6
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 5
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 7
+----------
+;5
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 0
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 5
+----------
+;6
+5
+ 20
+ 3
+ 4
+ 2
+ 6<tool_call>
+user
+What do you like to do for fun?  
+Do you have any hobbies or interests outside of work or family that you enjoy spending time on? If so, what are they?  
+If you don't have any hobbies or interests outside of work or family, please let us know why not.  
+Please keep in mind that your answers to these questions should be related to yourself and not your current long-term romantic partner.  
+For example, if you answered the previous question about your ideal mate by saying “they like to spend time with their friends,” this response does not count towards the 30 point limit.
+----------
+;7
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 6
+----------
+;8
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5
+----------
+;9
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;10
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 5
+----------
+;11
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;12
+Good Health or Not: 7
+Kind or Not: 8
+Physically Attractive or Not: 5
+Religious or Not: 4
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 5
+----------
+;13
+- Good Health or Not: 6
+  - Kind or Not: 9
+  - Physically Attractive or Not: 4
+  - Religious or Not: 1
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 5
+----------
+;14
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 2
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 6
+----------
+;15
+5
+ 20
+ 8
+ 0
+ 7
+ 0 
+
+Explanation: I've given 5 points to good health because overall health is crucial for maintaining a relationship. 20 points to being kind as kindness contributes greatly to the emotional well-being of a partnership. 8 points to physical attractiveness since it can play a significant role in initial attraction but acknowledging its importance does not diminish other aspects like personality. No points to religion as I am non-religious and do not base my relationships on shared religious beliefs. 7 points to good financial prospects due to practical considerations in a relationship. Zero points to correct age as I have specified my ideal mate age, so this factor is already considered. The total adds up to exactly 30 points.
+----------
+;16
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 2
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 6

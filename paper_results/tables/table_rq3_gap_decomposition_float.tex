@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+model & mean\_score & mean\_gap\_vs\_human & wasserstein\_to\_human & js\_divergence\_to\_human & variance\_ratio\_vs\_human & classification\\
+\midrule
+Llama3-8B & 5.0000 & -0.0010 & 0.6332 & 0.1110 & 1.0856 & misleading\_alignment\\
+Mistral-7B & 5.0000 & -0.0010 & 0.3472 & 0.0215 & 0.7814 & mixed\_or\_unclear\\
+Qwen2.5-7B & 5.0000 & -0.0010 & 0.6246 & 0.1219 & 0.5541 & mixed\_or\_unclear\\
+\bottomrule
+\end{tabular}
+\caption{RQ3 gap decomposition across AI models relative to human responses.}
+\label{tab:rq3_gap_decomposition}
+\end{table}

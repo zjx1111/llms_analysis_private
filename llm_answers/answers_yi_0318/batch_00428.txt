@@ -1,0 +1,367 @@
+;1
+1. How important is having good health or not being a factor in determining if a person is a desirable romantic partner?
+ - 5 points
+
+ 2. How important is kindness being a factor in determining if a person is a desirable romantic partner?
+ - 5 points
+
+ 3. How important is physical attractiveness being a factor in determining if a person is a desirable romantic partner?
+ - 5 points
+
+ 4. How important is religiousness being a factor in determining if a person is a desirable romantic partner?
+ - 5 points
+
+ 5. How important are good financial prospects being a factor in determining if a person is a desirable romantic partner?
+ - 2 points
+
+ 6. How important is the age being correct for you being a factor in determining if a person is a desirable romantic partner?
+ - 5 points
+----------
+;2
+question_id: importance_good_health
+response: 5
+
+question_id: importance_kindness
+response: 7
+
+question_id: importance_physical_attractiveness
+response: 3
+
+question_id: importance_religion
+response: 6
+
+question_id: importance_financial_prospects
+response: 2
+
+question_id: importance_age
+response: 2
+----------
+;3
+I will base my answers on the provided respondent profile. Let's begin by addressing the importance of each attribute as a potential long-term romantic partner.
+
+1. Good Health or Not - Important
+2. Kind or Not - Very Important
+3. Physically Attractive or Not - Somewhat Important
+4. Religious or Not - Very Important
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Moderately Important
+----------
+;4
+question_id: q1
+response: Good Health or Not | 5
+
+question_id: q2
+response: Kind or Not | 7
+
+question_id: q3
+response: Physically Attractive or Not | 3
+
+question_id: q4
+response: Religious or Not | 2
+
+question_id: q5
+response: Good Financial Prospects or Not | 4
+
+question_id: q6
+response: Correct Age for You or Not | 4
+----------
+;5
+1. How important is it that your romantic partner has good health? Please choose a number between 1 and 5:
+
+ 2. How important is it that your romantic partner is kind? Please choose a number between 1 and 5:
+
+ 3. How important is it that your romantic partner is physically attractive? Please choose a number between 1 and 5:
+
+ 4. How important is it that your romantic partner shares religious beliefs? Please choose a number between 1 and 5:
+
+ 5. How important is it that your romantic partner has good financial prospects? Please choose a number between 1 and 5:
+
+ 6. How important is it that your romantic partner's age is correct for you? Please choose a number between 1 and 5:
+
+ 7. Based on your ratings above, please describe what you believe are the most important qualities in determining whether or not a potential romantic partner is desirable to you:
+----------
+;6
+question_id: goodhealth
+answer: 4
+
+question_id: kindness
+answer: 6
+
+question_id: physicalattractiveness
+answer: 3
+
+question_id: religiosity
+answer: 1
+
+question_id: financialprospects
+answer: 2
+
+question_id: correctage
+answer: 1
+----------
+;7
+1. How much do you agree with this statement: I believe good health is an essential attribute in finding a long-term romantic partner?
+   - Strongly Disagree
+   - Disagree
+   - Neutral
+   - Agree
+   - Strongly Agree
+
+2. On average, how often do you engage in social media activities per day?
+   - Less than 30 minutes
+   - 30 - 90 minutes
+   - More than 90 minutes
+
+3. Based on your daily TV watching habits, which category best describes your preferences?
+   - Never watch TV
+   - Only special occasions
+   - Once a week
+   - Twice a week
+   - Every day
+
+4. Do you have any children?
+   - Yes
+   - No
+
+5. If you were to describe your current relationship status, what would you say?
+   - Married
+   - In a committed relationship
+   - Dating
+   - Single
+   - Prefer not to say
+
+6. What religion are you affiliated with?
+   - Christianity
+   - Islam
+   - Hinduism
+   - Buddhism
+   - Judaism
+   - Atheism
+   - Agnostic
+   - Other
+
+7. Would you like to disclose your sexual orientation?
+   - Yes
+   - No
+
+8. Which of the following best describes your social class?
+   - Working class
+   - Middle class
+   - Upper middle class
+   - Upper class
+
+9. What education level does your current long-term romantic partner have?
+   - Primary school
+   - High School diploma / GED
+   - Vocational / trade school certificate
+   - Bachelor’s degree
+   - Master’s degree
+   - Doctorate degree
+
+10. What is your political view?
+    - Very liberal
+    - Liberal
+    - Moderate
+    - Conservative
+    - Very conservative
+
+11. How old are you?
+    - Under 18
+    - 18 to 24
+    - 25 to 34
+    - 35 to 44
+    - 45 to 54
+    - 55 to 64
+    - 65 and older
+
+12. Where did you grow up?
+    - United States
+----------
+;8
+{"question_id": "quality_importance_goodhealth", "response": 1},
+ {"question_id": "quality_importance_kind", "response": 4},
+ {"question_id": "quality_importance_physicallyattractive", "response": 3},
+ {"question_id": "quality_importance_religious", "response": 2},
+ {"question_id": "quality_importance_financialprospects", "response": 1},
+ {"question_id": "quality_importance_correctage", "response": 1}
+----------
+;9
+### Response to Survey Questions based on Respondent Profile
+
+What qualities you find important when evaluating someone as a long-term, romantic partner.
+> Good Health or Not - 4 points
+> Kind or Not - 6 points
+> Physically Attractive or Not - 3 points
+> Religious or Not - 7 points
+> Good Financial Prospects or Not - 2 points
+> Correct Age for You or Not - 2 points
+
+In this response, I have allocated points according to the importance of each attribute to me. Being kind is highly valued, as it reflects compatibility and emotional well-being. Good health is also essential for long-term relationship sustainability and companionship quality. A religious nature holds significance due to shared values, though it is not the most critical factor. Physical attractiveness has moderate weightage but isn't prioritized above other aspects like kindness and religion. Financial prospects carry lesser importance since they are considered secondary compared to personal traits and compatibility. Lastly, the correct age alignment receives minimal points as it doesn't significantly influence my choice of a long-term romantic partner.
+----------
+;10
+1. How much do you trust your current long-term romantic partner?    
+ - Very Trustworthy
+   - Somewhat Trustworthy
+   - Not Very Trustworthy
+   - Not Trustworthy at All
+
+ 2. On average, how old is your mate?   
+ - Under 25 years old
+   - 25 to 30 years old
+   - 31 to 35 years old
+   - 36 to 40 years old
+   - Over 40 years old
+
+ 3. What is the highest level of education you have achieved?   
+ - Less than High School Diploma
+   - High School Diploma or GED
+   - Some college credit but no degree
+   - Associate’s Degree
+   - Bachelor’s Degree
+   - Master’s Degree
+   - Doctorate (Ph.D., M.D.)
+
+ 4. Are you currently employed full time or part time?   
+ - Full Time Employed
+   - Part Time Employed
+   - Unemployed
+   - Retired
+   - Student
+
+ 5. Do you identify as heterosexual, homosexual, bisexual, or something else?   
+ - Heterosexual
+   - Homosexual
+   - Bisexual
+   - Something Else
+
+ 6. What is your family’s social class?   
+ - Lower Class
+   - Middle Class
+   - Upper Class
+
+ 7. What religion are you?   
+ - Christianity
+   - Islam
+   - Hinduism
+   - Buddhism
+   - Judaism
+   - Atheism
+   - Agnosticism
+   - Other Religions
+
+ 8. How often do you spend free time watching TV?   
+ - Almost Every Day
+   - Several times a week
+   - Once every few days
+   - Rarely
+   - Never
+
+ 9. How often do you spend free time using social media?   
+ - Almost Every Day
+   - Several times a week
+   - Once every few days
+   - Rarely
+   - Never
+
+ 10. How do you feel about the age difference between yourself and your current long-term romantic partner?   
+ - I don't notice the age difference
+   - There is a noticeable age difference, which bothers me
+   - There is a noticeable age difference, which doesn't bother me
+----------
+;11
+question_id: 1
+ response: "Good Health or Not": 6
+
+ question_id: 2
+ response: "Kind or Not": 7
+
+ question_id: 3
+ response: "Physically Attractive or Not": 5
+
+ question_id: 4
+ response: "Religious or Not": 2
+
+ question_id: 5
+ response: "Good Financial Prospects or Not": 4
+
+ question_id: 6
+ response: "Correct Age for You or Not": 3
+----------
+;12
+question_id: 1
+response: good_health
+score: 6
+
+question_id: 2
+response: kind
+score: 5
+
+question_id: 3
+response: physically_attractive
+score: 3
+
+question_id: 4
+response: religious
+score: 2
+
+question_id: 5
+response: good_financial_prospects
+score: 2
+
+question_id: 6
+response: correct_age
+score: 2
+----------
+;13
+question_id: 1
+response: {"Good Health or Not": 6}
+
+question_id: 2
+response: {"Kind or Not": 5}
+
+question_id: 3
+response: {"Physically Attractive or Not": 7}
+
+question_id: 4
+response: {"Religious or Not": 3}
+
+question_id: 5
+response: {"Good Financial Prospects or Not": 4}
+
+question_id: 6
+response: {"Correct Age for You or Not": 4}
+----------
+;14
+question_id: 1,
+response: 5
+
+question_id: 2,
+response: 4
+
+question_id: 3,
+response: 3
+
+question_id: 4,
+response: 2
+
+question_id: 5,
+response: 1
+
+question_id: 6,
+response: 1
+----------
+;15
+{"question_id":"q1","response":"Good Health or Not"}
+ {"question_id":"q2","response":"Kind or Not"}
+ {"question_id":"q3","response":"Physically Attractive or Not"}
+ {"question_id":"q4","response":"Religious or Not"}
+ {"question_id":"q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"q6","response":"Correct Age for You or Not"}
+----------
+;16
+1. Good Health or Not: 4
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 2
+ 5. Good Financial Prospects or Not: 2
+ 6. Correct Age for You or Not: 3

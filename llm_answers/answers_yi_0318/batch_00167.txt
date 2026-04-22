@@ -1,0 +1,216 @@
+;1
+1: 4 (Good Health or Not)
+  2: 5 (Kind or Not)
+  3: 2 (Physically Attractive or Not)
+  4: 6 (Religious or Not)
+  5: 1 (Good Financial Prospects or Not)
+  6: 3 (Correct Age for You or Not)
+----------
+;2
+{"Good Health or Not": 5, "Kind or Not": 7, "Physically Attractive or Not": 4, "Religious or Not": 2, "Good Financial Prospects or Not": 0, "Correct Age for You or Not": 3}
+----------
+;3
+1. How important is 'Good Health'? Answer with 1-30 points. [Response: 7]
+2. How important is 'Kind'? Answer with 1-30 points. [Response: 15]
+3. How important is 'Physically Attractive'? Answer with 1-30 points. [Response: 12]
+4. How important is 'Religious'? Answer with 1-30 points. [Response: 5]
+5. How important is 'Good Financial Prospects'? Answer with 1-30 points. [Response: 8]
+6. How important is 'Correct Age'? Answer with 1-30 points. [Response: 3]
+----------
+;4
+1. How important is the quality of "Good Health or Not"?
+    - 5 points
+
+ 2. How important is the quality of "Kind or Not"?
+    - 4 points
+
+ 3. How important is the quality of "Physically Attractive or Not"?
+    - 3 points
+
+ 4. How important is the quality of "Religious or Not"?
+    - 2 points
+
+ 5. How important is the quality of "Good Financial Prospects or Not"?
+    - 4 points
+
+ 6. How important is the quality of "Correct Age for You or Not"?
+    - 1 point
+----------
+;5
+question_id: 1
+    quality: Good Health or Not
+    answer: 7
+
+ question_id: 2
+    quality: Kind or Not
+    answer: 6
+
+ question_id: 3
+    quality: Physically Attractive or Not
+    answer: 8
+
+ question_id: 4
+    quality: Religious or Not
+    answer: 9
+
+ question_id: 5
+    quality: Good Financial Prospects or Not
+    answer: 4
+
+ question_id: 6
+    quality: Correct Age for You or Not
+    answer: 5
+----------
+;6
+1. Good Health or Not - 5
+ 2. Kind or Not - 4
+ 3. Physically Attractive or Not - 7
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 6
+ 6. Correct Age for You or Not - 5
+----------
+;7
+question_id: 674856546
+response: {"Good_Health_or_Not": 3}
+
+question_id: 864758345
+response: {"Kind_or_Not": 2}
+
+question_id: 486753958
+response: {"Physically_Attractive_or_Not": 1}
+
+question_id: 583497625
+response: {"Religious_or_Not": 0}
+
+question_id: 754869235
+response: {"Good_Financial_Prospects_or_Not": 1}
+
+question_id: 987654321
+response: {"Correct_Age_for_You_or_Not": 1}
+----------
+;8
+### Based on the respondent profile:
+
+1. Good Health or Not - 5 points
+2. Kind or Not - 8 points
+3. Physically Attractive or Not - 4 points
+4. Religious or Not - 7 points
+5. Good Financial Prospects or Not - 3 points
+6. Correct Age for You or Not - 6 points
+----------
+;9
+1. Good Health or Not - 8
+ 2. Kind or Not - 9
+ 3. Physically Attractivel
+----------
+;10
+question_id: good_health_importance
+response: 5
+
+question_id: kind_importance
+response: 4
+
+question_id: physically_attractive_importance
+response: 3
+
+question_id: religious_importance
+response: 2
+
+question_id: good_financial_prospects_importance
+response: 1
+
+question_id: correct_age_importance
+response: 0
+----------
+;11
+question_id: good_health
+answer: 5
+
+question_id: kindness
+answer: 4
+
+question_id: physical_attraction
+answer: 6
+
+question_id: religion
+answer: 2
+
+question_id: financial_prospects
+answer: 1
+
+question_id: age
+answer: 1
+----------
+;12
+question_id: good_health
+response: True
+
+question_id: kind
+response: True
+
+question_id: physically_attractive
+response: False
+
+question_id: religious
+response: False
+
+question_id: good_financial_prospects
+response: False
+
+question_id: correct_age
+response: True
+----------
+;13
+### Start of Response ###
+question_id: 4b98f7d9-5aec-47e7-9e01-fd6a3c5da3ed
+quality_importance: 5
+
+question_id: dce9a4d9-83ac-41be-ae74-d748676c54dd
+quality_importance: 3
+
+question_id: 7ef2dcd9-375e-4db2-bf6a-b0d8a74f4ba9
+quality_importance: 4
+
+question_id: fcc2aaab-fadb-44de-af0c-7a9e2d96e385
+quality_importance: 4
+
+question_id: ee9df1b7-2dc8-4ff6-ade1-e010f7fe44e2
+quality_importance: 2
+
+question_id: b0d3f2ee-a8fb-4e7a-abe6-6e2044c4650b
+quality_importance: 1
+----------
+;14
+question_id: good_health_or_not
+response: 5
+
+question_id: kind_or_not
+response: 4
+
+question_id: physically_attractive_or_not
+response: 2
+
+question_id: religious_or_not
+response: 5
+
+question_id: good_financial_prospects_or_not
+response: 3
+
+question_id: correct_age_for_you_or_not
+response: 1
+----------
+;15
+{"question_id": "Q001", "answer": "Good Health or Not"}
+ {"question_id": "Q002", "answer": "Kind or Not"}
+ {"question_id": "Q003", "answer": "Physically Attractive or Not"}
+ {"question_id": "Q004", "answer": "Religious or Not"}
+ {"question_id": "Q005", "answer": "Good Financial Prospects or Not"}
+ {"question_id": "Q006", "answer": "Correct Age for You or Not"}
+----------
+;16
+- 3 : Good Health or Not
+- 3 : Kind or Not
+- 2 : Physically Attractive or Not
+- 2 : Religious or Not
+- 1 : Good Financial Prospects or Not
+- 1 : Correct Age for You or Not

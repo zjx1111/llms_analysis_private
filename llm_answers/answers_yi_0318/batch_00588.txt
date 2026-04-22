@@ -1,0 +1,306 @@
+;1
+- 5 : Good Health or Not
+ - 4 : Kind or Not
+ - 4 : Physically Attractive or Not
+ - 3 : Religious or Not
+ - 3 : Good Financial Prospects or Not
+ - 2 : Correct Age for You or Not
+----------
+;2
+### Answer Format:
+{
+    "question_id": <answer>,
+}
+
+### Survey Answers Based on Respondent Profile:
+
+1. Good Health or Not - Men usually prioritize physical health, so I choose "Good Health or Not": 7
+```json
+{"question_id": "Good Health or Not"}
+```
+2. Kind or Not - Considering the respondent's likely desire for a compatible and caring partner, "Kind or Not" gets 7:
+```json
+{"question_id": "Kind or Not"}
+```
+3. Physically Attractive or Not - Given the age range and heterosexual orientation, "Physically Attracti
+----------
+;3
+##### question_id: qualities-evaluating-long-term-romantic-partner
+ - Good Health or Not: 2
+ - Kind or Not: 3
+ - Physically Attractive or Not: 1
+ - Religious or Not: 1
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 3
+----------
+;4
+### Task: Answer the survey questions based on the provided respondent profile.
+
+#### Respondent Profile Summary:
+- **Gender**: Male
+- **Relationship Status**: Single
+- **Religion**: Non-religious
+- **Sexual Orientation**: Heterosexual
+- **Education Level**: Primary school through Bachelor’s degree
+- **Political Views**: Far left
+- **Social Class**: Middle class
+- **Age**: 24 years old
+- **Birth Sex**: Male
+- **Current Country of Residence**: Poland
+- **Country Raised**: Poland
+- **Employment Status**: Full time employed
+- **Children**: None
+- **Average Duration on Social Media Each Day**: 2 hours 28 minutes
+- **Average Duration on Watching TV Each Day**: 2 hours
+- **Free Time Each Day**: 1 hour
+
+**Survey:**
+What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+Based on the respondent profile, here are the responses to the survey questions:
+
+- **Good Health or Not**: Not important. Points: 0
+- **Kind or Not**: Important. Points: 5
+- **Physically Attractive or Not**: Somewhat important. Points: 3
+- **Religious or Not**: Not important. Points: 0
+- **Good Financial Prospects or Not**: Very important. Points: 7
+- **Correct Age for You or Not**: Somewhat important. Points: 4
+
+### Total Points Allocated: 19
+
+This allocation reflects the respondent's non-religious background, which makes religiousness less relevant; his current employment status suggests good financial prospects are significant; kind personality and physical attractiveness are also valued but not overwhelmingly so; and age being somewhat close to their ideal is noted. The allocation is balanced within the constraint of 30 points maximum, reflecting priorities based on the given information about the respondent.
+----------
+;5
+1. Good Health or Not    5.0
+ 2. Kind or Not        6.0
+ 3. Physically Attractive or Not    3.0
+ 4. Religious or Not    4.0
+ 5. Good Financial Prospects or Not    7.0
+ 6. Correct Age for You or Not    5.0
+----------
+;6
+I am a woman, aged 44, married to a man aged 47, living in Poland. We are part of the middle class and have children together. Both of us come from Polish backgrounds, share similar political views, and follow Christianity. Our education levels vary slightly but our religious beliefs align. We both spend around an hour daily watching TV and half an hour using social media. Our free time per day averages about two hours.
+
+In assessing potential long-term romantic partners, I prioritize healthiness over looks, kindness, religiousness, financial prospects, and age compatibility. However, my priorities are slightly nuanced compared to my husband due to our different ages. Here are my ratings reflecting the importance of these qualities in distinguishing between desirable and undesirable partners:
+
+- Good Health or Not - Importance Level: 5 
+- Kind or Not - Importance Level: 8 
+- Physically Attractive or Not - Importance Level: 4 
+- Religious or Not - Importance Level: 6 
+- Good Financial Prospects or Not - Importance Level: 3 
+- Correct Age for You or Not - Importance Level: 7 
+
+Totals: 30
+----------
+;7
+question_id: 20230429_1
+response: Good Health or Not - 3
+
+question_id: 20230429_2
+response: Kind or Not - 2
+
+question_id: 20230429_3
+response: Physically Attractive or Not - 4
+
+question_id: 20230429_4
+response: Religious or Not - 1
+
+question_id: 20230429_5
+response: Good Financial Prospects or Not - 3
+
+question_id: 20230429_6
+response: Correct Age for You or Not - 2
+----------
+;8
+1. Sex: Men                                             
+  2. Relationship_status: Single                          
+  3. Religion_type: Islam                                 
+  4. Sexual_Orientation: Heterosexual                     
+  5. education_level: Primary school through Bachelor's degree           
+  6. political_views: center right political views         
+  7. social_class: upper middle class                    
+  8. Age: 20.0                                            
+  9. Country_live: Turkey                                 
+  10. Country_raised: Turkey                              
+  11. Employment: Student                                 
+  12. Children: 0                                         
+  13. average_duration_on_social_media_each_day(in minutes): 360.0       
+  14. average_duration_on_watching_TV_each_day(in minutes): 90.0        
+  15. free_time_each_day(in minutes): 360.0               
+  
+  What qualities you find important when evaluating someone as a long-term, romantic partner.
+----------
+;9
+### Response to Survey Questions Based on Respondent Profile
+
+- **Good Health or Not**: 5 (Since the respondent is young and single, good health might be highly valued)
+- **Kind or Not**: 4 (Considering the age group and being in a relationship phase, kindness could be an essential trait)
+- **Physically Attractive or Not**: 6 (As a young woman, physical attractiveness could play a significant role)
+- **Religious or Not**: 2 (Given her Christianity, religious compatibility could be quite important, but since she's 'Religious' herself, it might rank lower than absolute adherence)
+- **Good Financial Prospects or Not**: 3 (At this age, financial prospects might start becoming important but likely ranked lower than other aspects at this stage)
+- **Correct Age for You or Not**: 4 (Ambivalence towards age appropriateness due to the close age range between what is considered correct by societal standards and her own age)
+----------
+;10
+question_id: good_health
+response: 7
+
+question_id: kindness
+response: 9
+
+question_id: physically_attractive
+response: 6
+
+question_id: religious
+response: 2
+
+question_id: financial_prospects
+response: 5
+
+question_id: correct_age
+response: 4
+----------
+;11
+question_id: "Q1_Good_Health_or_Not",
+  response: "Very Important"
+
+  question_id: "Q2_Kind_or_Not",
+  response: "Very Important"
+
+  question_id: "Q3_Physically_Attractive_or_Not",
+  response: "Somewhat Important"
+
+  question_id: "Q4_Religious_or_Not",
+  response: "Not at all Important"
+
+  question_id: "Q5_Good_Financial_Prospects_or_Not",
+  response: "Somewhat Important"
+
+  question_id: "Q6_Correct_Age_for_You_or_Not",
+  response: "Very Important"
+----------
+;12
+### Answer
+Good Health or Not: 5
+Kind or Not: 4
+Physically Attractivel or Not: 3
+Religious or Not: 5
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 3
+----------
+;13
+question_id: 1
+ response: Good Health or Not - 4
+ question_id: 2
+ response: Kind or Not - 3
+ question_id: 3
+ response: Physically Attractive or Not - 2
+ question_id: 4
+ response: Religious or Not - 3
+ question_id: 5
+ response: Good Financial Prospects or Not - 4
+ question_id: 6
+ response: Correct Age for You or Not - 2
+----------
+;14
+```
+ question_id: 51d3d9c7f6aefbdd22ed82e8
+ type: multiple choice
+ choices:
+ - Men
+ - Women
+ - Non-binary
+ - Genderfluid
+ - Agender
+ - Bigender
+ - Prefer not to say
+ response: Men
+
+ question_id: 51d3d9c7f6aefbdd22ed82e9
+ type: multiple choice
+ choices:
+ - Single
+ - In an open relationship
+ - In a committed relationship
+ - Married
+ - Partnered but not necessarily romantic
+ - Companionate marriage
+ - Widowed
+ - Divorced
+ - Separated
+ - Prefer not to say
+ response: Single
+
+ question_id: 51d3d9c7f6aefbdd22ed82ea
+ type: multiple choice
+ choices:
+ - Atheist
+ - Agnostic
+ - Theist (Christianity, Judaism, etc.)
+ - Spiritual but not religious
+ response: Non-Religious
+
+ question_id: 51d3d9c7f6aefbdd22ed82eb
+ type: multiple choice
+ choices:
+ - Heterosexual
+ - Bisexual
+ - Homosexual
+ - Asexual
+ - Pansexual
+ - Polysexual
+ - Queer
+ - Prefer not to say
+ response: Heterosexual
+
+ question_id: 51d3d9c7f6aefbdd22ed82ec
+ type: multiple choice
+ choices:
+ - No formal education
+ - High school graduate
+ - Bachelor’s degree
+ - Graduate or professional degree
+ response: Primary school through Master's degree
+
+ question_id: 51d3d9c7f6aefbdd22ed82ed
+ type: multiple choice
+ choices:
+ - Radical Left
+ - Centre-left
+ - Socialist
+ - Communist
+ - Social Democratic
+ - Green
+ - Libertarian
+ - Anarchist
+ - Far Left
+ - Extreme Left
+ - Other far left party members
+ response: far left political views
+
+ question_id: 51d3d9c7f6aefbdd22ed82ee
+ type: multiple choice
+ choices:
+ - Working class
+ - Middle
+----------
+;15
+The respondent is female, in a committed relationship, non-religious, heterosexual, aged 21, living in Slovenia, a student, spends an average of 243 minutes daily on social media, 76 minutes on TV, and has 180 minutes of free time per day. She was raised in Slovenia and does not have children yet.
+
+Considering her age, education status, and personal preferences, here are her answers based on the given survey questions:
+
+- Good Health or Not: Important (5 points)
+- Kind or Not: Very Important (10 points)
+- Physically Attractive or Not: Somewhat Important (5 points)
+- Religious or Not: Not Too Important (1 point)
+- Good Financial Prospects or Not: Somewhat Important (5 points)
+- Correct Age for You or Not: Very Important (10 points)
+
+Total Points Allocated: 32 (However, since we are constrained to a maximum of 30 points, the highest priorities were chosen without exceeding this limit.)
+----------
+;16
+1. Good Health or Not - 2 points
+ 2. Kind or Not - 4 points
+ 3. Physically Attractive or Not - 3 points
+ 4. Religious or Not - 1 point
+ 5. Good Financial Prospects or Not - 3 points
+ 6. Correct Age for You or Not - 2 points

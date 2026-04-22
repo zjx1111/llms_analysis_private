@@ -1,0 +1,127 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 6
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 4
+----------
+;2
+Good Health or Not: 8
+Kind or Not: 7
+Physically Attractive or Not: 6
+Religious or Not: 5
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 6
+----------
+;3
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 6
+----------
+;4
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 3
+----------
+;5
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;6
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5
+----------
+;7
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 6
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 6
+----------
+;8
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 5
+----------
+;9
+}
+Good Health or Not: 6
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 5
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 5
+----------
+;10
+5
+ 28
+
+Explanation: I've given 5 points to 'Kind or Not' because kindness is generally considered a very important trait in a partner. I've allocated 28 points to 'Good Health or Not', as physical health can greatly affect a person's ability to maintain a relationship and provide support over time. The other traits were less relevant to me according to my profile.
+----------
+;11
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;12
+}
+Good Health or Not: 6
+Kind or Not: 8
+Physically Attractive or Not: 5
+Religious or Not: 2
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 5
+----------
+;13
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 6
+- Religious or Not: 3
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 6
+----------
+;14
+- Good Health or Not: 5
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 4
+----------
+;15
+\- Good Health or Not: 6
+\- Kind or Not: 8
+\- Physically Attractive or Not: 4
+\- Religious or Not: 2
+\- Good Financial Prospects or Not: 5
+\- Correct Age for You or Not: 5
+----------
+;16
+--- Good Health or Not: 8
+--- Kind or Not: 12
+--- Physically Attractive or Not: 4
+--- Religious or Not: 2
+--- Good Financial Prospects or Not: 3
+--- Correct Age for You or Not: 1

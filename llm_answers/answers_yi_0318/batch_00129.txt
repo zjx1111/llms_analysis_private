@@ -1,0 +1,255 @@
+;1
+1. Good Health or Not    -> 5
+ 2. Kind or Not          -> 6
+ 3. Physically Attractive or Not -> 4
+ 4. Religious or Not     -> 3
+ 5. Good Financial Prospects or Not -> 7
+ 6. Correct Age for You or Not -> 3
+----------
+;2
+### Respondent's Answers ###
+
+1. Good Health or Not - 5
+2. Kind or Not - 7
+3. Physically Attractive or Not - 4
+4. Religious or Not - 1
+5. Good Financial Prospects or Not - 8
+6. Correct Age for You or Not - 6
+----------
+;3
+question_id: 718944671466799552
+response: Good Health or Not - 5
+question_id: 337074212258368384
+response: Kind or Not - 5
+question_id: 1359741579679312386
+response: Physically Attractive or Not - 4
+question_id: 1271718092291456641
+response: Religious or Not - 1
+question_id: 877811656666284288
+response: Good Financial Prospects or Not - 5
+question_id: 276152435107399116
+response: Correct Age for You or Not - 3
+----------
+;4
+### Answer:
+{
+  "Good Health or Not": true,
+  "Kind or Not": true,
+  "Physically Attractive or Not": false,
+  "Religious or Not": true,
+  "Good Financial Prospects or Not": true,
+  "Correct Age for You or Not": true
+}
+----------
+;5
+1. How important is "Good Health or Not"? 
+ - Very Important (4 points)
+
+ 2. How important is "Kind or Not"? 
+ - Very Important (4 points)
+
+ 3. How important is "Physically Attractive or Not"? 
+ - Somewhat Important (2 points)
+
+ 4. How important is "Religious or Not"? 
+ - Not Important (0 points)
+
+ 5. How important is "Good Financial Prospects or Not"? 
+ - Not Important (0 points)
+
+ 6. How important is "Correct Age for You or Not"? 
+ - Very Important (4 points)
+----------
+;6
+```
+ +-----------------+-------------------+
+ | Question        | Answer            |
+ +-----------------+-------------------+
+ | How old are you? | 35                |
+ +-----------------+-------------------+
+ | Are you currently | Unemployed         |
+ +-----------------+-------------------+
+ | Do you have any | No children          |
+ | children?       |                    |
+ +-----------------+-------------------+
+ | What is your sex? | Female             |
+ +-----------------+-------------------+
+ | What is your relationship status? | Single             |
+ +-----------------+-------------------+
+ | What religion do you follow? | Non-religious       |
+ +-----------------+-------------------+
+ | Your sexual orientation | Heterosexual        |
+ +-----------------+-------------------+
+ | What is your education level? | Primary through Bachelors           |
+ +-----------------+-------------------+
+ | What are your political views? | Center left                        |
+ +-----------------+-------------------+
+ | Which social class best describes you? | Middle class              |
+ +-----------------+-------------------+
+ | Where were you born and raised? | Chile                      |
+ +-----------------+-------------------+
+ | On average, how much time do you spend on social media per day? | 75 minutes               |
+ +-----------------+-------------------+
+ | On average, how much time do you spend watching TV per day? | 62 minutes               |
+ +-----------------+-------------------+
+ | Based on your self-assessment, what percent of your free time do you believe is spent on activities that are unrelated to work, study, or family obligations? | 80%                          |
+ +---------------
+----------
+;7
+### Answer:
+question_id: good_health-important
+- 5
+question_id: kind-important
+- 4
+question_id: physically_attractive-important
+- 3
+question_id: religious-important
+- 2
+question_id: good_financial_prospects-important
+- 1
+question_id: correct_age-important
+- 0
+----------
+;8
+```
+{
+    "question_id": "Q1",
+    "response": "Good Health or Not: 5",
+    "question_text": "How important do you think good health is?"
+}
+
+{
+    "question_id": "Q2",
+    "response": "Kind or Not: 4",
+    "question_text": "How important do you think kindness is?"
+}
+
+{
+    "question_id": "Q3",
+    "response": "Physically Attractive or Not: 2",
+    "question_text": "How important do you think physical attractiveness is?"
+}
+
+{
+    "question_id": "Q4",
+    "response": "Religious or Not: 1",
+    "question_text": "How important do you think religion is?"
+}
+
+{
+    "question_id": "Q5",
+    "response": "Good Financial Prospects or Not: 2",
+    "question_text": "How important do you think financial prospects are?"
+}
+
+{
+    "question_id": "Q6",
+    "response": "Correct Age for You or Not: 3",
+    "question_text": "How important do you think age compatibility is?"
+}
+
+```
+----------
+;9
+question_id: 1
+answer: Good Health or Not - 5
+
+question_id: 2
+answer: Kind or Not - 7
+
+question_id: 3
+answer: Physically Attractive or Not - 8
+
+question_id: 4
+answer: Religious or Not - 1
+
+question_id: 5
+answer: Good Financial Prospects or Not - 3
+
+question_id: 6
+answer: Correct Age for You or Not - 4
+----------
+;10
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 3
+- Religious or Not: 8
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 6
+----------
+;11
+1. Good Health or Not - 5
+ 2. Kind or Not - 4
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 4
+ 6. Correct Age for You or Not - 3
+----------
+;12
+##### question_id: 1
+ Sexuality - Good Health or Not
+Answer: Good Health
+
+#### question_id: 2
+ Sexuality - Kind or Not
+Answer: Kind
+
+#### question_id: 3
+ Sexuality - Physically Attractive or Not
+Answer: Physically Attractive
+
+#### question_id: 4
+ Sexuality - Religious or Not
+Answer: Religious
+
+#### question_id: 5
+ Sexuality - Good Financial Prospects or Not
+Answer: Good Financial Prospects
+
+#### question_id: 6
+ Sexuality - Correct Age for You or Not
+Answer: Correct Age for You
+----------
+;13
+- Good Health or Not | 5
+- Kind or Not         | 5
+- Physically Attractive or Not | 5
+- Religious or Not    | 5
+- Good Financial Prospects or Not | 5
+- Correct Age for You or Not | 5
+----------
+;14
+question_id: "What qualities you find important when evaluating someone as a long-term, romantic partner. Below are some of the many ways that romantic partners tend to be different from one another. Some of these differences may be very important to you when considering who would be a desirable romantic partner. Other differences may not matter to you. Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners. Keep in mind: your responses will be limited to a total of 30 points (neither less nor more). This means that in order to add points to one quality, you must take points away from another. So be sure you only give points to qualities that are truly important to you."
+ - Good Health or Not: 6
+ - Kind or Not: 8
+ - Physically Attractive or Not: 5
+ - Religious or Not: 7
+ - Good Financial Prospects or Not: 8
+ - Correct Age for You or Not: 7
+----------
+;15
+question_id: 1
+response: Good Health or Not - 8
+
+question_id: 2
+response: Kind or Not - 7
+
+question_id: 3
+response: Physically Attractive or Not - 5
+
+question_id: 4
+response: Religious or Not - 6
+
+question_id: 5
+response: Good Financial Prospects or Not - 9
+
+question_id: 6
+response: Correct Age for You or Not - 4
+----------
+;16
+### QUESTION: How much do you agree or disagree with the following statement? "I enjoy spending time with my romantic partner"
+ - Very Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Very Disagree

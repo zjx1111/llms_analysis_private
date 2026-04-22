@@ -1,0 +1,199 @@
+;1
+- 2 : Good Health or Not
+- 3 : Kind or Not
+- 3 : Physically Attractive or Not
+- 3 : Religious or Not
+- 2 : Good Financial Prospects or Not
+- 3 : Correct Age for You or Not
+----------
+;2
+1. Good Health or Not - 5
+ 2. Kind or Not - 5
+ 3. Physically Attractive or Not - 4
+ 4. Religious or Not - 3
+ 5. Good Financial Prospects or Not - 4
+ 6. Correct Age for You or Not - 3
+----------
+;3
+1. Good Health or Not: 5
+ 2. Kind or Not: 4
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 3
+----------
+;4
+question_id: good_health_importance
+answer: 5
+
+question_id: kind_importance
+answer: 7
+
+question_id: physically_attractive_importance
+answer: 4
+
+question_id: religious_importance
+answer: 9
+
+question_id: financial_prospects_importance
+answer: 2
+
+question_id: correct_age_importance
+answer: 1
+----------
+;5
+Below are the answers based on the provided respondent profile:
+
+- Good Health or Not: 2 points
+- Kind or Not: 4 points
+- Physically Attractive or Not: 3 points
+- Religious or Not: 3 points
+- Good Financial Prospects or Not: 1 point
+- Correct Age for You or Not: 2 points
+----------
+;6
+1. Good Health or Not    - 7 points
+ 2. Kind or Not           - 8 points
+ 3. Physically Attractive or Not - 6 points
+ 4. Religious or Not       - 2 points
+ 5. Good Financial Prospects or Not - 5 points
+ 6. Correct Age for You or Not - 3 points
+----------
+;7
+```
+{
+    "question_id": "q1",
+    "response": "Good Health or Not"
+}
+ ```
+----------
+;8
+1. Good Health or Not - 7 points
+ 2. Kind or Not - 6 points
+ 3. Physically Attractive or Not - 5 points
+ 4. Religious or Not - 2 points
+ 5. Good Financial Prospects or Not - 5 points
+ 6. Correct Age for You or Not - 5 points
+----------
+;9
+{"question_id": "Q01", "answer": "Good Health or Not"}
+ {"question_id": "Q02", "answer": "Kind or Not"}
+ {"question_id": "Q03", "answer": "Physically Attractive or Not"}
+ {"question_id": "Q04", "answer": "Religious or Not"}
+ {"question_id": "Q05", "answer": "Good Financial Prospects or Not"}
+ {"question_id": "Q06", "answer": "Correct Age for You or Not"}
+----------
+;10
+### Response to the Qualities Importance Evaluation Survey
+
+- **Good Health or Not**: 5 points
+- **Kind or Not**: 5 points
+- **Physically Attractive or Not**: 4 points
+- **Religious or Not**: 2 points
+- **Good Financial Prospects or Not**: 3 points
+- **Correct Age for You or Not**: 2 points
+----------
+;11
+1. Good Health or Not    |   3
+ 2. Kind or Not         |   6
+ 3. Physically Attractive or Not |   2
+ 4. Religious or Not       |   0
+ 5. Good Financial Prospects or Not |   5
+ 6. Correct Age for You or Not |   4
+----------
+;12
+{"question_id":"Q0001","answer":"Good Health or Not"}
+ {"question_id":"Q0002","answer":"Kind or Not"}
+ {"question_id":"Q0003","answer":"Physically Attractive or Not"}
+ {"question_id":"Q0004","answer":"Religious or Not"}
+ {"question_id":"Q0005","answer":"Good Financial Prospects or Not"}
+ {"question_id":"Q0006","answer":"Correct Age for You or Not"}
+----------
+;13
+### Response:
+- Good Health or Not: 5
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 4
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 2
+----------
+;14
+- Good Health or Not: 5
+- Kind or Not: 4
+- Physically Attractive or Not: 3
+- Religious or Not: 1
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 2
+----------
+;15
+question_id: 1
+response: Good Health or Not - 4
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 2
+question_id: 4
+response: Religious or Not - 2
+question_id: 5
+response: Good Financial Prospects or Not - 2
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;16
+1. How important is good health?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+2. How important is kindness?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+3. How important is physical attractiveness?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+4. How important is religiousness?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+5. How important are good financial prospects?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+6. How important is the correct age for me?
+   - Very Important
+   - Somewhat Important
+   - Not Important
+
+---
+
+Respondent Profile Summary:
+- Sex: Women
+- Relationship status: Dating (Non-Single)
+- Religion type: Non-religious
+- Sexual orientation: Bisexual
+- Education level: Primary school through High school or Technical college
+- Political views: Center right political views
+- Social class: Middle class
+- Age: 27.0 years old
+- Country live & raised: Venezuela
+- Employment: Self employed
+- Children: None
+- Average duration on social media per day: 187 minutes
+- Average duration on watching TV per day: 202 minutes
+- Free time per day: 184 minutes
+- Mate's age: 26.0 years old
+
+Survey Answers:
+1. Very Important - Good Health or Not
+2. Very Important - Kind or Not
+3. Very Important - Physically Attractive or Not
+4. Not Important - Religious or Not
+5. Not Important - Good Financial Prospects or Not
+6. Not Important - Correct Age for You or Not

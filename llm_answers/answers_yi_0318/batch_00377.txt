@@ -1,0 +1,229 @@
+;1
+### Begin Responding to Survey ###
+1. How important is it for a potential long-term, romantic partner to have good health?
+2. How important is it for a potential long-term, romantic partner to be kind?
+3. How important is it for a potential long-term, romantic partner to be physically attractive?
+4. How important is it for a potential long-term, romantic partner to share your religion?
+5. How important is it for a potential long-term, romantic partner to have good financial prospects?
+6. How important is it for a potential long-term, romantic partner to be at the correct age for you?
+
+### Answers to Survey Questions ###
+{
+  "1": "Not Important",
+  "2": "Very Important",
+  "3": "Very Important",
+  "4": "Important",
+  "5": "Neutral",
+  "6": "Somewhat Important"
+}
+----------
+;2
+### Answer:
+question_id: 5f8b4cdeedaa971a7d4f44e5
+response: Good Health or Not
+question_id: 5f8b4cdeedaa971a7d4f44e6
+response: Kind or Not
+question_id: 5f8b4cdeedaa971a7d4f44e7
+response: Physically Attractive or Not
+question_id: 5f8b4cdeedaa971a7d4f44e8
+response: Religious or Not
+question_id: 5f8b4cdeedaa971a7d4f44e9
+response: Good Financial Prospects or Not
+question_id: 5f8b4cdeedaa971a7d4f44ea
+response: Correct Age for You or Not
+
+Explanation of Choices:
+As a 21-year-old woman raised and living in Turkey, single with no children, and a student, my priorities might lean towards certain aspects over others due to personal values and experiences. Given my profile, I prioritize health because good physical health reflects overall well-being, which is crucial for a long-term relationship. Kindness is also highly valued, as it indicates emotional stability and compatibility. Physical attractiveness can play a role, especially given my religious background where family and marriage are significant considerations. Being religious aligns with my upbringing and is thus an important factor. Financial prospects are somewhat secondary but still hold value, especially since being a student myself, financial stability could be a concern in the future. Lastly, age appropriateness is considered, as it is generally advised to match with someone closer to your own age for better life stage alignment.
+----------
+;3
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 0
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 5
+----------
+;4
+question_id: 59f5e7b9aafc4eeea2ddb7a9
+ Sex: Women
+ Relationship_status: Single
+ Religion_type: Christianity
+ Sexual_Orientation: Heterosexual
+ education_level: Primary school through Bachelor's degree
+ political_views: center political views
+ social_class: upper middle class
+ Age: 18.0
+ Sex_birth: Female
+ Country_live: Ukraine
+ Country_raised: Ukraine
+ Employment: Student
+ Children: 0
+ average_duration_on_social_media_each_day(in minutes): 60.0
+ average_duration_on_watching_TV_each_day(in minutes): 30.0
+ free_time_each_day(in minutes): 120.0
+
+ - Good Health or Not: 2 points
+ - Kind or Not: 3 points
+ - Physically Attractive or Not: 2 points
+ - Religious or Not: 3 points
+ - Good Financial Prospects or Not: 1 point
+ - Correct Age for You or Not: 2 points
+----------
+;5
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 3
+
+question_id: 5
+response: Good Financial Prospects or Not - 4
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;6
+1. Good Health or Not    2   
+ 2. Kind or Not    3   
+ 3. Physically Attractive or Not    3   
+ 4. Religious or Not    4   
+ 5. Good Financial Prospects or Not    4   
+ 6. Correct Age for You or Not    3
+----------
+;7
+{"question_id": "Good Health or Not", "response": "2"}
+ {"question_id": "Kind or Not", "response": "3"}
+ {"question_id": "Physically Attractive or Not", "response": "1"}
+ {"question_id": "Religious or Not", "response": "2"}
+ {"question_id": "Good Financial Prospects or Not", "response": "1"}
+ {"question_id": "Correct Age for You or Not", "response": "2"}
+----------
+;8
+1. Good Health or Not - 4
+ 2. Kind or Not - 5
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 0
+ 5. Good Financial Prospects or Not - 2
+ 6. Correct Age for You or Not - 5
+----------
+;9
+question_id: 1
+response: 5
+question_id: 2
+response: 6
+question_id: 3
+response: 4
+question_id: 4
+response: 3
+question_id: 5
+response: 2
+question_id: 6
+response: 1
+----------
+;10
+### Answer:
+Good Health or Not: 5
+Kind or Not: 5
+Physically Attracti
+----------
+;11
+- 4 : Good Health or Not
+- 4 : Kind or Not
+- 3 : Physically Attractive or Not
+- 2 : Religious or Not
+- 3 : Good Financial Prospects or Not
+- 4 : Correct Age for You or Not
+----------
+;12
+1. Good Health or Not - 6
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 5
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 4
+ 6. Correct Age for You or Not - 6
+----------
+;13
+1. Good Health or Not : 5
+ 2. Kind or Not : 6
+ 3. Physically Attractive or Not : 4
+ 4. Religious or Not : 5
+ 5. Good Financial Prospects or Not : 4
+ 6. Correct Age for You or Not : 5
+----------
+;14
+Below is the respondent's evaluation of the given qualities when considering someone as a long-term, romantic partner, using the point system provided where a total of 30 points can be allocated. The respondent has a female gender identity, is married, follows Islam, identifies as heterosexual, holds an education level up to high school or technical college, has far left political views, belongs to the middle social class, is aged 22, born female, currently lives in Russia, was raised in Russia, unemployed, spends 24 minutes per day on social media, 135 minutes per day watching TV, and has 345 minutes of free time per day. Her current long-term romantic partner also shares her religious and political views, and they both belong to the middle social class, with a 8 year age difference.
+
+question_id: good_health_desirable
+    response: 7
+
+question_id: kind_desirable
+    response: 9
+
+question_id: physically_attractive_desirable
+    response: 6
+
+question_id: religious_desirable
+    response: 8
+
+question_id: good_financial_prospects_desirable
+    response: 5
+
+question_id: correct_age_for_you_desirable
+    response: 4
+----------
+;15
+1. How important is 'Good Health' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+
+ 2. How important is 'Kind' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+
+ 3. How important is 'Physically Attractive' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+
+ 4. How important is 'Religious' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+
+ 5. How important is 'Good Financial Prospects' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+
+ 6. How important is 'Correct Age for You' when evaluating someone as a long-term, romantic partner?
+    - Very Important: 5 points
+    - Somewhat Important: 4 points
+    - Neutral: 3 points
+    - Not Very Important: 2 points
+    - Not At All Important: 1 point
+----------
+;16
+1. "Good Health or Not" : 8
+ 2. "Kind or Not" : 7
+ 3. "Physically Attractive or Not" : 5
+ 4. "Religious or Not" : 2
+ 5. "Good Financial Prospects or Not" : 6
+ 6. "Correct Age for You or Not" : 4

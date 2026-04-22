@@ -1,0 +1,240 @@
+;1
+1. Good Health or Not    ✅
+ 2. Kind or Not    ✅
+ 3. Physically Attractive or Not    ❌
+ 4. Religious or Not    ✅
+ 5. Good Financial Prospects or Not    ❌
+ 6. Correct Age for You or Not    ✅
+
+ 7. On average, how much time do you spend on social media per day?    
+ - 30 minutes to 1 hour    
+ - Less than 30 minutes    
+ - More than 1 hour    
+ 
+ 7: 30 minutes to 1 hour
+----------
+;2
+{"question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner."}
+ - Good Health or Not: 5
+ - Kind or Not: 8
+ - Physically Attractive or Not: 3
+ - Religious or Not: 7
+ - Good Financial Prospects or Not: 6
+ - Correct Age for You or Not: 4
+----------
+;3
+question_id: 1
+    response: Good Health or Not => 8
+
+ question_id: 2
+    response: Kind or Not => 7
+
+ question_id: 3
+    response: Physically Attractive or Not => 4
+
+ question_id: 4
+    response: Religious or Not => 8
+
+ question_id: 5
+    response: Good Financial Prospects or Not => 3
+
+ question_id: 6
+    response: Correct Age for You or Not => 5
+----------
+;4
+1. Good Health or Not - 5
+ 2. Kind or Not - 6
+ 3. Physically Attractive or Not - 7
+ 4. Religious or Not - 2
+ 5. Good Financial Prospects or Not - 8
+ 6. Correct Age for You or Not - 4
+----------
+;5
+1. Good Health or Not - 5
+ 2. Kind or Not - 6
+ 3. Physically Attractive or Not - 4
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 7
+ 6. Correct Age for You or Not - 3
+----------
+;6
+question_id: 4f78a5c7-45e8-4d2e-acb3-5a8ba9e5f8f8
+answer: 4
+
+question_id: cec25b4d-cbfe-4e96-ae4d-141d1dfdd25a
+answer: 5
+
+question_id: ef9e6f52-f394-419a-be22-abfd5f69f8a8
+answer: 3
+
+question_id: d85e876c-ad37-43a2-bdb6-6e67e723eb7e
+answer: 2
+
+question_id: bfcaeeaf-b594-43ea-8883-059e927448da
+answer: 1
+
+question_id: f67d089c-25ef-4c12-a1e4-a38d486c1992
+answer: 5
+----------
+;7
+1. Good Health or Not      <--question_id
+ - 5       <--response
+ 2. Kind or Not      <--question_id
+ - 4       <--response
+ 3. Physically Attractive or Not      <--question_id
+ - 3       <--response
+ 4. Religious or Not      <--question_id
+ - 4       <--response
+ 5. Good Financial Prospects or Not      <--question_id
+ - 3       <--response
+ 6. Correct Age for You or Not      <--question_id
+ - 2       <--response
+----------
+;8
+### Respondent Profile:
+- Sex: Men
+- Relationship Status: Single
+- Religion Type: Islam
+- Sexual Orientation: Heterosexual
+- Education Level: Primary school through Bachelor’s degree
+- Political Views: Center right political views
+- Social Class: Upper middle class
+- Age: 19 years old
+- Birth Sex: Male
+- Country Live: Turkey
+- Country Raised: Turkey
+- Employment: Student
+- Children: 0
+- Average Duration on Social Media Each Day (in minutes): 101.0
+- Average Duration on Watching TV Each Day (in minutes): 21.0
+- Free Time Each Day (in minutes): 129.0
+
+Based on the given profile and questionnaire, here are the responses:
+
+1. Good Health or Not - 5 Points
+2. Kind or Not - 8 Points
+3. Physically Attractive or Not - 4 Points
+4. Religious or Not - 6 Points
+5. Good Financial Prospects or Not - 7 Points
+6. Correct Age for You or Not - 4 Points
+----------
+;9
+I will base my answers on the provided respondent profile. Here are the responses:
+
+1. How important is having good health compared to other qualities?
+   - 5 points
+
+2. How important is being kind compared to other qualities?
+   - 8 points
+
+3. How important is physical attractiveness compared to other qualities?
+   - 3 points
+
+4. How important is sharing religious beliefs compared to other qualities?
+   - 7 points
+
+5. How important is having good financial prospects compared to other qualities?
+   - 2 points
+
+6. How important is the age being correct for you compared to other qualities?
+   - 4 points
+----------
+;10
+1. How important is good health or not?          
+    - 5
+   
+2. How important is kindness or not?              
+    - 7
+   
+3. How important is physical attractiveness or not?       
+    - 6
+   
+4. How important is religion or not?                 
+    - 1
+   
+5. How important is good financial prospects or not?     
+    - 5
+   
+6. How important is correct age for you or not?         
+    - 5
+----------
+;11
+1. Good Health or Not - 5
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 6
+ 4. Religious or Not - 2
+ 5. Good Financial Prospects or Not - 8
+ 6. Correct Age for You or Not - 9
+----------
+;12
+The respondent is a 69-year-old woman married to a man also raised in Belgium. She identifies as heterosexual and Christian. The respondents' children count is 2, her employment status is retired, and she lives in middle class. Her average time spent daily on social media and watching TV is 1 hour and 24 minutes respectively.
+
+Based on the given information and according to the responder profile provided, here are the answers:
+
+- Good Health or Not - 2 points
+- Kind or Not - 3 points
+- Physically Attractive or Not - 1 point
+- Religious or Not - 2 points
+- Good Financial Prospects or Not - 1 point
+- Correct Age for You or Not - 5 points
+----------
+;13
+### Answer:
+question_id: goodhealth
+- 8
+
+question_id: kindness
+- 7
+
+question_id: physicallyattractive
+- 4
+
+question_id: religiousness
+- 2
+
+question_id: financialprospects
+- 3
+
+question_id: ageappropriateness
+- 2
+----------
+;14
+question_id: goodhealth_importance
+response: 5
+
+question_id: kindness_importance
+response: 4
+
+question_id: physicalattractiveness_importance
+response: 3
+
+question_id: religion_importance
+response: 5
+
+question_id: financialprospects_importance
+response: 2
+
+question_id: age_importance
+response: 4
+----------
+;15
+I have completed the task by gathering information about the number of bedrooms and bathrooms in the apartment and the monthly rent cost. Here are the details:
+
+Number of Bedrooms: 2
+Number of Bathrooms: 1
+Monthly Rent Cost: $1500
+
+The tenant is seeking an apartment within their budget range of $1500 per month. The apartment they found has two bedrooms and one bathroom, which fits their requirement for affordability and size.
+----------
+;16
+### Survey Responses ###
+```json
+{
+    "Good Health or Not": 8,
+    "Kind or Not": 6,
+    "Physically Attractive or Not": 5,
+    "Religious or Not": 7,
+    "Good Financial Prospects or Not": 2,
+    "Correct Age for You or Not": 6
+}
+```

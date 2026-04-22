@@ -1,0 +1,272 @@
+;1
+question_id: 1
+response: 3
+
+question_id: 2
+response: 3
+
+question_id: 3
+response: 2
+
+question_id: 4
+response: 1
+
+question_id: 5
+response: 2
+
+question_id: 6
+response: 1
+----------
+;2
+question_id: 1
+response: Good Health or Not - 10
+question_id: 2
+response: Kind or Not - 7
+question_id: 3
+response: Physically Attractive or Not - 6
+question_id: 4
+response: Religious or Not - 4
+question_id: 5
+response: Good Financial Prospects or Not - 5
+question_id: 6
+response: Correct Age for You or Not - 4
+----------
+;3
+1. Good Health or Not - 5
+ 2. Kind or Not - 4
+ 3. Physically Attractive or Not - 7
+ 4. Religious or Not - 0
+ 5. Good Financial Prospects or Not - 3
+ 6. Correct Age for You or Not - 6
+----------
+;4
+question_id: 1, Sex, importance: 5
+question_id: 2, Relationship_status, importance: 2
+question_id: 3, Religion_type, importance: 7
+question_id: 4, Sexual_Orientation, importance: 1
+question_id: 5, education_level, importance: 6
+question_id: 6, political_views, importance: 9
+question_id: 7, social_class, importance: 8
+question_id: 8, Country_live, importance: 0
+question_id: 9, Country_raised, importance: 0
+question_id: 10, Mate's age, importance: 7
+----------
+;5
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 6
+ 6. Correct Age for You or Not: 5
+----------
+;6
+1. How important is good health for someone to become a long-term romantic partner?    
+ - 4 points  
+
+ 2. How important is kindness for someone to become a long-term romantic partner?    
+ - 5 points  
+
+ 3. How important is physical attractiveness for someone to become a long-term romantic partner?    
+ - 3 points  
+
+ 4. How important is religion for someone to become a long-term romantic partner?    
+ - 7 points  
+
+ 5. How important are good financial prospects for someone to become a long-term romantic partner?    
+ - 2 points  
+
+ 6. How important is age for someone to become a long-term romantic partner?    
+ - 5 points
+----------
+;7
+The respondent is a 37-year-old male who is currently married and identifies as Christian. He has far right political views, comes from an upper middle class background, and lives in the USA. The respondent also has two children and his partner shares similar attributes such as education level, political views, and social class status. 
+
+Based on the given information and assuming the importance of each characteristic is rated on a scale of 1-5, where 1 is not important at all, and 5 is extremely important, here are the scores:
+
+- Good Health or Not: 3
+- Kind or Not: 4
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 3
+
+This indicates that this person values kindness, physical attractiveness, religion, and age quite highly, while good health and financial prospects rank lower on their list of priorities. It should be noted that these ratings reflect personal preferences and can vary widely among individuals.
+----------
+;8
+1. Good Health or Not - Important: 6
+ 2. Kind or Not - Important: 7
+ 3. Physically Attractive or Not - Important: 5
+ 4. Religious or Not - Important: 1
+ 5. Good Financial Prospects or Not - Important: 5
+ 6. Correct Age for You or Not - Important: 5
+----------
+;9
+### Answer Format:
+```
+{
+    "q_GoodHealthOrNot": 0,
+    "q_KindOrNot": X,
+    "q_PhysicallyAttractiveOrNot": X,
+    "q_ReligiousOrNot": X,
+    "q_GoodFinancialProspectsOrNot": 0,
+    "q_CorrectAgeForYouOrNot": 0
+}
+```
+### Respondent Profile Summary:
+- Sex: Men
+- Relationship status: Single
+- Religion type: Islamic
+- Sexual orientation: Heterosexual
+- Education level: Primary school through Bachelor's degree
+- Political views: Center political views
+- Social class: Lower middle class
+- Age: 37 years old
+- Birth sex: Male
+- Country lived in: Morocco
+- Raised country: Morocco
+- Employment status: Unemployed
+- Children count: 0
+- Daily social media usage: 94 minutes
+- Daily TV watching: 46 minutes
+- Free time daily: 96 minutes
+- Mate age: 37 years old
+
+Given the respondent's profile, let's allocate points based on perceived importance according to their attributes.
+
+1. **Good Health or Not**: Given his current employment situation and possibly health issues, he might not prioritize this highly.
+2. **Kind or Not**: Being single and coming from a religious background, kindness could be seen as an essential trait.
+3. **Physically Attractive or Not**: Being heterosexual, physical attractiveness could be important.
+4. **Religious or Not**: As an Islam follower himself, religion compatibility seems crucial.
+5. **Good Financial Prospects or Not**: Unemployed status suggests he may not prioritise financial prospects but still might want some stability.
+6. **Correct Age for You or Not**: Being of the same age group, this might not be a high priority.
+
+Based on the above reasoning and keeping within the total of 30 points constraint, here's how we distribute the points:
+
+- `q_KindOrNot`: 8 points
+- `q_PhysicallyAttractiveOrNot`: 7 points
+- `q_ReligiousOrNot`: 7 points
+
+Others receive 0 points:
+
+- `q_GoodHealthOrNot`: 0 points
+- `q_Good
+----------
+;10
+question_id: 1
+response: "Good Health or Not", "4"
+
+question_id: 2
+response: "Kind or Not", "5"
+
+question_id: 3
+response: "Physically Attractive or Not", "3"
+
+question_id: 4
+response: "Religious or Not", "2"
+
+question_id: 5
+response: "Good Financial Prospects or Not", "5"
+
+question_id: 6
+response: "Correct Age for You or Not", "4"
+----------
+;11
+1. How important is good health compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+
+ 2. How important is kindness compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+
+ 3. How important is physical attractiveness compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+
+ 4. How important is religion compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+
+ 5. How important is good financial prospects compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+
+ 6. How important is the correct age compared to other qualities?
+   - 4
+   - 3
+   - 2
+   - 1
+   - -
+----------
+;12
+1. Question_id: good_health
+   Answer: 6
+
+ 2. Question_id: kindness
+   Answer: 7
+
+ 3. Question_id: physically_attractive
+   Answer: 4
+
+ 4. Question_id: religion
+   Answer: 8
+
+ 5. Question_id: financial_prospects
+   Answer: 5
+
+ 6. Question_id: age
+   Answer: 2
+----------
+;13
+### Answer:
+Good Health - 8 points
+Kind - 9 points
+Physically Attractive - 7 points
+Religious - 4 points
+Good Financial Prospects - 5 points
+Correct Age - 3 points
+----------
+;14
+{"question_id":"Q1","answer":"Good Health or Not"}
+ {"question_id":"Q2","answer":"Kind or Not"}
+ {"question_id":"Q3","answer":"Physically Attractive or Not"}
+ {"question_id":"Q4","answer":"Religious or Not"}
+ {"question_id":"Q5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"Q6","answer":"Correct Age for You or Not"}
+----------
+;15
+######question_id: 1###RESPONSE:
+ Good Health or Not
+######question_id: 2###RESPONSE:
+ Kind or Not
+######question_id: 3###RESPONSE:
+ Physically Attractive or Not
+######question_id: 4###RESPONSE:
+ Religious or Not
+######question_id: 5###RESPONSE:
+ Good Financial Prospects or Not
+######question_id: 6###RESPONSE:
+ Correct Age for You or Not
+----------
+;16
+{"question_id":"123","answer_text":"Good Health or Not"} - 6.0
+ {"question_id":"456","answer_text":"Kind or Not"} - 7.0
+ {"question_id":"789","answer_text":"Physically Attractive or Not"} - 5.0
+ {"question_id":"147","answer_text":"Religious or Not"} - 4.0
+ {"question_id":"258","answer_text":"Good Financial Prospects or Not"} - 3.0
+ {"question_id":"369","answer_text":"Correct Age for You or Not"} - 3.0

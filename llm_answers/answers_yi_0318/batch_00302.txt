@@ -1,0 +1,253 @@
+;1
+### Answer:
+question_id: good_health
+- True
+question_id: kind
+- True
+question_id: physically_attractive
+- True
+question_id: religious
+- False
+question_id: good_financial_prospects
+- False
+question_id: correct_age
+- True
+----------
+;2
+The task requires me to use the given respondent profile to provide answers to the survey questions based solely on this information. Here are my responses:
+
+1. Good Health or Not - Important: 5
+2. Kind or Not - Important: 7
+3. Physically Attractive or Not - Important: 4
+4. Religious or Not - Important: 3
+5. Good Financial Prospects or Not - Important: 6
+6. Correct Age for You or Not - Important: 8
+----------
+;3
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 5
+
+question_id: 6
+response: Correct Age for You or Not - 4
+----------
+;4
+question_id: 1
+response: Good Health or Not - 3 points
+
+question_id: 2
+response: Kind or Not - 2 points
+
+question_id: 3
+response: Physically Attractive or Not - 1 point
+
+question_id: 4
+response: Religious or Not - 2 points
+
+question_id: 5
+response: Good Financial Prospects or Not - 2 points
+
+question_id: 6
+response: Correct Age for You or Not - 1 point
+----------
+;5
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 3
+ 5. Good Financial Prospects or Not: 6
+ 6. Correct Age for You or Not: 6
+----------
+;6
+### Answer Format:
+{
+    "Good Health or Not": number between 0 - 5,
+    "Kind or Not": number between 0 - 5,
+    "Physically Attractive or Not": number between 0 - 5,
+    "Religious or Not": number between 0 - 5,
+    "Good Financial Prospects or Not": number between 0 - 5,
+    "Correct Age for You or Not": number between 0 - 5
+}
+
+### Response Based On Respondent Profile:
+```json
+{
+    "Good Health or Not": 2,
+    "Kind or Not": 4,
+    "Physically Attractiv
+```
+----------
+;7
+question_id: good_health_important
+answer: 6
+
+question_id: kind_important
+answer: 8
+
+question_id: physically_attractive_important
+answer: 5
+
+question_id: religious_important
+answer: 0
+
+question_id: good_financial_prospects_important
+answer: 7
+
+question_id: correct_age_for_me_important
+answer: 4
+----------
+;8
+question_id: good_health_importance
+answer_id: 1
+question_id: kind_importance
+answer_id: 4
+question_id: physically_attractive_importance
+answer_id: 3
+question_id: religious_importance
+answer_id: 0
+question_id: financial_prospects_importance
+answer_id: 2
+question_id: correct_age_importance
+answer_id: 0
+----------
+;9
+question_id: 58f89d5e4ee75cdc45cf59a5
+response: Good Health or Not | 1 point
+
+question_id: 58f89d5e4ee75cdc45cf59a6
+response: Kind or Not | 2 points
+
+question_id: 58f89d5e4ee75cdc45cf59a7
+response: Physically Attractive or Not | 1 point
+
+question_id: 58f89d5e4ee75cdc45cf59a8
+response: Religious or Not | 0 points
+
+question_id: 58f89d5e4ee75cdc45cf59a9
+response: Good Financial Prospects or Not | 2 points
+
+question_id: 58f89d5e4ee75cdc45cf59aa
+response: Correct Age for You or Not | 3 points
+----------
+;10
+1. How important is 'Good Health or Not'?
+    - 5 points
+
+ 2. How important is 'Kind or Not'?
+    - 4 points
+
+ 3. How important is 'Physically Attractive or Not'?
+    - 3 points
+
+ 4. How important is 'Religious or Not'?
+    - 4 points
+
+ 5. How important is 'Good Financial Prospects or Not'?
+    - 3 points
+
+ 6. How important is 'Correct Age for You or Not'?
+    - 5 points
+----------
+;11
+{"question_id": "q1", "value": "Good Health or Not"}
+ {"question_id": "q2", "value": "Kind or Not"}
+ {"question_id": "q3", "value": "Physically Attractive or Not"}
+ {"question_id": "q4", "value": "Religious or Not"}
+ {"question_id": "q5", "value": "Good Financial Prospects or Not"}
+ {"question_id": "q6", "value": "Correct Age for You or Not"}
+----------
+;12
+question_id: "Q1"
+  response: "5"
+  question_id: "Q2"
+  response: "5"
+  question_id: "Q3"
+  response: "5"
+  question_id: "Q4"
+  response: "5"
+  question_id: "Q5"
+  response: "5"
+  question_id: "Q6"
+  response: "3"
+----------
+;13
+question_id: 1
+answer: 3
+
+question_id: 2
+answer: 5
+
+question_id: 3
+answer: 2
+
+question_id: 4
+answer: 1
+
+question_id: 5
+answer: 4
+
+question_id: 6
+answer: 6
+----------
+;14
+question_id: 1,
+response: "Good Health or Not",
+points: 4
+
+question_id: 2,
+response: "Kind or Not",
+points: 3
+
+question_id: 3,
+response: "Physically Attractive or Not",
+points: 3
+
+question_id: 4,
+response: "Religious or Not",
+points: 3
+
+question_id: 5,
+response: "Good Financial Prospects or Not",
+points: 2
+
+question_id: 6,
+response: "Correct Age for You or Not",
+points: 2
+----------
+;15
+question_id: 1
+response: 4
+
+question_id: 2
+response: 5
+
+question_id: 3
+response: 3
+
+question_id: 4
+response: 2
+
+question_id: 5
+response: 6
+
+question_id: 6
+response: 1
+----------
+;16
+- 6 : Good Health or Not
+- 7 : Kind or Not
+- 5 : Physically Attractive or Not
+- 1 : Religious or Not
+- 8 : Good Financial Prospects or Not
+- 6 : Correct Age for You or Not

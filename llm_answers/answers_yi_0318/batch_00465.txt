@@ -1,0 +1,290 @@
+;1
+question_id: good_health_important
+- 5
+
+question_id: kind_important
+- 4
+
+question_id: physically_attractive_important
+- 3
+
+question_id: religious_important
+- 4
+
+question_id: good_financial_prospects_important
+- 2
+
+question_id: correct_age_for_you_important
+- 1
+----------
+;2
+{"question_id":"q0","answer":"Good Health or Not"}
+ {"question_id":"q1","answer":"Kind or Not"}
+ {"question_id":"q2","answer":"Physically Attractive or Not"}
+ {"question_id":"q3","answer":"Religious or Not"}
+ {"question_id":"q4","answer":"Good Financial Prospects or Not"}
+ {"question_id":"q5","answer":"Correct Age for You or Not"}
+----------
+;3
+question_id: 1
+response: "Good Health or Not", "5"
+
+question_id: 2
+response: "Kind or Not", "4"
+
+question_id: 3
+response: "Physically Attractive or Not", "3"
+
+question_id: 4
+response: "Religious or Not", "2"
+
+question_id: 5
+response: "Good Financial Prospects or Not", "1"
+
+question_id: 6
+response: "Correct Age for You or Not", "0"
+----------
+;4
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.", "answer": "Good Health or Not - 3; Kind or Not - 5; Physically Attractive or Not - 4; Religious or Not - 1; Good Financial Prospects or Not - 2; Correct Age for You or Not - 1"}
+----------
+;5
+- Good Health or Not : 5
+- Kind or Not : 6
+- Physically Attractive or Not : 4
+- Religious or Not : 5
+- Good Financial Prospects or Not : 3
+- Correct Age for You or Not : 4
+----------
+;6
+question_id: good_health
+answer: 5
+
+question_id: kind
+answer: 3
+
+question_id: physically_attractive
+answer: 3
+
+question_id: religious
+answer: 5
+
+question_id: financial_prospects
+answer: 3
+
+question_id: correct_age
+answer: 2
+----------
+;7
+question_id: good_health_importance
+answer: 2
+
+question_id: kindness_importance
+answer: 4
+
+question_id: physical_attractiveness_importance
+answer: 3
+
+question_id: religiousness_importance
+answer: 2
+
+question_id: financial_prospects_importance
+answer: 1
+
+question_id: correct_age_importance
+answer: 1
+----------
+;8
+The respondent profile indicates that she is a woman between the ages of 21-25, single, raised and currently living in Croatia, holds a primary school through secondary school education level, has center political views, belongs to the middle social class, is heterosexual, religious (other), has no children, spends around 180 minutes per day on social media, 121 minutes watching TV daily, and has approximately 241 free minutes left each day.
+
+Given her profile characteristics, here are the answers to the survey:
+
+1. Good Health or Not - Important (3 points)
+2. Kind or Not - Very Important (6 points)
+3. Physically Attractive or Not - Important (3 points)
+4. Religious or Not - Moderately Important (4 points)
+5. Good Financial Prospects or Not - Important (3 points)
+6. Correct Age for You or Not - Very Important (6 points)
+
+Total Points: 25/30
+----------
+;9
+question_id: 1001
+response: 
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 0
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 7
+
+question_id: 1002
+response: 
+- How do you usually spend your free time?
+  - Reading books or magazines
+  - Exercising or engaging in sports activities
+  - Watching TV or streaming movies/series
+  - Playing video games
+  - Socializing online
+  - Socializing offline (with friends/family)
+  - Engaging in hobbies/interests
+  - Working or doing tasks related to employment
+  - Sleeping
+  - Eating/cooking
+  - Traveling
+  - Napping or relaxing
+  - Listening to music or podcasts
+  - Doing housework
+  - Studying/working on school assignments
+  - Other (please specify): <other>
+
+question_id: 1003
+response: 
+- On average, how much time do you spend on social media each day?
+  - Less than 30 minutes
+  - 30-60 minutes
+  - More than 60 minutes but less than 2 hours
+  - 2-4 hours
+  - More than 4 hours
+
+question_id: 1004
+response: 
+- On average, how much time do you spend watching TV or streaming movies/series each day?
+  - Less than 30 minutes
+  - 30-60 minutes
+  - More than 60 minutes but less than 2 hours
+  - 2-4 hours
+  - More than 4 hours
+
+question_id: 1005
+response: 
+- Considering your current life situation, what would you say your social class position is?
+  - Upper Class
+  - Upper Middle Class
+  - Lower Middle Class
+  - Working Class
+  - Unemployed or Retired
+
+question_id: 1006
+response: 
+- What is your highest level of education attained?
+  - Primary school completion
+  - Secondary school completion
+  - Tertiary (college or university)
+----------
+;10
+```
+ question_id: 95d48f9a-e7c8-48dd-b4c6-d5ce6adbfdb5
+ Sex: Women
+ Sex01: Women
+ Relationship_status: Married
+ Relationship_status01: Non-single
+ Religion_type01: Non-Religious
+ Sexual_Orientation: Heterosexual
+ Age: 60.0
+ Sex_birth: Female
+ Country_live: Norway
+ Country_raised: Norway
+ Employment: ["Full time employed"]
+ Children: 2
+ average_duration_on_social_media_each_day(in minutes): 21.0
+ average_duration_on_watching_TV_each_day(in minutes): 120.0
+ free_time_each_day(in minutes): 301.0
+
+ - Good Health or Not: 3
+ - Kind or Not: 4
+ - Physically Attractive or Not: 2
+ - Religious or Not: 1
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 2
+```
+----------
+;11
+question_id: 1, quality: Good Health or Not, response: 6
+question_id: 2, quality: Kind or Not, response: 7
+question_id: 3, quality: Physically Attractive or Not, response: 5
+question_id: 4, quality: Religious or Not, response: 2
+question_id: 5, quality: Good Financial Prospects or Not, response: 8
+question_id: 6, quality: Correct Age for You or Not, response: 4
+----------
+;12
+### Respondent Profile:
+- Sex: Women
+- Relationship Status: Single
+- Religion Type: Non-Religious
+- Sexual Orientation: Heterosexual
+- Education Level: Primary school through Bachelor's degree
+- Political Views: Center political views
+- Social Class: Middle class
+- Age: 21.0 years
+- Sex at birth: Female
+- Country lived in: Turkey
+- Country raised in: Turkey
+- Employment status: Student
+- Children: 0
+- Average duration on social media each day (in minutes): 182
+- Average duration on watching TV each day (in minutes): 120
+- Free time each day (in minutes): 123
+
+### Survey Responses:
+
+1. Good Health or Not - Important
+2. Kind or Not - Very Important
+3. Physically Attractive or Not - Somewhat Important
+4. Religious or Not - Neutral
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Somewhat Important
+----------
+;13
+### Respondent's Answers ###
+Good Health or Not - 5
+Kind or Not - 6
+Physically Attractive or Not - 4
+Religious or Not - 2
+Good Financial Prospects or Not - 7
+Correct Age for You or Not - 3
+----------
+;14
+1: Good Health or Not - 3
+ 2: Kind or Not - 3
+ 3: Physically Attractive or Not - 3
+ 4: Religious or Not - 3
+ 5: Good Financial Prospects or Not - 2
+ 6: Correct Age for You or Not - 4
+----------
+;15
+question_id: "Q1",
+  response: "Good Health or Not - 5"
+
+  question_id: "Q2",
+  response: "Kind or Not - 7"
+
+  question_id: "Q3",
+  response: "Physically Attractive or Not - 6"
+
+  question_id: "Q4",
+  response: "Religious or Not - 8"
+
+  question_id: "Q5",
+  response: "Good Financial Prospects or Not - 3"
+
+  question_id: "Q6",
+  response: "Correct Age for You or Not - 4"
+----------
+;16
+1. How important is good health compared to other qualities?
+ - 6 points
+
+ 2. How important is kindness compared to other qualities?
+ - 7 points
+
+ 3. How important is physical attractiveness compared to other qualities?
+ - 4 points
+
+ 4. How important is religion compared to other qualities?
+ - 1 point
+
+ 5. How important is a good financial prospect compared to other qualities?
+ - 5 points
+
+ 6. How important is the correct age for me compared to other qualities?
+ - 6 points

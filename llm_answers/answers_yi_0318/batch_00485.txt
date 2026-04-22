@@ -1,0 +1,285 @@
+;1
+1. How important do you think good health is? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+
+2. How important do you think kindness is? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+
+3. How important do you think physical attractiveness is? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+
+4. How important do you think religiousness is? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+
+5. How important do you think good financial prospects are? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+
+6. How important do you think the correct age difference is? 
+   - Very Important
+   - Moderately Important
+   - Not Important
+   - Unable to Answer
+----------
+;2
+question_id: 1
+response: "Good Health or Not", 5
+question_id: 2
+response: "Kind or Not", 6
+question_id: 3
+response: "Physically Attractive or Not", 4
+question_id: 4
+response: "Religious or Not", 7
+question_id: 5
+response: "Good Financial Prospects or Not", 3
+question_id: 6
+response: "Correct Age for You or Not", 5
+----------
+;3
+Below are the selected qualities found important by the respondent as a long-term romantic partner, along with their corresponding importance ratings out of 30 points:
+
+1. Good Health - Important
+2. Kind - Very Important
+3. Physically Attractive - Very Important
+4. Religious - Important
+5. Good Financial Prospects - Not Mentioned
+6. Correct Age for You - Not Mentioned
+----------
+;4
+##### question_id: 54687c2a7dce2b97e1faebe6
+ - Good Health or Not: 5
+ - Kind or Not: 8
+ - Physically Attractive or Not: 3
+ - Religious or Not: 1
+ - Good Financial Prospects or Not: 7
+ - Correct Age for You or Not: 6
+----------
+;5
+I used the respondent profile information by focusing on their religion (Christianity) and relationship status (In a committed relationship). Based on these factors, I prioritized qualities that align with the respondent's values and life situation. The respondent is likely looking for someone who shares similar religious beliefs since they themselves identify as Christian. They are also in a committed relationship, so they might prioritize age appropriateness due to the context of having a child together. Therefore, my answers to the survey questions are:
+
+- Good Health or Not - Less Important
+- Kind or Not - Moderately Important
+- Physically Attractive or Not - Less Important
+- Religious or Not - Very Important
+- Good Financial Prospects or Not - Moderately Important
+- Correct Age for You or Not - More Important
+----------
+;6
+question_id: 1
+response: 5
+- Good Health or Not
+
+question_id: 2
+response: 4
+- Kind or Not
+
+question_id: 3
+response: 3
+- Physically Attractive or Not
+
+question_id: 4
+response: 2
+- Religious or Not
+
+question_id: 5
+response: 3
+- Good Financial Prospects or Not
+
+question_id: 6
+response: 1
+- Correct Age for You or Not
+----------
+;7
+1. How important is "Good Health"? 
+    - 4 points
+   2. How important is "Kindness"? 
+    - 3 points
+   3. How important is "Physical Attractiveness"? 
+    - 3 points
+   4. How important is "Religious Beliefs"? 
+    - 4 points
+   5. How important is "Good Financial Prospects"? 
+    - 3 points
+   6. How important is "Correct Age"? 
+    - 3 points
+----------
+;8
+{
+  "question_id": "q0",
+  "response": "Not good health"
+}
+{
+  "question_id": "q1",
+  "response": "Kind"
+}
+{
+  "question_id": "q2",
+  "response": "Physically attractive"
+}
+{
+  "question_id": "q3",
+  "response": "Religious"
+}
+{
+  "question_id": "q4",
+  "response": "Good financial prospects"
+}
+{
+  "question_id": "q5",
+  "response": "Correct age for me"
+}
+----------
+;9
+question_id: good_health_importance
+response: 5
+
+question_id: kind_importance
+response: 4
+
+question_id: physically_attractive_importance
+response: 2
+
+question_id: religious_importance
+response: 3
+
+question_id: good_financial_prospects_importance
+response: 1
+
+question_id: correct_age_importance
+response: 1
+----------
+;10
+question_id: good_health
+ response: 4
+ 
+ question_id: kindness
+ response: 3
+ 
+ question_id: physically_attractive
+ response: 2
+ 
+ question_id: religious
+ response: 1
+ 
+ question_id: financial_prospects
+ response: 0
+ 
+ question_id: correct_age
+ response: 0
+----------
+;11
+1. How important is it that their health is good?    
+   - 5 points
+
+ 2. How important is it that they are kind?    
+   - 6 points
+
+ 3. How important is it that they are physically attractive?    
+   - 7 points
+
+ 4. How important is it that they have a religion?    
+   - 3 points
+
+ 5. How important is it that they have good financial prospects?    
+   - 5 points
+
+ 6. How important is it that their age is correct for you?    
+   - 4 points
+----------
+;12
+question_id: good_health
+answer: 8
+
+question_id: kind
+answer: 7
+
+question_id: physically_attractive
+answer: 6
+
+question_id: religious
+answer: 5
+
+question_id: financial_prospects
+answer: 4
+
+question_id: age
+answer: 1
+----------
+;13
+question_id: goodhealth
+- answer: 6
+
+question_id: kindness
+- answer: 8
+
+question_id: physicallyattractive
+- answer: 4
+
+question_id: religion
+- answer: 5
+
+question_id: financialprospects
+- answer: 2
+
+question_id: ageappropriateness
+- answer: 1
+----------
+;14
+question_id: 1
+    answer: Good Health or Not -> 7 points
+
+ question_id: 2
+    answer: Kind or Not -> 5 points
+
+ question_id: 3
+    answer: Physically Attractive or Not -> 6 points
+
+ question_id: 4
+    answer: Religious or Not -> 3 points
+
+ question_id: 5
+    answer: Good Financial Prospects or Not -> 4 points
+
+ question_id: 6
+    answer: Correct Age for You or Not -> 1 point
+----------
+;15
+1. How much does "Good Health or Not" influence your choice?
+    - 5
+
+2. How much does "Kind or Not" influence your choice?
+    - 5
+
+3. How much does "Physically Attractive or Not" influence your choice?
+    - 3
+
+4. How much does "Religious or Not" influence your choice?
+    - 2
+
+5. How much does "Good Financial Prospects or Not" influence your choice?
+    - 2
+
+6. How much does "Correct Age for You or Not" influence your choice?
+    - 5
+----------
+;16
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 4
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 3

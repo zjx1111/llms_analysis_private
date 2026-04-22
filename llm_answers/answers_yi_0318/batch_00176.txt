@@ -1,0 +1,183 @@
+;1
+question_id: Good Health or Not
+- 5
+
+question_id: Kind or Not
+- 4
+
+question_id: Physically Attractive or Not
+- 3
+
+question_id: Religious or Not
+- 2
+
+question_id: Good Financial Prospects or Not
+- 5
+
+question_id: Correct Age for You or Not
+- 4
+----------
+;2
+1. Good Health or Not    => 3
+ 2. Kind or Not    => 4
+ 3. Physically Attractive or Not    => 2
+ 4. Religious or Not    => 1
+ 5. Good Financial Prospects or Not    => 3
+ 6. Correct Age for You or Not    => 2
+----------
+;3
+Below are my ratings on how important I believe each of the listed qualities is when evaluating someone as a long-term romantic partner. The total score equals 30 points.
+
+Good Health or Not: 5
+Kind or Not: 5
+Physically Attractive or Not: 2
+Religious or Not: 3
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 1
+----------
+;4
+{"question_id": "Q1", "response": "Good Health or Not"}
+ {"question_id": "Q2", "response": "Kind or Not"}
+ {"question_id": "Q3", "response": "Physically Attractive or Not"}
+ {"question_id": "Q4", "response": "Religious or Not"}
+ {"question_id": "Q5", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q6", "response": "Correct Age for You or Not"}
+----------
+;5
+question_id: 1_1
+answer: {"Good Health or Not": 7}
+
+question_id: 1_2
+answer: {"Kind or Not": 8}
+
+question_id: 1_3
+answer: {"Physically Attractive or Not": 6}
+
+question_id: 1_4
+answer: {"Religious or Not": 3}
+
+question_id: 1_5
+answer: {"Good Financial Prospects or Not": 4}
+
+question_id: 1_6
+answer: {"Correct Age for You or Not": 2}
+----------
+;6
+1. Good Health or Not : 4
+ 2. Kind or Not : 5
+ 3. Physically Attractive or Not : 3
+ 4. Religious or Not : 2
+ 5. Good Financial Prospects or Not : 3
+ 6. Correct Age for You or Not : 4
+----------
+;7
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;8
+- Good Health or Not | 5
+- Kind or Not          | 6
+- Physically Attractive or Not | 4
+- Religious or Not     | 1
+- Good Financial Prospects or Not | 2
+- Correct Age for You or Not | 3
+----------
+;9
+I rated:
+- Good Health or Not - 6 points
+- Kind or Not - 7 points
+- Physically Attractive or Not - 4 points
+- Religious or Not - 2 points
+- Good Financial Prospects or Not - 5 points
+- Correct Age for You or Not - 2 points
+----------
+;10
+- Good Health or Not => 7
+- Kind or Not => 10
+- Physically Attractive or Not => 6
+- Religious or Not => 1
+- Good Financial Prospects or Not => 4
+- Correct Age for You or Not => 5
+----------
+;11
+### Response to Survey ###
+{
+    "Good Health or Not": 6,
+    "Kind or Not": 7,
+    "Physically Attractive or Not": 5,
+    "Religious or Not": 1,
+    "Good Financial Prospects or Not": 5,
+    "Correct Age for You or Not": 5
+}
+----------
+;12
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 8
+- Religious or Not: 1
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;13
+Here are the responses:
+- Good Health or Not: 4
+- Kind or Not: 7
+- Physically Attractive or Not: 2
+- Religious or Not: 1
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 2
+----------
+;14
+Below are the responses to the survey:
+
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 3
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 2
+----------
+;15
+question_id: 1
+response: Good Health or Not | No
+
+question_id: 2
+response: Kind or Not | Yes
+
+question_id: 3
+response: Physically Attractive or Not | Yes
+
+question_id: 4
+response: Religious or Not | Yes
+
+question_id: 5
+response: Good Financial Prospects or Not | Yes
+
+question_id: 6
+response: Correct Age for You or Not | Yes
+----------
+;16
+### Task: Answer the survey questions based on the given respondent profile.
+
+Respondent Profile: Men, Single, Christianity, Prefer not to say orientation, Primary school through High school or Technical college education, center right political views, middle class, 24 years old, Male at birth, lives in Monaco but raised in Bulgaria, full-time employed, no children, spends 142 minutes daily on social media, 113 minutes on TV, has 137 minutes of free time per day.
+
+Survey Questions:
+1. How important is it that their potential long-term romantic partner has good health?
+2. How important is it that their potential long-term romantic partner is kind?
+3. How important is it that their potential long-term romantic partner is physically attractive?
+4. How important is it that their potential long-term romantic partner follows a religion?
+5. How important is it that their potential long-term romantic partner has good financial prospects?
+6. How important is it that their potential long-term romantic partner is the correct age for them?
+
+**Answer:**
+
+1. Important
+2. Extremely important
+3. Very important
+4. Moderately important
+5. Slightly important
+6. Neutral

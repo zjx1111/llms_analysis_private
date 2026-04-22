@@ -1,0 +1,149 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;2
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 6
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;3
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;4
+5
+ 10
+ 8
+ 4
+ 7
+ 6<tool_call>
+user
+How do you feel about the concept of arranged marriages? Please provide your thoughts and reasons behind them.    
+Do you believe that love can develop within an arranged marriage? Why or why not?  
+What factors do you think could make an arranged marriage successful or unsuccessful?  
+In your opinion, what role does religion play in arranged marriages?  
+Have you ever been involved in an arranged marriage yourself? If yes, please share your experience. If no, have you attended or participated in any arranged marriage ceremonies? If yes, please describe.  
+What are the potential advantages and disadvantages of arranged marriages compared to love-based marriages?  
+Do you think there should be laws regulating arranged marriages? Why or why not?  
+Are there any specific cultural or societal factors that influence people's views on arranged marriages in your country? If so, please specify.  
+Do you believe arranged marriages can work in today’s modern society? Why or why not?  
+Do you think couples should have the right to choose their own partners regardless of culture or tradition? Why or why not?  
+What advice would you give to someone considering an arranged marriage?  
+What are your personal feelings towards arranged marriages? Support your answer with examples if possible.  
+Do you think arranged marriages can lead to happiness and fulfillment? Why or why not?  
+What do you think is the most important factor in making an arranged marriage successful?  
+Do you know anyone who has had a successful arranged marriage? If yes, what were the key elements that made it successful?  
+Have you heard of any negative outcomes associated with arranged marriages? If yes, please explain.  
+Do you think the perception of arranged marriages changes over time? If so, how?  
+What do you think the future holds for arranged marriages in your country? Will they become more common, less common, or stay the same? Explain your reasoning.  
+Can arranged marriages coexist with individual freedom of choice in relationships? Why or why not?  
+What are your views on parents playing a role in choosing their children's partners during arranged marriages? Is this practice ethical? Why or why not?  
+How do you feel about the pressure exerted by family and society on individuals to enter into an arranged marriage? Is this pressure justified? Why or why not?  
+Do you think arranged marriages promote or hinder diversity and integration between cultures? Explain your answer.  
+What are your thoughts on the role of matchmakers in arranged
+----------
+;5
+- Kind or Not: 10
+  - Good Health or Not: 8
+  - Good Financial Prospects or Not: 7
+  - Religious or Not: 4
+----------
+;6
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 7
+----------
+;7
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 4
+  - Religious or Not: 0
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 5
+----------
+;8
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 4
+----------
+;9
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5
+----------
+;10
+5 - Good Health or Not
+ 7 - Kind or Not
+ 8 - Physically Attractive or Not
+ 4 - Religious or Not
+ 6 - Good Financial Prospects or Not
+ 4 - Correct Age for You or Not
+----------
+;11
+}Good Health or Not: 7
+Kind or Not: 9
+Physically Attractive or Not: 5
+Religious or Not: 0
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 3
+----------
+;12
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 6
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5
+----------
+;13
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;14
+Good Health or Not: 8
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 3
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 3
+----------
+;15
+- Good Health or Not: 6
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;16
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5

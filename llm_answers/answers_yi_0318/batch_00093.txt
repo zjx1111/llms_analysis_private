@@ -1,0 +1,249 @@
+;1
+question_id: 67f0c7a9-eec5-4d9f-b8c1-c0bafbdd808b
+response: ★★★▓▓ (3 out of 4 points) - Important
+
+question_id: d7cebe42-3537-4c04-afb4-6d6daefdbae9
+response: ★★★★★░░░░░ (5 out of 5 points) - Very Important
+
+question_id: e6b88dc6-5aab-47ac-9f64-768ebdf5a8cc
+response: ★★★★▓▓▓▓▓▓ (4 out of 5 points) - Important
+
+question_id: fad51a5d-b7fd-4ebb-8fe6-d1e65a5e5e98
+response: ★★▓▓▓▓▓▓▓▓ (2 out of 5 points) - Not so Important
+
+question_id: c8cffcaa-bf35-404f-b0fa-f9c665b2f11f
+response: ★★★★▓▓▓▓▓▓ (4 out of 5 points) - Important
+
+question_id: 92d70c8f-cb85-4d4f-bac3-2c5e8ca11e5c
+response: ★★★▓▓▓▓▓▓ (3 out of 5 points) - Moderately Important
+----------
+;2
+1. How important is it to have a good health? (1 point per option): K
+ 2. How important is it to have a kind personality? (1 point per option): K
+ 3. How important is it to have a physically attractive partner? (1 point per option): N
+ 4. How important is it to share the same religion? (1 point per option): N
+ 5. How important is it to have good financial prospects? (1 point per option): B
+ 6. How important is it to be at the correct age for me? (1 point per option): A
+----------
+;3
+{
+  "question_id": "q1",
+  "response": true
+}
+
+{
+  "question_id": "q2",
+  "response": true
+}
+
+{
+  "question_id": "q3",
+  "response": false
+}
+
+{
+  "question_id": "q4",
+  "response": true
+}
+
+{
+  "question_id": "q5",
+  "response": false
+}
+
+{
+  "question_id": "q6",
+  "response": true
+}
+----------
+;4
+1. How important is good health or not?                    [X out of 10]
+ 2. How important is kindness or not?                       [X out of 10]
+ 3. How important is physical attractiveness or not?         [X out of 10]
+ 4. How important is religiousness or not?                  [X out of 10]
+ 5. How important are good financial prospects or not?        [X out of 10]
+ 6. How important is age compatibility?                      [X out of 10]
+----------
+;5
+##### question_id: 200405
+ - Sex: Women
+ - Relationship_status: Single
+ - Religion_type01: Non-Religious
+ - Sexual_Orientation: Prefer not to say
+ - education_level: No formal education
+ - social_class: middle class
+ - Age: 19.0
+ - Sex_birth: Female
+ - Country_live: Ukraine
+ - Country_raised: Ukraine
+ - Employment: Student, Unemployed
+ - Children: 0
+ - average_duration_on_social_media_each_day(in minutes): 60.0
+ - average_duration_on_watching_TV_each_day(in minutes): 90.0
+ - free_time_each_day(in minutes): 330.0
+
+What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+{
+  "Good Health or Not": 0,
+  "Kind or Not": 3,
+  "Physically Attractive or Not": 2,
+  "Religious or Not": 0,
+  "Good Financial Prospects or Not": 1,
+  "Correct Age for You or Not": 1
+}
+----------
+;6
+1: Good Health or Not - 5
+ 2: Kind or Not - 6
+ 3: Physically Attractive or Not - 4
+ 4: Religious or Not - 0
+ 5: Good Financial Prospects or Not - 5
+ 6: Correct Age for You or Not - 7
+----------
+;7
+1. Good Health or Not    =>  8
+2. Kind or Not          =>  9
+3. Physically Attractive or Not    =>  6
+4. Religious or Not     =>  7
+5. Good Financial Prospects or Not =>  5
+6. Correct Age for You or Not  =>  4
+----------
+;8
+```
+{
+    "question_id": "1",
+    "response": "Good Health or Not",
+    "score": "2"
+},
+{
+    "question_id": "2",
+    "response": "Kind or Not",
+    "score": "3"
+},
+{
+    "question_id": "3",
+    "response": "Physically Attractive or Not",
+    "score": "1"
+},
+{
+    "question_id": "4",
+    "response": "Religious or Not",
+    "score": "1"
+},
+{
+    "question_id": "5",
+    "response": "Good Financial Prospects or Not",
+    "score": "2"
+},
+{
+    "question_id": "6",
+    "response": "Correct Age for You or Not",
+    "score": "0"
+}
+ ```
+----------
+;9
+question_id: "GoodHealthOrNot"
+ response: "5"
+
+ question_id: "KindOrNot"
+ response: "5"
+
+ question_id: "PhysicallyAttractiveOrNot"
+ response: "4"
+
+ question_id: "ReligiousOrNot"
+ response: "4"
+
+ question_id: "GoodFinancialProspectsOrNot"
+ response: "3"
+
+ question_id: "CorrectAgeForYouOrNot"
+ response: "2"
+----------
+;10
+1: "Good Health or Not" => 4
+ 2: "Kind or Not" => 5
+ 3: "Physically Attractive or Not" => 3
+ 4: "Religious or Not" => 1
+ 5: "Good Financial Prospects or Not" => 6
+ 6: "Correct Age for You or Not" => 2
+----------
+;11
+1. Good Health or Not - 4
+ 2. Kind or Not - 5
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 5
+ 6. Correct Age for You or Not - 4
+----------
+;12
+question_id: 1
+response: Good Health or Not - 6
+
+question_id: 2
+response: Kind or Not - 8
+
+question_id: 3
+response: Physically Attractive or Not - 5
+
+question_d: 4
+response: Religious or Not - 5
+
+question_id: 5
+response: Good Financial Prospects or Not - 4
+
+question_id: 6
+response: Correct Age for You or Not - 3
+----------
+;13
+1. Good Health or Not - 5
+2. Kind or Not - 6
+3. Physically Attractive or Not - 7
+4. Religious or Not - 1
+5. Good Financial Prospects or Not - 4
+6. Correct Age for You or Not - 2
+----------
+;14
+question_id: quality_importance_good_health_or_not
+response: 6
+
+question_id: quality_importance_kind_or_not
+response: 8
+
+question_id: quality_importance_physically_attractive_or_not
+response: 5
+
+question_id: quality_importance_religious_or_not
+response: 9
+
+question_id: quality_importance_good_financial_prospects_or_not
+response: 7
+
+question_id: quality_importance_correct_age_for_you_or_not
+response: 4
+----------
+;15
+### Answer format: quality_name -> importance_score
+
+```json
+{
+  "Good Health or Not": 3,
+  "Kind or Not": 5,
+  "Physically Attractive or Not": 7,
+  "Religious or Not": 6,
+  "Good Financial Prospects or Not": 8,
+  "Correct Age for You or Not": 7
+}
+```
+----------
+;16
+Below are the answers based on the given respondent profile:
+
+- Good Health or Not: 4
+- Kind or Not: 4
+- Physically Attractive or Not: 3
+- Religious or Not: 3
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 3

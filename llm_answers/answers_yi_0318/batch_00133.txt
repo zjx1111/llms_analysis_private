@@ -1,0 +1,313 @@
+;1
+question_id: "q1"
+  question: "What qualities you find important when evaluating someone as a long-term, romantic partner?"
+  response: "Good Health or Not - 5 points"
+
+  question_id: "q2"
+  question: "Kind or Not"
+  response: "5 points"
+
+  question_id: "q3"
+  question: "Physically Attractive or Not"
+  response: "3 points"
+
+  question_id: "q4"
+  question: "Religious or Not"
+  response: "1 point"
+
+  question_id: "q5"
+  question: "Good Financial Prospects or Not"
+  response: "3 points"
+
+  question_id: "q6"
+  question: "Correct Age for You or Not"
+  response: "3 points"
+----------
+;2
+question_id: 1
+answer: Good Health or Not | 3
+
+question_id: 2
+answer: Kind or Not | 4
+
+question_id: 3
+answer: Physically Attractive or Not | 5
+
+question_id: 4
+answer: Religious or Not | 6
+
+question_id: 5
+answer: Good Financial Prospects or Not | 7
+
+question_id: 6
+answer: Correct Age for You or Not | 2
+----------
+;3
+1. Good Health or Not - 5
+ 2. Kind or Not - 6
+ 3. Physically Attractive or Not - 4
+ 4. Religious or Not - 3
+ 5. Good Financial Prospects or Not - 2
+ 6. Correct Age for You or Not - 2
+----------
+;4
+1. Good Health or Not: 5
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 7
+ 4. Religious or Not: 8
+ 5. Good Financial Prospects or Not: 9
+ 6. Correct Age for You or Not: 4
+----------
+;5
+### Response to Survey Questions based on Respondent Profile
+
+What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+- Good Health or Not: 3 points
+- Kind or Not: 4 points
+- Physically Attractive or Not: 2 points
+- Religious or Not: 1 point
+- Good Financial Prospects or Not: 3 points
+- Correct Age for You or Not: 2 points
+----------
+;6
+```json
+{
+  "question_id": "Q001",
+  "response": "Good Health or Not",
+  "score": 4
+},
+{
+  "question_id": "Q002",
+  "response": "Kind or Not",
+  "score": 4
+},
+{
+  "question_id": "Q003",
+  "response": "Physically Attractive or Not",
+  "score": 3
+},
+{
+  "question_id": "Q004",
+  "response": "Religious or Not",
+  "score": 2
+},
+{
+  "question_id": "Q005",
+  "response": "Good Financial Prospects or Not",
+  "score": 3
+},
+{
+  "question_id": "Q006",
+  "response": "Correct Age for You or Not",
+  "score": 4
+}
+```
+----------
+;7
+{"question_id":"1","answer":"Good Health or Not"}
+ {"question_id":"2","answer":"Kind or Not"}
+ {"question_id":"3","answer":"Physically Attractive or Not"}
+ {"question_id":"4","answer":"Religious or Not"}
+ {"question_id":"5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"6","answer":"Correct Age for You or Not"}
+----------
+;8
+question_id: 1
+answer: 5
+
+question_id: 2
+answer: 6
+
+question_id: 3
+answer: 3
+
+question_id: 4
+answer: 1
+
+question_id: 5
+answer: 7
+
+question_id: 6
+answer: 2
+----------
+;9
+1. How important is good health or not?  
+* 7 points - Very Important 
+* 6 points - Important 
+* 5 points - Somewhat Important 
+* 4 points * (7 remaining points) - Neither Important Nor Unimportant 
+* 3 points * (4 remaining points) - Somewhat Unimportant 
+* 2 points * (2 remaining points) - Unimportant 
+* 1 point * (0 remaining points) - Not Important at All 
+
+2. How important is kind or not?  
+* 7 points - Very Important 
+* 6 points - Important 
+* 5 points - Somewhat Important 
+* 4 points * (6 remaining points) - Neither Important Nor Unimportant 
+* 3 points * (3 remaining points) - Somewhat Unimportant 
+* 2 points * (1 remaining point) - Unimportant 
+* 1 point * (6 remaining points) - Not Important at All 
+
+3. How important is being physically attractive or not?  
+* 7 points - Very Important 
+* 6 points - Important 
+* 5 points - Somewhat Important 
+* 4 points * (5 remaining points) - Neither Important Nor Unimportant 
+* 3 points * (2 remaining points) - Somewhat Unimportant 
+* 2 points * (2 remaining points) - Unimportant 
+* 1 point * (1 remaining point) - Not Important at All 
+
+4. How important is religion or not?  
+* 7 points - Very Important 
+* 6 points - Important 
+* 5 points - Somewhat Important 
+* 4 points * (4 remaining points) - Neither Important Nor Uninterested 
+* 3 points * (1 remaining point) - Somewhat Unimportant 
+* 2 points * (4 remaining points) - Unimportant 
+* 1 point * (0 remaining points) - Not Important at All 
+
+5. How important are good financial prospects or not?  
+* 7 points - Very Important 
+* 6 points - Important 
+* 5 points - Somewhat Important 
+* 4 points * (5 remaining points) - Neither Important Nor Uninterested 
+* 3 points * (2 remaining points) - Somewhat Un
+----------
+;10
+question_id: 1
+response: 6
+description: How important is good health?
+
+question_id: 2
+response: 5
+description: How important is kindness?
+
+question_id: 3
+response: 7
+description: How important is physical attractiveness?
+
+question_id: 4
+response: 2
+description: How important is religion?
+
+question_id: 5
+response: 4
+description: How important are good financial prospects?
+
+question_id: 6
+response: 3
+description: How important is the correct age?
+----------
+;11
+### Response:
+- Good Health or Not: 8
+- Kind or Not: 9
+- Physically Attractive or Not: 7
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+
+Total Points: 30
+----------
+;12
+### Start with Question ID: QUALITIES_IMPORTANT_IN_ROMANTIC_PARTNER
+
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 1
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 6
+
+**Note:** The sum of ratings does not exceed 30 due to rounding.
+----------
+;13
+### Begin Response ###
+Good Health - 7
+Kind - 8
+Physically Attractive - 6
+Religious - 0
+Good Financial Prospects - 5
+Correct Age - 2
+### End Response ###
+----------
+;14
+1. Good Health or Not - 5
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 4
+ 4. Religious or Not - 2
+ 5. Good Financial Prospects or Not - 4
+ 6. Correct Age for You or Not - 4
+----------
+;15
+The task requires me to base my answers on the provided respondent profile. Given the respondent's profile details:
+
+1. **Sex**: Women
+2. **Relationship Status**: Married
+3. **Religion Type**: Christianity
+4. **Sexual Orientation**: Heterosexual
+5. **Age**: 41 years old
+6. **Country**: Lives and was raised in Ukraine
+7. **Employment**: Self-employed
+8. **Children**: 1 child
+9. **Media Consumption**: Spends an average of 124 minutes per day on social media and 14 minutes on watching TV
+10. **Free Time**: Has 312 minutes of free time per day
+
+Given these characteristics, we can infer certain preferences without explicit data:
+
+- **Good Health or Not**: As she is married and has children, health might not be her top priority; however, maintaining good health is likely still relevant, so I'll assign this a moderate importance.
+- **Kind or Not**: Kindness seems universally valued in a relationship, especially given the context of being a mother (kindness towards children is often prioritized), so I'd rate this highly.
+- **Physically Attractive or Not**: The profile doesn't suggest physical attractiveness is not important, but since she is already in a marriage, it might not be her primary concern at this stage unless it significantly enhances their relationship. Thus, I'll assign it a modest importance level.
+- **Religious or Not**: Religion is mentioned as a significant aspect of her life, so I'll assign high importance to compatibility regarding religious beliefs.
+- **Good Financial Prospects or Not**: The profile indicates she is self-employed, suggesting financial stability could be somewhat lower on her list compared to other priorities like religion and kindness. However, given the context of marriage and family responsibilities, it might still rank moderately.
+- **Correct Age for You or Not**: Since the age difference between the respondent and her spouse isn't specified, aging might have a neutral impact. However, considering the context of marital status and having children, compatibility in age range could hold significance, indicating a moderate importance rating.
+
+Applying these considerations, here are the allocations of points across the listed qualities:
+
+1. **Good Health or Not** - 2 points
+2. **Kind or Not** -
+----------
+;16
+1. How important is 'Good Health'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important
+
+ 2. How important is 'Kindness'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important
+
+ 3. How important is 'Physical attractiveness'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important
+
+ 4. How important is 'Religiosity'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important
+
+ 5. How important is 'Good financial prospects'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important
+
+ 6. How important is 'Correct age'?    
+ - Not at all important
+- Slightly important
+- Somewhat important
+- Very important
+- Extremely important

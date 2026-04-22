@@ -1,0 +1,225 @@
+;1
+1. How important do you find "Good Health"?    
+ - 5 points
+ 2. How important do you find "Kind"?   
+ - 4 points
+ 3. How important do you find "Physically Attractive"?  
+ - 3 points
+ 4. How important do you find "Religious"?   
+ - 2 points
+ 5. How important do you find "Good Financial Prospects"?  
+ - 1 point
+ 6. How important do you find "Correct Age for You"?  
+ - 0 points
+----------
+;2
+1. Good Health or Not        | 5
+ 2. Kind or Not              | 6
+ 3. Physically Attractive or Not | 4
+ 4. Religious or Not         | 2
+ 5. Good Financial Prospects or Not | 3
+ 6. Correct Age for You or Not | 7
+----------
+;3
+Good Health or Not - 5
+Kind or Not - 6
+Physically Attractive or Not - 4
+Religious or Not - 0
+Good Financial Prospects or Not - 2
+Correct Age for You or Not - 3
+----------
+;4
+1. Good Health or Not: 4
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 2
+ 4. Religious or Not: 3
+ 5. Good Financial Prospects or Not: 5
+ 6. Correct Age for You or Not: 4
+----------
+;5
+{"Good Health or Not": 5, "Kind or Not": 7, "Physically Attractivel
+----------
+;6
+{"question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner. Below are some of the many ways that romantic partners tend to be different from one another. Some of these differences may be very important to you when considering who would be a desirable romantic partner. Other differences may not matter to you. Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners. Keep in mind: your responses will be limited to a total of 30 points (neither less nor more). This means that in order to add points to one quality, you must take points away from another. So be sure you only give points to qualities that are truly important to you. - Good Health or Not - Kind or Not - Physically Attractive or Not - Religious or Not - Good Financial Prospects or Not - Correct Age for You or Not"}
+
+ {"Good Health or Not": 5},
+ {"Kind or Not": 6},
+ {"Physically Attractive or Not": 4},
+ {"Religious or Not": 1},
+ {"Good Financial Prospects or Not": 5},
+ {"Correct Age for You or Not": 5}
+----------
+;7
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 6
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5
+----------
+;8
+1. How much do you value 'Good Health or Not' in a long-term romantic partner? 
+    - 1 point
+
+ 2. How much do you value 'Kind or Not' in a long-term romantic partner? 
+    - 2 points
+
+ 3. How much do you value 'Physically Attractive or Not' in a long-term romantic partner? 
+    - 3 points
+
+ 4. How much do you value 'Religious or Not' in a long-term romantic partner? 
+    - 1 point
+
+ 5. How much do you value 'Good Financial Prospects or Not' in a long-term romantic partner? 
+    - 2 points
+
+ 6. How much do you value 'Correct Age for You or Not' in a long-term romantic partner? 
+    - 2 points
+----------
+;9
+```
+ question_id: 60a4fdd2-17d3-4eae-bfcd-ebcc9e3c8b98
+ Sex: Women
+ Relationship_status: Married
+ Religion_type: Christianity
+ Sexual_Orientation: Heterosexual
+ Age: 52.0
+ Country_live: Norway
+ Country_raised: Norway
+ Employment: Part time employed
+ Children: 2
+ average_duration_on_social_media_each_day(in minutes): 97.0
+ average_duration_on_watching_TV_each_day(in minutes): 158.0
+ free_time_each_day(in minutes): 251.0
+
+ # How Important Are These Qualities When Evaluating Someone As A Long-Term Romantic Partner?
+ - Good Health or Not: 5
+ - Kind or Not: 7
+ - Physically Attractive or Not: 4
+ - Religious or Not: 6
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 5
+ ```
+----------
+;10
+### Answer Formatting:
+- Use Markdown list format (`-`) for each quality.
+- Each quality's importance rating should be an integer between 0 and 5, inclusive.
+- Sum of all ratings cannot exceed 30.
+
+### Response:
+- **Good Health or Not**: 3
+- **Kind or Not**: 4
+- **Physically Attractive or Not**: 2
+- **Religious or Not**: 1
+- **Good Financial Prospects or Not**: 4
+- **Correct Age for You or Not**: 3
+----------
+;11
+1. Good Health or Not    |   Very Important (4 Points)
+ 2. Kind or Not            |   Very Important (4 Points)
+ 3. Physically Attractive or Not | Moderately Important (3 Points)
+ 4. Religious or Not       |   Not Very Important (1 Point)
+ 5. Good Financial Prospects or Not | Extremely Important (5 Points)
+ 6. Correct Age for You or Not | Somewhat Important (2 Points)
+----------
+;12
+question_id: what_qualities_find_important_evaluating_long_term_romantic_partner
+- Good Health or Not: 2
+- Kind or Not: 3
+- Physically Attractive or Not: 1
+- Religious or Not: 4
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 1
+----------
+;13
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.",
+"Good Health or Not": 5,
+"Kind or Not": 8,
+"Physically Attractive or Not": 4,
+"Religious or Not": 2,
+"Good Financial Prospects or Not": 6,
+"Correct Age for You or Not": 5}
+
+I used the information provided about the respondent's profile to evaluate which qualities they might find most important in a long-term romantic partner. Given that the respondent is female, aged 24, living in Chile, dating, non-religious, heterosexual, a student with no children, and spends moderate time on social media and watching TV, her priorities might include kindness and compatibility in age due to her young age and single status. The fact she's a student suggests she might value good financial prospects in a partner. Her being non-religious makes religiousness less crucial for her, but since she's in a relationship, physical attractiveness could also be important, though less so than kindness and compatibility in age.
+----------
+;14
+1. How important is 'Good Health or Not' to you? 
+ - 4 points
+
+ 2. How important is 'Kind or Not' to you? 
+ - 4 points
+
+ 3. How important is 'Physically Attractive or Not' to you? 
+ - 3 points
+
+ 4. How important is 'Religious or Not' to you? 
+ - 3 points
+
+ 5. How important is 'Good Financial Prospects or Not' to you? 
+ - 2 points
+
+ 6. How important is 'Correct Age for You or Not' to you? 
+ - 3 points
+----------
+;15
+question_id: "Q1"
+response: Good Health or Not - 6
+
+question_id: "Q2"
+response: Kind or Not - 7
+
+question_id: "Q3"
+response: Physically Attractive or Not - 4
+
+question_id: "Q4"
+response: Religious or Not - 5
+
+question_id: "Q5"
+response: Good Financial Prospects or Not - 3
+
+question_id: "Q6"
+response: Correct Age for You or Not - 1
+----------
+;16
+1. How important is good health to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Somewhat unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)
+
+ 2. How important is kindness to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Someward unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)
+
+ 3. How important is physical attractiveness to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Somewhat unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)
+
+ 4. How important is religion to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Somewhat unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)
+
+ 5. How important is financial prospects to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Somewhat unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)
+
+ 6. How important is age compatibility to you when evaluating someone as a long-term romantic partner?
+ - Unimportant (0 points)
+ - Somewhat unimportant (1 point)
+ - Neutral (2 points)
+ - Somewhat important (3 points)
+ - Very important (4 points)

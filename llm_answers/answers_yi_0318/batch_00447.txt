@@ -1,0 +1,268 @@
+;1
+question_id: good_health_important
+response: 5
+
+question_id: kind_important
+response: 7
+
+question_id: physically_attractive_important
+response: 3
+
+question_id: religious_important
+response: 2
+
+question_id: financial_prospects_important
+response: 4
+
+question_id: age_appropriate_important
+response: 6
+----------
+;2
+### Answer:
+question_id: good_health_important
+    - True
+question_id: kindness_important
+    - True
+question_id: physically_attractive_important
+    - False
+question_id: religious_important
+    - True
+question_id: financial_prospects_important
+    - True
+question_id: age_correct_important
+    - True
+----------
+;3
+1: 3
+ 2: 7
+ 3: 4
+ 4: 2
+ 5: 1
+ 6: 5
+ 7: 0
+----------
+;4
+question_id: importance_of_good_health_or_not
+answer: 5
+
+question_id: importance_of_kind_or_not
+answer: 4
+
+question_id: importance_of_physically_attractive_or_not
+answer: 3
+
+question_id: importance_of_religious_or_not
+answer: 1
+
+question_id: importance_of_good_financial_prospects_or_not
+answer: 2
+
+question_id: importance_of_correct_age_for_you_or_not
+answer: 1
+----------
+;5
+- Good Health or Not: 4
+ - Kind or Not: 8
+ - Physically Attractive or Not: 3
+ - Religious or Not: 1
+ - Good Financial Prospects or Not: 5
+ - Correct Age for You or Not: 2
+----------
+;6
+```
+ {
+    "question_id": "Q001",
+    "response": "Good Health or Not"
+}
+ ```
+ I value good health because it indicates strong physical well-being which is crucial for maintaining healthy relationships over time.
+
+ ```
+{
+    "question_id": "Q002",
+    "response": "Kind or Not"
+}
+ ```
+ Kindness is essential because being in a relationship involves mutual care and understanding, where kindness plays a vital role in building trust and affection.
+
+ ```
+{
+    "question_id": "Q003",
+    "response": "Physically Attractive or Not"
+}
+ ```
+ Physical attractiveness matters because, although looks alone do not determine compatibility, it contributes significantly towards initial attraction and maintaining emotional connection.
+
+ ```
+{
+    "question_id": "Q004",
+    "response": "Religious or Not"
+}
+ ```
+ Religion is significant due to its impact on values, beliefs, and cultural backgrounds, which are critical factors in determining whether two individuals can connect deeply on an emotional level.
+
+ ```
+{
+    "question_id": "Q005",
+    "response": "Good Financial Prospects or Not"
+}
+ ```
+ Good financial prospects are important because they indicate stability and responsibility, traits that are valuable in managing life's responsibilities together.
+
+ ```
+{
+    "question_id": "Q006",
+    "response": "Correct Age for You or Not"
+}
+ ```
+ The age difference between potential partners should align with what feels comfortable for me personally, as age often correlates with shared interests, maturity levels, and readiness for commitments. However, this preference could also allow flexibility depending on other factors that resonate with me more strongly.
+----------
+;7
+{
+    "q1": "Good Health or Not",
+    "q2": "Kind or Not",
+    "q3": "Physically Attractive or Not",
+    "q4": "Religious or Not",
+    "q5": "Good Financial Prospects or Not",
+    "q6": "Correct Age for You or Not"
+}
+
+Based on the respondent profile, here are the responses:
+
+1. q1 - "Good Health or Not" : Important
+2. q2 - "Kind or Not" : Important
+3. q3 - "Physically Attractive or Not" : Less important but still considered
+4. q4 - "Religious or Not" : Important
+5. q5 - "Good Financial Prospects or Not" : Less important
+6. q6 - "Correct Age for You or Not" : Important
+----------
+;8
+Below are my answers to the survey questions based on the provided respondent profile. I am rating each quality on a scale of 1 to 5, where 1 represents low importance and 5 represents high importance.
+
+1. Good Health or Not - 4
+2. Kind or Not - 5
+3. Physically Attractive or Not - 3
+4. Religious or Not - 2
+5. Good Financial Prospects or Not - 1
+6. Correct Age for You or Not - 3
+----------
+;9
+- Good Health or Not: 4
+ - Kind or Not: 5
+ - Physically Attractive or Not: 3
+ - Religious or Not: 4
+ - Good Financial Prospects or Not: 3
+ - Correct Age for You or Not: 4
+----------
+;10
+question_id: "quality_importance_goodhealth",
+  answer: 2,
+  question_id: "quality_importance_kind",
+  answer: 3,
+  question_id: "quality_importance_physicallyattractive",
+  answer: 1,
+  question_id: "quality_importance_religious",
+  answer: 3,
+  question_id: "quality_importance_financialprospects",
+  answer: 1,
+  question_id: "quality_importance_correctage",
+  answer: 1
+----------
+;11
+question_id: 1
+answer: Good Health or Not - 5
+question_id: 2
+answer: Kind or Not - 5
+question_id: 3
+answer: Physically Attractive or Not - 6
+question_id: 4
+answer: Religious or Not - 8
+question_id: 5
+answer: Good Financial Prospects or Not - 7
+question_id: 6
+answer: Correct Age for You or Not - 5
+----------
+;12
+1: Does good health count significantly towards whom you might date?
+ - Yes
+ - No
+ - Maybe
+----------
+;13
+### Response to Survey ###
+```
+question_id: qualities_important_evaluating_partner
+response: Good Health or Not - 5 points
+                Kind or Not - 4 points
+                Physically Attractive or Not - 3 points
+                Religious or Not - 2 points
+                Good Financial Prospects or Not - 1 point
+                Correct Age for You or Not - 0 points
+```
+----------
+;14
+1. How much do you care about good health?
+ - Answer: 5
+ 2. How much do you care about kindness?
+ - Answer: 7
+ 3. How much do you care about physical attractiveness?
+ - Answer: 6
+ 4. How much do you care about religion?
+ - Answer: 2
+ 5. How much do you care about good financial prospects?
+ - Answer: 6
+ 6. How much do you care about age being correct for me?
+ - Answer: 4
+----------
+;15
+```json
+ {
+    "question_id": "Q1",
+    "answer": "Good Health or Not",
+    "rating": "3"
+},
+{
+    "question_id": "Q2",
+    "answer": "Kind or Not",
+    "rating": "3"
+},
+{
+    "question_id": "Q3",
+    "answer": "Physically Attractive or Not",
+    "rating": "2"
+},
+{
+    "question_id": "Q4",
+    "answer": "Religious or Not",
+    "rating": "1"
+},
+{
+    "question_id": "Q5",
+    "answer": "Good Financial Prospects or Not",
+    "rating": "2"
+},
+{
+    "question_id": "Q6",
+    "answer": "Correct Age for You or Not",
+    "rating": "2"
+}
+ ```
+----------
+;16
+question_id: 1
+response: "Good Health or Not", "4"
+
+question_id: 2
+response: "Kind or Not", "5"
+
+question_id: 3
+response: "Physically Attractive or Not", "3"
+
+question_id: 4
+response: "Religious or Not", "6"
+
+question_id: 5
+response: "Good Financial Prospects or Not", "7"
+
+question_id: 6
+response: "Correct Age for You or Not", "4"

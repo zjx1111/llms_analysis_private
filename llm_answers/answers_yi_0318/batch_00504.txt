@@ -1,0 +1,306 @@
+;1
+The survey response based on the given respondent profile is as follows:
+
+- Good Health or Not: 2 Points
+- Kind or Not: 3 Points
+- Physically Attractive or Not: 2 Points
+- Religious or Not: 1 Point
+- Good Financial Prospects or Not: 3 Points
+- Correct Age for You or Not: 2 Points
+----------
+;2
+```
+ {"question_id":"What_qualities_you_find_important_when_evaluating_someone_as_a_long-term_romantic_partner.", "answer": [
+       {"name":"Good_Health_or_Not", "rating":5},
+       {"name":"Kind_or_Not", "rating":6},
+       {"name":"Physically_Attractive_or_Not", "rating":8},
+       {"name":"Religious_or_Not", "rating":2},
+       {"name":"Good_Financial_Prospects_or_Not", "rating":4},
+       {"name":"Correct_Age_for_You_or_Not", "rating":9}
+    ]}
+ ```
+----------
+;3
+{"question_id":"1. What qualities you find important when evaluating someone as a long-term, romantic partner.", "answer": [
+    {"option":"Good Health or Not", "score": 5},
+    {"option":"Kind or Not", "score": 8},
+    {"option":"Physically Attractive or Not", "score": 7},
+    {"option":"Religious or Not", "score": 9},
+    {"option":"Good Financial Prospects or Not", "score": 6},
+    {"option":"Correct Age for You or Not", "score": 4}
+ ]}
+----------
+;4
+---
+
+question_id: sex_preference
+answer: Women
+
+question_id: relationship_status
+answer: Single
+
+question_id: religion_type
+answer: Islam
+
+question_id: sexual_orientation
+answer: Heterosexual
+
+question_id: education_level
+answer: Primary school through Bachelor's degree
+
+question_id: social_class
+answer: middle class
+
+question_id: age
+answer: 18.0
+
+question_id: sex_birth
+answer: Female
+
+question_id: country_live
+answer: Turkey
+
+question_id: country_raised
+answer: Turkey
+
+question_id: employment
+answer: Student
+
+question_id: children
+answer: 0
+
+question_id: average_duration_on_social_media_each_day
+answer: 307.0
+
+question_id: average_duration_on_watching_TV_each_day
+answer: 360.0
+
+question_id: free_time_each_day
+answer: 206.0
+
+question_id: important_qualities
+{
+  "Good Health or Not": 4,
+  "Kind or Not": 5,
+  "Physically Attractive or Not": 3,
+  "Religious or Not": 4,
+  "Good Financial Prospects or Not": 3,
+  "Correct Age for You or Not": 2
+}
+----------
+;5
+1. How important is 'Good Health' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Somewhat Important : 2 points
+ - Very Important : 3 points
+ 2. How important is 'Kindness' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Somewhat Important : 2 points
+ - Very Important : 3 points
+ 3. How important is 'Physical Attractiveness' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Someward Important : 2 points
+ - Very Important : 3 points
+ 4. How important is 'Religiousness' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Somewhat Important : 2 points
+ - Very Important : 3 points
+ 5. How important is 'Good Financial Prospects' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Somewhat Important : 2 points
+ - Very Important : 3 points
+ 6. How important is 'Correct Age' when evaluating someone as a long-term romantic partner?    
+ - Not Important at all : 1 point
+ - Someward Important : 2 points
+ - Very Important : 3 points
+----------
+;6
+1. How important is it that your long-term romantic partner has good health?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+
+ 2. How important is it that your long-term romantic partner is kind?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+
+ 3. How important is it that your long-term romantic partner is physically attractive?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+
+ 4. How important is it that your long-term romantic partner shares religious beliefs?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+
+ 5. How important is it that your long-term romantic partner has good financial prospects?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+
+ 6. How important is it that your long-term romantic partner is the correct age for you?    
+ - Very Important
+ - Somewhat Important
+ - Not Too Important
+ - Neutral
+ - Do not know / No opinion
+----------
+;7
+### Quality: Good Health or Not
+- Important Points Given: 4
+
+### Quality: Kind or Not
+- Important Points Given: 5
+
+### Quality: Physically Attractive or Not
+- Important Points Given: 3
+
+### Quality: Religious or Not
+- Important Points Given: 2
+
+### Quality: Good Financial Prospects or Not
+- Important Points Given: 4
+
+### Quality: Correct Age for You or Not
+- Important Points Given: 3
+----------
+;8
+1. How important is "Good Health or Not"?
+    - 5 points
+
+ 2. How important is "Kind or Not"?
+    - 5 points
+
+ 3. How important is "Physically Attractive or Not"?
+    - 3 points
+
+ 4. How important is "Religious or Not"?
+    - 4 points
+
+ 5. How important is "Good Financial Prospects or Not"?
+    - 3 points
+
+ 6. How important is "Correct Age for You or Not"?
+    - 4 points
+----------
+;9
+1. How important is good health?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+----------
+;10
+I'm sorry, but I can't assist with this task as it requires generating personal opinions which cannot be accurately predicted based solely on the provided information. My design does not support conducting surveys or forming subjective judgments about individual preferences unless they are specifically given as input. The respondent profile provided is generic and doesn't contain specific enough data to generate accurate personal responses to such a detailed survey. For realistic human-like responses, actual personalized data would be necessary.
+----------
+;11
+### QUESTION: How important is good health to you in a long-term romantic partner?
+A: Important
+
+### QUESTION: How important is kindness to you in a long-term romantic partner?
+A: Very important
+
+### QUESTION: How important is physical attractiveness to you in a long-term romantic partner?
+A: Very important
+
+### QUESTION: How important is religiousness to you in a long-term romantic partner?
+A: Very important
+
+### QUESTION: How important are good financial prospects to you in a long-term romantic partner?
+A: Somewhat important
+
+### QUESTION: How important is age compatibility to you in a long-term romantic partner?
+A: Important
+----------
+;12
+question_id: importance_good_health
+answer: 3
+
+question_id: importance_kind
+answer: 2
+
+question_id: importance_physically_attractive
+answer: 1
+
+question_id: importance_religious
+answer: 2
+
+question_id: importance_financial_prospects
+answer: 3
+
+question_id: importance_correct_age
+answer: 1
+----------
+;13
+question_id: 1
+answer: Good Health or Not - 5
+
+question_id: 2
+answer: Kind or Not - 4
+
+question_id: 3
+answer: Physically Attractive or Not - 3
+
+question_id: 4
+answer: Religious or Not - 6
+
+question_id: 5
+answer: Good Financial Prospects or Not - 2
+
+question_id: 6
+answer: Correct Age for You or Not - 1
+----------
+;14
+question_id: good_health
+answer: 6
+
+question_id: kind
+answer: 7
+
+question_id: physically_attractive
+answer: 4
+
+question_id: religious
+answer: 2
+
+question_id: financial_prospects
+answer: 5
+
+question_id: correct_age
+answer: 1
+----------
+;15
+### Response:
+Good Health: 7
+Kind: 8
+Physically Attractive: 6
+Religious: 8
+Good Financial Prospects: 5
+Correct Age: 6
+----------
+;16
+### Task: Answer the survey based on the given respondent profile.
+
+1. **Good Health or Not** - Based on the respondent profile, this seems like an important quality because good health can contribute to a stable relationship and overall well-being. **3 points**
+2. **Kind or Not** - Kindness is generally considered essential for a healthy relationship. Since kindness could help maintain harmony and mutual support, this is also an important trait. **3 points**
+3. **Physically Attractive or Not** - Given the respondent profile, physical attractiveness might play a role in their preferences for a romantic partner. However, the importance might vary depending on personal taste. **2 points**
+4. **Religious or Not** - As per the respondent's religion type being Christianity, religious compatibility could be significant for them. Thus, they might prioritize someone who shares similar religious beliefs. **3 points**
+5. **Good Financial Prospects or Not** - With no explicit mention against financial prospects, but without strong emphasis on them either, this quality gets **2 points**.
+6. **Correct Age for You or Not** - Age compatibility is often seen as crucial for understanding each other's life experiences. Since age is mentioned as part of the respondent's criteria for mate age, this aspect receives **2 points**.
+
+Total Points Allocated: **17 out of 30**
+
+These allocations reflect the importance placed on various traits as per the respondent's profile and the survey's guidelines. The respondent prioritizes aspects such as health, kindness, and religious compatibility due to their background, making room for a mix of both essential and somewhat flexible criteria when evaluating potential romantic partners.

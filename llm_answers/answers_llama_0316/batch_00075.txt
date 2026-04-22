@@ -1,0 +1,162 @@
+;1
+assistant
+
+Correct Age for You or Not (15) - Good Health or Not (10) - Kind or Not (3) - Physically Attractive or Not (1) - Religious or Not (1)
+----------
+;2
+assistant
+
+10
+9
+7
+5
+4
+3
+
+(Note: I allocated my 30 points among the qualities as follows: Good Health (10), Kind (9), Physically Attractive (7), Religious (5), Good Financial Prospects (4), Correct Age (3))
+----------
+;3
+assistant
+
+Kind or Not - 20
+Physically Attractive or Not - 5
+Good Health or Not - 4
+Correct Age for You or Not - 1
+----------
+;4
+assistant
+
+Good Health or Not: 5 points
+Kind or Not: 10 points
+Physically Attractive or Not: 3 points
+Religious or Not: 0 points
+Good Financial Prospects or Not: 4 points
+Correct Age for You or Not: 8 points
+----------
+;5
+assistant
+
+Kind or Not - 10
+Physically Attractive or Not - 5
+Good Health or Not - 5
+Correct Age for You or Not - 3
+Good Financial Prospects or Not - 2
+Religious or Not - 5
+----------
+;6
+assistant
+
+10
+8
+7
+6
+4
+3
+
+(Note: I've assigned 10 points to "Kind" because kindness is an essential quality in a long-term, romantic partner, followed by "Good Health" at 8 points, as physical well-being is crucial. "Physically Attractive" is next at 7 points, as physical appearance can play a role in attraction. "Religious" is rated 6 points, as shared religious beliefs can bring partners closer together. "Good Financial Prospects" receives 4 points, as financial stability is important but not as crucial as other factors. Finally, "Correct Age" receives 3 points, as age can be a consideration but is not as vital as other qualities.)
+----------
+;7
+assistant
+
+14. Kind or Not
+15. Good Health or Not
+19. Correct Age for You or Not
+----------
+;8
+assistant
+
+10. Kind or Not
+5. Good Health or Not
+3. Physically Attractive or Not
+2. Good Financial Prospects or Not
+1. Correct Age for You or Not
+9.
+----------
+;9
+assistant
+
+10. Physically Attractive or Not
+6. Correct Age for You or Not
+5. Good Health or Not
+4. Kind or Not
+3. Good Financial Prospects or Not
+2. Religious or Not
+----------
+;10
+assistant
+
+15 - Kind or Not
+10 - Good Health or Not
+4 - Physically Attractive or Not
+1 - Religious or Not
+----------
+;11
+assistant
+
+Good Health or Not: 10
+Kind or Not: 8
+Physically Attractive or Not: 6
+Religious or Not: 2
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 0
+----------
+;12
+assistant
+
+14. Good Health or Not
+7
+
+15. Kind or Not
+10
+
+16. Physically Attractive or Not
+4
+
+17. Religious or Not
+1
+
+18. Good Financial Prospects or Not
+2
+
+19. Correct Age for You or Not
+6
+----------
+;13
+20 - Kind or Not
+10 - Good Health or Not
+5 - Physically Attractive or Not
+3 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+1 - Religious or Not
+----------
+;14
+assistant
+
+10
+9
+8
+7
+4
+1
+
+(Note: I've assigned the highest importance to "Kind" and lower importance to other factors. This reflects my respondent profile, where kindness is considered essential in a long-term romantic partner.)
+----------
+;15
+assistant
+
+Kind or Not: 15
+Physically Attractive or Not: 5
+Good Health or Not: 5
+Correct Age for You or Not: 4
+Good Financial Prospects or Not: 1
+Religious or Not: 0
+----------
+;16
+assistant
+
+10 - Good Health or Not
+5 - Physically Attractive or Not
+4 - Kind or Not
+3 - Good Financial Prospects or Not
+2 - Correct Age for You or Not
+6 - Religious or Not

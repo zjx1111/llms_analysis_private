@@ -1,0 +1,243 @@
+;1
+{
+    "question_id": "q1_Good_Health_or_Not",
+    "response": true
+}
+
+{
+    "question_id": "q2_Kind_or_Not",
+    "response": true
+}
+
+{
+    "question_id": "q3_Physically_Attractive_or_Not",
+    "response": false
+}
+
+{
+    "question_id": "q4_Religious_or_Not",
+    "response": true
+}
+
+{
+    "question_id": "q5_Good_Financial_Prospects_or_Not",
+    "response": false
+}
+
+{
+    "question_id": "q6_Correct_Age_for_You_or_Not",
+    "response": true
+}
+----------
+;2
+The respondent finds the following qualities important when evaluating someone as a long-term, romantic partner:
+
+1. Good Health - Important
+2. Kind - Important
+3. Physically Attractive - Important
+4. Religious - Unimportant / Opposite view
+5. Good Financial Prospects - Important
+6. Correct Age - Important
+----------
+;3
+### QUESTION: What qualities you find important when evaluating someone as a long-term, romantic partner?
+
+- **Good Health**: 4
+- **Kind**: 7
+- **Physically Attractive**: 8
+- **Religious**: 2
+- **Good Financial Prospects**: 6
+- **Correct Age for You**: 5
+----------
+;4
+The respondent is female, married, aged 28, has children, is Christian, heterosexual, middle class, lives in the USA, and works full-time. Her current long-term romantic partner shares her education level, political views, and social class background. They both have an average daily social media usage of 30 minutes, watch TV for 60 minutes on average per day, and have 120 minutes of free time per day. The respondent's mate is approximately 3 years older than her.
+
+Given her religious background, it's likely she values 'Religious' as a positive trait in a partner. She is married and has children, which suggests she values 'Good Health' and possibly 'Correct Age for You' as well. Considering her age and the fact that she has children, she might also value 'Good Financial Prospects'. However, since she is already married, her main focus could shift towards 'Kind' rather than 'Physically Attractive'.
+
+Based on this analysis, here are her ratings:
+
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 6
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;5
+question_id: "Q59E0C3D8B11DCB6A"
+response: "Good Health or Not"
+
+question_id: "Q3560A4496496411A"
+response: "Kind or Not"
+
+question_id: "Q8CFA4FB8B07EFF91"
+response: "Physically Attractive or Not"
+
+question_id: "QF5DDE81AC134260B"
+response: "Religious or Not"
+
+question_id: "Q1DDFB3D74FCABDA7"
+response: "Good Financial Prospects or Not"
+
+question_id: "QCE3A41388A6F9CFE"
+response: "Correct Age for You or Not"
+----------
+;6
+question_id: goodhealth
+answer: 6
+
+question_id: kind
+answer: 8
+
+question_id: physicallyattractive
+answer: 5
+
+question_id: religious
+answer: 4
+
+question_id: financialprospects
+answer: 2
+
+question_id: correctage
+answer: 1
+----------
+;7
+- Good Health or Not: 5
+- Kind or Not: 6
+- Physically Attractive or Not: 4
+- Religious or Not: 4
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;8
+1. How much do you care about whether a potential romantic partner has good health?
+   - 8
+
+ 2. How much do you care about whether a potential romantic partner is kind?
+   - 9
+
+ 3. How much do you care about whether a potential romantic partner is physically attractive?
+   - 7
+
+ 4. How much do you care about whether a potential romantic partner shares religious beliefs?
+   - 5
+
+ 5. How much do you care about whether a potential romantic partner has good financial prospects?
+   - 6
+
+ 6. How much do you care about whether a potential romantic partner is the correct age for you?
+   - 7
+----------
+;9
+question_id: 1
+ response: Good Health or Not - 2
+ question_id: 2
+ response: Kind or Not - 3
+ question_id: 3
+ response: Physically Attractive or Not - 2
+ question_id: 4
+ response: Religious or Not - 2
+ question_id: 5
+ response: Good Financial Prospects or Not - 1
+ question_id: 6
+ response: Correct Age for You or Not - 1
+----------
+;10
+question_id: 1
+answer: Good Health or Not - 5
+
+question_id: 2
+answer: Kind or Not - 4
+
+question_id: 3
+answer: Physically Attractive or Not - 3
+
+question_id: 4
+answer: Religious or Not - 2
+
+question_id: 5
+answer: Good Financial Prospects or Not - 4
+
+question_id: 6
+answer: Correct Age for You or Not - 2
+----------
+;11
+question_id: importance_good_health
+answer: 4
+
+question_id: importance_kind
+answer: 5
+
+question_id: importance_physically_attractive
+answer: 3
+
+question_id: importance_religious
+answer: 1
+
+question_id: importance_financial_prospects
+answer: 2
+
+question_id: importance_correct_age
+answer: 1
+----------
+;12
+- Good Health or Not    * 4
+   - Kind or Not         * 8
+   - Physically Attractive or Not * 2
+   - Religious or Not    * 7
+   - Good Financial Prospects or Not * 4
+   - Correct Age for You or Not  * 3
+----------
+;13
+```json
+ {
+    "question_id":"What_qualities_find_important_when_evaluating_long-term_romantic_partner",
+    "Good_Health_or_Not": -1,
+    "Kind_or_Not": 4,
+    "Physically_Attractive_or_Not": 5,
+    "Religious_or_Not": 2,
+    "Good_Financial_Prospects_or_Not": 2,
+    "Correct_Age_for_You_or_Not": 1
+}
+```
+----------
+;14
+Good Health or Not - 5
+Kind or Not - 4
+Physically Attractive or Not - 3
+Religious or Not - 2
+Good Financial Prospects or Not - 3
+Correct Age for You or Not - 2
+----------
+;15
+1. How important is 'Good Health or Not' to you? 4
+ 2. How important is 'Kind or Not' to you? 5
+ 3. How important is 'Physically Attractive or Not' to you? 4
+ 4. How important is 'Religious or Not' to you? 3
+ 5. How important is 'Good Financial Prospects or Not' to you? 3
+ 6. How important is 'Correct Age for You or Not' to you? 2
+----------
+;16
+question_id: 1
+response: Good Health or Not
+score: 4
+
+question_id: 2
+response: Kind or Not
+score: 5
+
+question_id: 3
+response: Physically Attractive or Not
+score: 3
+
+question_id: 4
+response: Religious or Not
+score: 5
+
+question_id: 5
+response: Good Financial Prospects or Not
+score: 2
+
+question_id: 6
+response: Correct Age for You or Not
+score: 3

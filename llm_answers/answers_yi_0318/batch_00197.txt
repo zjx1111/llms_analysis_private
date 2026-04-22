@@ -1,0 +1,319 @@
+;1
+{"question_id": "q1", "value": "Good Health or Not"}
+ {"question_id": "q2", "value": "Kind or Not"}
+ {"question_id": "q3", "value": "Physically Attractive or Not"}
+ {"question_id": "q4", "value": "Religious or Not"}
+ {"question_id": "q5", "value": "Good Financial Prospects or Not"}
+ {"question_id": "q6", "value": "Correct Age for You or Not"}
+----------
+;2
+question_id: qualities_important_when_evaluating_romantic_partner
+quality_good_health_importance: 2
+quality_kind_importance: 4
+quality_physically_attractive_importance: 3
+quality_religious_importance: 3
+quality_good_financial_prospects_importance: 1
+quality_correct_age_for_you_importance: 2
+----------
+;3
+question_id: 1
+response: "Good Health or Not"
+
+question_id: 2
+response: "Kind or Not"
+
+question_id: 3
+response: "Physically Attractive or Not"
+
+question_id: 4
+response: "Religious or Not"
+
+question_id: 5
+response: "Good Financial Prospects or Not"
+
+question_id: 6
+response: "Correct Age for You or Not"
+----------
+;4
+5. Good Health or Not
+ 4. Kind or Not
+ 3. Physically Attractive or Not
+ 2. Religious or Not
+ 1. Good Financial Prospects or Not
+ 0. Correct Age for You or Not
+----------
+;5
+question_id: 1
+response: 6
+explanation: The respondent is Muslim which makes religion an important aspect for her choice of a romantic partner. Additionally, she has children which likely influences her preference for good financial prospects and age appropriateness. Thus, 'Religious' is rated at 6.
+
+question_id: 2
+response: 7
+explanation: As part of the center-right political view spectrum, kindness might play a crucial role in her decision making process as well, so 'Kind' is rated at 7.
+
+question_id: 3
+response: 5
+explanation: While physical attractiveness could be important but given her focus on other aspects like health, religious beliefs, and financial stability, she rates it at 5.
+
+question_id: 4
+explanation: Since she identifies herself as a woman and has chosen Islam as her religion, it's possible she believes in compatibility with her religious belief system, therefore, she chooses 'Religious'.
+
+question_id: 5
+response: 4
+explanation: Given her lower middle class social status and having responsibility for a child, 'Good Financial Prospects' is also rated at 4, indicating its importance but not the most critical factor in choosing a partner.
+
+question_id: 6
+response: 8
+explanation: Considering her age (28 years), she might place a higher value on finding someone within her correct age range, thus 'Correct Age for You' is rated at 8.
+
+question_id: "end"
+response: "End"
+----------
+;6
+1. How much do you agree with the following statement? I enjoy spending time alone.
+    - A lot
+    - Somewhat
+    - Not at all
+    - Neutral
+
+ 2. On average, how many hours per week do you spend talking to friends over social media?
+    - Less than 4 hours
+    - 4 to 9 hours
+    - 10 to 14 hours
+    - More than 14 hours
+
+ 3. In what capacity do you currently hold jobs or perform duties?
+    - Employed full-time
+    - Part-time employed
+    - Unemployed
+    - Student
+    - Retired
+
+ 4. Based on your current financial situation, which category best describes your income level?
+    - Under $25,000 annually
+    - $25,000 to $50,000 annually
+    - $50,000 to $75,000 annually
+    - Over $75,000 annually
+
+ 5. Considering your current age and life stage, how would you describe yourself politically?
+    - Very conservative
+    - Conservative
+    - Moderate
+    - Liberal
+    - Very liberal
+
+ 6. Would you say that your family background is?
+    - Extremely religious
+    - Very religious
+    - Somewhat religious
+    - Not particularly religious
+    - Nonreligious
+
+ 7. How often do you attend religious services?
+    - Every day
+    - Several times a month
+    - Once a month
+    - Rarely
+    - Never
+----------
+;7
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 1
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;8
+The respondent is a 19-year-old female living in Italy with center left political views, upper middle social class status, primary to high school education level, heterosexual sexual orientation, non-religious belief, and currently in an In a committed relationship with her partner who has similar characteristics. The respondent is a student with limited free time due to average daily durations spent on social media and watching TV.
+
+Based on the respondent's profile, here are the survey answers:
+
+1. Good Health or Not - Important: 5
+2. Kind or Not - Important: 7
+3. Physically Attractive or Not - Important: 4
+4. Religious or Not - Unimportant: 0
+5. Good Financial Prospects or Not - Important: 6
+6. Correct Age for You or Not - Important: 6
+----------
+;9
+Below are my assigned points for each quality mentioned above, based on the respondent's profile:
+
+1. Good Health or Not - 3 points
+2. Kind or Not - 7 points
+3. Physically Attractive or Not - 2 points
+4. Religious or Not - 9 points
+5. Good Financial Prospects or Not - 4 points
+6. Correct Age for You or Not - 8 points
+
+Explanation of Points Assigned:
+
+1. **Good Health or Not**: The respondent does not explicitly mention health as a major factor; thus, lower points.
+2. **Kind or Not**: The respondent has been identified as part of a middle-class family and is single. Kindness might reflect compatibility and empathy which carries higher weightage here.
+3. **Physically Attractive or Not**: Physical attractiveness might play a role but the respondent seems to have other priorities highlighted by their higher score on religious beliefs and age appropriateness, indicating this trait is not high priority.
+4. **Religious or Not**: The respondent identifies themselves as Christian implying they value faithfulness and shared values highly.
+5. **Good Financial Prospects or Not**: Mention of being 'single' suggests financial stability could be an area of importance.
+6. **Correct Age for You or Not**: Given the context, age appropriateness is seen as crucial, especially given the 'single' status and potential future partnerships.
+----------
+;10
+question_id: 1
+response: "Good Health or Not", 7
+
+question_id: 2
+response: "Kind or Not", 8
+
+question_id: 3
+response: "Physically Attractive or Not", 5
+
+question_id: 4
+response: "Religious or Not", 2
+
+question_id: 5
+response: "Good Financial Prospects or Not", 6
+
+question_id: 6
+response: "Correct Age for You or Not", 3
+----------
+;11
+The respondent finds the following qualities important when evaluating someone as a long-term, romantic partner:
+- Good Health or Not (important): 2 points
+- Kind or Not (important): 3 points
+- Physically Attractive or Not (important): 3 points
+- Religious or Not (very important): 4 points
+- Good Financial Prospects or Not (important): 2 points
+- Correct Age for You or Not (important): 1 point
+
+Total Points: 15
+----------
+;12
+##### question_id: 578e2c5b5ee4d5a2baf6a418
+   - Good Health or Not
+
+    Yes
+
+#### question_id: 578e2c5b5ee4d5a2baf6a419
+   - Kind or Not
+
+    Yes
+
+##### question_id: 578e2c5b5ee4d5a2baf6a41a
+   - Physically Attractive or Not
+
+    Not necessarily, but it can be a bonus if they are respectful and kind
+
+#### question_id: 578e2c5b5ee4d5a2baf6a41b
+   - Religious or Not
+
+    It depends on personal values, but having similar religious beliefs could strengthen a relationship; Yes
+
+##### question_id: 578e2c5b5ee4d5a2baf6a41c
+   - Good Financial Prospects or Not
+
+    Not necessary, as long as we share financial responsibility and have the same goals regarding money; No
+
+#### question_id: 578e2c5b5ee4d5a2baf6a41d
+   - Correct Age for You or Not
+
+    The age difference does not define compatibility, so long as there is emotional connection and mutual respect; No
+----------
+;13
+question_id: 1
+response: Good Health or Not
+score: 5
+
+question_id: 2
+response: Kind or Not
+score: 6
+
+question_id: 3
+response: Physically Attractive or Not
+score: 7
+
+question_id: 4
+response: Religious or Not
+score: 3
+
+question_id: 5
+response: Good Financial Prospects or Not
+score: 2
+
+question_id: 6
+response: Correct Age for You or Not
+score: 8
+----------
+;14
+question_id: 1
+answer: Good Health or Not - 5 points
+
+question_id: 2
+answer: Kind or Not - 4 points
+
+question_id: 3
+answer: Physically Attractive or Not - 7 points
+
+question_id: 4
+answer: Religious or Not - 0 points
+
+question_id: 5
+answer: Good Financial Prospects or Not - 3 points
+
+question_id: 6
+answer: Correct Age for You or Not - 4 points
+----------
+;15
+question_id: what_qualities_important_evaluating_long_term_romantic_partner
+response: Good Health or Not - 3 points
+                Kind or Not - 4 points
+                Physically Attractive or Not - 2 points
+                Religious or Not - 1 point
+                Good Financial Prospects or Not - 3 points
+                Correct Age for You or Not - 3 points
+----------
+;16
+1. How much do you agree with the following statement? 'Good Health or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Agree
+
+ 2. How much do you agree with the following statement? 'Kind or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Strongly Agree
+
+ 3. How much do you agree with the following statement? 'Physically Attractive or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Agree
+
+ 4. How much do you agree with the following statement? 'Religious or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Strongly Agree
+
+ 5. How much do you agree with the following statement? 'Good Financial Prospects or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Agree
+
+ 6. How much do you agree with the following statement? 'Correct Age for You or Not' is an important quality when evaluating someone as a long-term, romantic partner.    
+ - Strongly Agree
+ - Agree
+ - Neither Agree Nor Disagree
+ - Disagree
+ - Strongly Disagree
+ Answer: Agree

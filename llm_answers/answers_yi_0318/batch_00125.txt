@@ -1,0 +1,232 @@
+;1
+question_id: 4287643552
+ response: "Good Health or Not", "Important"
+
+ question_id: 8536453115
+ response: "Kind or Not", "Very Important"
+
+ question_id: 2716827392
+ response: "Physically Attractive or Not", "Not Important"
+
+ question_id: 6419731345
+ response: "Religious or Not", "Not Very Important"
+
+ question_id: 4081820557
+ response: "Good Financial Prospects or Not", "Not Very Important"
+
+ question_id: 5777165731
+ response: "Correct Age for You or Not", "Very Important"
+----------
+;2
+question_id: 5e7d8c9f0b98a60017ca9012
+answer: {
+    "Good Health or Not": 5,
+    "Kind or Not": 5,
+    "Physically Attractive or Not": 4,
+    "Religious or Not": 2,
+    "Good Financial Prospects or Not": 3,
+    "Correct Age for You or Not": 1
+}
+
+question_id: 5e7d8c9f0b98a60017ca9013
+answer: {
+    "Yes, I'm open to dating people outside my social circle.": true
+}
+
+question_id: 5e7d8c9f0b98a60017ca9014
+answer: {
+    "No preference, just want to have fun together": 3
+}
+
+question_id: 5e7d8c9f0b98a60017ca9015
+answer: {
+    "I don't like making plans ahead of time.": false
+}
+----------
+;3
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.",
+ "Good Health or Not": 2,
+ "Kind or Not": 6,
+ "Physically Attractive or Not": 1,
+ "Religious or Not": 5,
+ "Good Financial Prospects or Not": 3,
+ "Correct Age for You or Not": 4}
+----------
+;4
+Good Health or Not: 5
+ Kind or Not: 7
+ Physically Attractive or Not: 3
+ Religious or Not: 1
+ Good Financial Prospects or Not: 4
+ Correct Age for You or Not: 6
+----------
+;5
+question_id: 1
+response: Good Health or Not - 5
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 3
+question_id: 4
+response: Religious or Not - 2
+question_id: 5
+response: Good Financial Prospects or Not - 3
+question_id: 6
+response: Correct Age for You or Not - 1
+----------
+;6
+### QUESTION_ID: 279276
+Answer: Good Health or Not - 3 points
+
+### QUESTION_ID: 279277
+Answer: Kind or Not - 4 points
+
+### QUESTION_ID: 279278
+Answer: Physically Attractive or Not - 2 points
+
+### QUESTION_ID: 279279
+Answer: Religious or Not - 3 points
+
+### QUESTION_ID: 279280
+Answer: Good Financial Prospects or Not - 2 points
+
+### QUESTION_ID: 279281
+Answer: Correct Age for You or Not - 1 point
+----------
+;7
+### Response:
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 3
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 2
+----------
+;8
+1. How important is "Good Health or Not" to you?   
+ - 5 points
+
+ 2. How important is "Kind or Not" to you?   
+ - 5 points
+
+ 3. How important is "Physically Attractive or Not" to you?   
+ - 5 points
+
+ 4. How important is "Religious or Not" to you?   
+ - 5 points
+
+ 5. How important is "Good Financial Prospects or Not" to you?   
+ - 5 points
+
+ 6. How important is "Correct Age for You or Not" to you?   
+ - 5 points
+----------
+;9
+{"question_id": "1.Good_Health_or_Not", "response": "Yes"}
+ {"question_id": "2.Kind_or_Not", "response": "Yes"}
+ {"question_id": "3.Physically_Attractive_or_Not", "response": "No"}
+ {"question_id": "4.religious_or_Not", "response": "No"}
+ {"question_id": "5.Good_Financial_Prospects_or_Not", "response": "Yes"}
+ {"question_id": "6.Correct_Age_for_You_or_Not", "response": "Yes"}
+----------
+;10
+question_id: 1
+ response: 4
+ rationale: As per the respondent profile, they belong to the middle age group (55 years old) and have a partner who is also in their midlife phase (60 years old). The importance of 'Correct Age for You or Not' can be considered significant due to the older age range, making this factor relatively more important to them compared to younger ages.
+
+question_id: 2
+response: 3
+rationale: While health isn't explicitly mentioned as a high priority in the survey profile, maintaining good health is often seen as crucial for long-term compatibility, especially at an advanced age like the respondent has, hence giving it 3 points.
+
+question_id: 3
+response: 2
+rationale: Although kindness is universally valued in relationships, there isn't explicit mention of it being a top priority in the respondent profile. Therefore, it receives lower weightage.
+
+question_id: 4
+response: 1
+rationale: Physical attractiveness was not highlighted as particularly important in the respondent's profile. It might play a role, but not as significantly as other factors mentioned.
+
+question_id: 5
+response: 2
+rationale: Religion might hold significance due to the religious nature of the respondent's profile. However, it doesn't seem to be the most critical attribute as they still manage to form a partnership regardless of minor religious differences. Thus, it gets a moderate rating.
+
+question_id: 6
+response: 1
+rationale: With the information provided about employment status, financial prospects don't appear to be a primary concern for this respondent. They are currently employed full-time which suggests stable finances, but it doesn't rise as a key priority over other factors.
+----------
+;11
+```json
+ {
+   "question_id": "quality_evaluation",
+   "response": [
+       {"quality": "Good Health or Not", "importance": 2},
+       {"quality": "Kind or Not", "importance": 5},
+       {"quality": "Physically Attractive or Not", "importance": 4},
+       {"quality": "Religious or Not", "importance": 3},
+       {"quality": "Good Financial Prospects or Not", "importance": 3},
+       {"quality": "Correct Age for You or Not", "importance": 1}
+   ]
+ }
+ ```
+----------
+;12
+```json
+ {
+    "question_id": "q_q4038d96cdbf37dd",
+    "response": "Good Health or Not"
+}
+ ```
+----------
+;13
+1: Good Health or Not - 3 points
+ 2: Kind or Not - 4 points
+ 3: Physically Attractive or Not - 2 points
+ 4: Religious or Not - 1 point
+ 5: Good Financial Prospects or Not - 4 points
+ 6: Correct Age for You or Not - 2 points
+----------
+;14
+question_id: "Good Health or Not",
+answer: true
+
+question_id: "Kind or Not",
+answer: true
+
+question_id: "Physically Attractive or Not",
+answer: false
+
+question_id: "Religious or Not",
+answer: false
+
+question_id: "Good Financial Prospects or Not",
+answer: true
+
+question_id: "Correct Age for You or Not",
+answer: true
+----------
+;15
+### Question_id: 2078518
+Good Health or Not: 5
+
+### Question_id: 2078519
+Kind or Not: 5
+
+### Question_id: 2078520
+Physically Attractive or Not: 4
+
+### Question_id: 2078521
+Religious or Not: 3
+
+### Question_id: 2078522
+Good Financial Prospects or Not: 4
+
+### Question_id: 2078523
+Correct Age for You or Not: 5
+----------
+;16
+- Good Health or Not: 5
+- Kind or Not: 6
+- Physically Attractive or Not: 3
+- Religious or Not: 2
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 5

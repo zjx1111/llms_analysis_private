@@ -1,0 +1,254 @@
+;1
+The respondent finds the following qualities important when evaluating someone as a long-term romantic partner:
+
+1. Good Health or Not - Important
+2. Kind or Not - Very Important
+3. Physically Attractive or Not - Somewhat Important
+4. Religious or Not - Very Important
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Neutral
+----------
+;2
+question_id: 101
+quality: Good Health or Not
+response: 8
+
+question_id: 102
+quality: Kind or Not
+response: 7
+
+question_id: 103
+quality: Physically Attractive or Not
+response: 6
+
+question_id: 104
+quality: Religious or Not
+response: 5
+
+question_id: 105
+quality: Good Financial Prospects or Not
+response: 4
+
+question_id: 106
+quality: Correct Age for You or Not
+response: 2
+----------
+;3
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner. Below are some of the many ways that romantic partners tend to be different from one another. Some of these differences may be very important to you when considering who would be a desirable romantic partner. Other differences may not matter to you. Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners. Keep in mind: your responses will be limited to a total of 30 points (neither less nor more). This means that in order to add points to one quality, you must take points away from another. So be sure you only give points to qualities that are truly important to you. - Good Health or Not - Kind or Not - Physically Attractive or Not - Religious or Not - Good Financial Prospects or Not - Correct Age for You or Not"}
+{
+  "Good Health or Not": 4,
+  "Kind or Not": 6,
+  "Physically Attractive or Not": 3,
+  "Religious or Not": 1,
+  "Good Financial Prospects or Not": 7,
+  "Correct Age for You or Not": 2
+}
+----------
+;4
+- Good Health or Not: 4
+- Kind or Not: 6
+- Physically Attractive or Not: 3
+- Religious or Not: 5
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 4
+----------
+;5
+question_id: good_health_importance
+answer: 5
+
+question_id: kind_importance
+answer: 4
+
+question_id: physically_attractive_importance
+answer: 3
+
+question_id: religious_importance
+answer: 2
+
+question_id: good_financial_prospects_importance
+answer: 1
+
+question_id: correct_age_importance
+answer: 0
+----------
+;6
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 6
+
+question_id: 5
+response: Good Financial Prospects or Not - 2
+
+question_id: 6
+response: Correct Age for You or Not - 1
+----------
+;7
+1. Good Health or Not - 5
+ 2. Kind or Not - 4
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 2
+ 5. Good Financial Prospects or Not - 3
+ 6. Correct Age for You or Not - 4
+----------
+;8
+### Answer
+- Good Health or Not -> 6
+- Kind or Not -> 8
+- Physically Attractivel
+----------
+;9
+1. How important is it that the person has good health?                            (1 point)
+ 2. How important is it that the person is kind?                                    (2 points)
+ 3. How important is it that the person is physically attractive?                   (4 points)
+ 4. How important is it that the person is religious?                               (5 points)
+ 5. How important is it that the person has good financial prospects?                (3 points)
+ 6. How important is it that the person is the correct age for you?                 (2 points)
+----------
+;10
+```
+ {"question_id":"What_qualities_find_important_evaluating_long-term_romantic_partner",
+ "Good_Health_or_Not": 3,
+ "Kind_or_Not": 6,
+ "Physically_Attractive_or_Not": 4,
+ "Religious_or_Not": 8,
+ "Good_Financial_Prospects_or_Not": 2,
+ "Correct_Age_for_You_or_Not": 3}
+ ```
+----------
+;11
+```
+ {"question_id":"q1","response":"Good Health or Not"}
+ {"question_id":"q2","response":"Kind or Not"}
+ {"question_id":"q3","response":"Physically Attractive or Not"}
+ {"question_id":"q4","response":"Religious or Not"}
+ {"question_id":"q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"q6","response":"Correct Age for You or Not"}
+ ```
+----------
+;12
+question_id: 1
+answer: Good Health or Not | 3
+
+question_id: 2
+answer: Kind or Not | 5
+
+question_id: 3
+answer: Physically Attractive or Not | 4
+
+question_id: 4
+answer: Religious or Not | 2
+
+question_id: 5
+answer: Good Financial Prospects or Not | 4
+
+question_id: 6
+answer: Correct Age for You or Not | 3
+----------
+;13
+1. How much do you agree with the following statement: "A good romantic relationship should be built on mutual respect." 
+    - Strongly Agree
+    - Agree
+    - Neither Agree nor Disagree
+    - Disagree
+    - Strongly Disagree
+ 2. On average, how many hours per week do you spend on social media? 
+    - Less than 1 hour
+    - 1-2 hours
+    - 3-5 hours
+    - More than 5 hours
+ 3. Which of the following best describes your current relationship status? 
+    - Single
+    - In a relationship
+    - Dating exclusively
+    - In an open relationship
+    - Separated
+    - Divorced
+    - Widowed
+ 4. Would you say you're satisfied with your life overall? 
+    - Very Satisfied
+    - Somewhat Satisfied
+    - Neither Satisfied Nor Unsatisfied
+    - Somewhat Unsatisfied
+    - Very Unsatisfied
+ 5. Do you have any children living at home with you? 
+    - Yes
+    - No
+ 6. On a scale of 1 to 10, how important is financial stability when looking for a romantic partner? (1 being not important and 10 being extremely important)
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+ 7. How important is physical attractiveness when choosing a romantic partner? (1 being not important and 10 being extremely important)
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+ 8. How important is a match in age between two people when considering a romantic relationship? (1 being not important and 10 being extremely important)
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+ 9
+----------
+;14
+```
+ - Good Health or Not                      3
+ - Kind or Not                             4
+ - Physically Attractive or Not            1
+ - Religious or Not                        2
+ - Good Financial Prospects or Not         2
+ - Correct Age for You or Not              1
+ ```
+----------
+;15
+question_id: good_health
+- 5
+
+question_id: kind
+- 5
+
+question_id: physically_attractive
+- 4
+
+question_id: religious
+- 1
+
+question_id: good_financial_prospects
+- 3
+
+question_id: correct_age
+- 2
+----------
+;16
+1. Good Health or Not -> 7
+ 2. Kind or Not -> 8
+ 3. Physically Attractive or Not -> 6
+ 4. Religious or Not -> 2
+ 5. Good Financial Prospects or Not -> 9
+ 6. Correct Age for You or Not -> 5

@@ -1,0 +1,233 @@
+;1
+question_id: "What qualities you find important when evaluating someone as a long-term, romantic partner."
+answer: "Good Health or Not - 4 points; Kind or Not - 2 points; Physically Attractive or Not - 1 point; Religious or Not - 0 points; Good Financial Prospects or Not - 1 point; Correct Age for You or Not - 2 points"
+
+Based on the respondent profile provided, here are the answers:
+
+- Good Health or Not - Important (4 points)
+- Kind or Not - Somewhat important (2 points)
+- Physically Attractive or Not - Unimportant (1 point)
+- Religious or Not - Not at all important (0 points)
+- Good Financial Prospects or Not - Unimportant (1 point)
+- Correct Age for You or Not - Somewhat important (2 points)
+----------
+;2
+```
+ {
+    "question_id": "q1",
+    "response": "Good Health or Not"
+}
+ ```
+----------
+;3
+### Response:
+Good Health or Not - 5
+Kind or Not - 7
+Physically Attractiv
+----------
+;4
+question_id: 1
+ response: 6
+ comment: Kind or Not
+
+ question_id: 2
+ response: 8
+ comment: Physically Attractive or Not
+
+ question_id: 3
+ response: 7
+ comment: Religious or Not
+
+ question_id: 4
+ response: 5
+ comment: Good Financial Prospects or Not
+
+ question_id: 5
+ response: 4
+ comment: Good Health or Not
+
+ question_id: 6
+ response: 1
+ comment: Correct Age for You or Not
+----------
+;5
+question_id: 1
+response: 5 - Good Health or Not
+
+question_id: 2
+response: 4 - Kind or Not
+
+question_id: 3
+response: 6 - Physically Attractive or Not
+
+question_id: 4
+response: 2 - Religious or Not
+
+question_id: 5
+response: 1 - Good Financial Prospects or Not
+
+question_id: 6
+response: 3 - Correct Age for You or Not
+----------
+;6
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.",
+"Good Health or Not": 4,
+"Kind or Not": 5,
+"Physically Attractive or Not": 3,
+"Religious or Not": 2,
+"Good Financial Prospects or Not": 4,
+"Correct Age for You or Not": 3}
+----------
+;7
+question_id: 1
+answer: Good Health or Not - 5 points
+
+question_id: 2
+answer: Kind or Not - 7 points
+
+question_id: 3
+answer: Physically Attractive or Not - 6 points
+
+question_id: 4
+answer: Religious or Not - 3 points
+
+question_id: 5
+answer: Good Financial Prospects or Not - 5 points
+
+question_id: 6
+answer: Correct Age for You or Not - 4 points
+----------
+;8
+question_id: 1
+answer: Good Health or Not - 2
+
+question_id: 2
+answer: Kind or Not - 4
+
+question_id: 3
+answer: Physically Attractive or Not - 3
+
+question_id: 4
+answer: Religious or Not - 1
+
+question_id: 5
+answer: Good Financial Prospects or Not - 4
+
+question_id: 6
+answer: Correct Age for You or Not - 3
+----------
+;9
+- Good Health or Not: 5
+ - Kind or Not: 6
+ - Physically Attractive or Not: 4
+ - Religious or Not: 6
+ - Good Financial Prospects or Not: 2
+ - Correct Age for You or Not: 5
+----------
+;10
+question_id: 1
+response: 4
+description: Good Health or Not
+
+question_id: 2
+response: 5
+description: Kind or Not
+
+question_id: 3
+response: 3
+description: Physically Attractive or Not
+
+question_id: 4
+response: 2
+description: Religious or Not
+
+question_id: 5
+response: 6
+description: Good Financial Prospects or Not
+
+question_id: 6
+response: 1
+description: Correct Age for You or Not
+----------
+;11
+```json
+ {
+    "question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner.",
+    "Good_Health_or_Not": 5,
+    "Kind_or_Not": 7,
+    "Physically_Attractive_or_Not": 3,
+    "Religious_or_Not": 6,
+    "Good_Financial_Prospects_or_Not": 4,
+    "Correct_Age_for_You_or_Not": 5
+}
+```
+----------
+;12
+### Response to the Qualities Important in Evaluating Romantic Partners Survey based on Respondent Profile
+
+- Good Health or Not: 5
+- Kind or Not: 8
+- Physically Attractive or Not: 3
+- Religious or Not: 7
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 4
+----------
+;13
+1. Good Health or Not - 5
+ 2. Kind or Not - 5
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 4
+ 5. Good Financial Prospects or Not - 2
+ 6. Correct Age for You or Not - 1
+----------
+;14
+### Answer Formatting Guidelines:
+- Start by specifying `question_id`: 1.
+- Then, respond with `answer` followed by the relevant value from the respondent profile corresponding to the question asked.
+- If there isn't a direct match, use your best judgment to align the question with aspects outlined in the respondent profile. However, always aim for a close fit within the given parameters.
+
+### Survey Answers Based on Respondent Profile:
+
+#### Question 1: What qualities you find important when evaluating someone as a long-term, romantic partner?
+- **Question ID:** 1
+- **Answer:** kind; religious; physically attractive; good health; correct age for me
+
+**Explanation:**
+The respondent is a young woman of 19 years old living in France. Given her background, we can infer preferences based on common criteria often considered in romantic relationships. The respondent profile indicates she identifies as Christian and bisexual, suggesting 'Kind' might represent both emotional intelligence and compatibility in personality, 'Religious' could relate to shared values and possibly lifestyle choices, 'Physically Attractive' reflects an aesthetic preference commonly valued in romantic relationships, 'Good Health' might refer to physical well-being and longevity as partners grow older together, and 'Correct Age For Me' likely pertains to age compatibility, which is often highlighted as crucial in forming stable relationships. These answers reflect the respondent's personal and cultural inclinations, shaped by her religion, sexuality, and upbringing.
+----------
+;15
+Sex: Men
+ Relationships: Dating
+ Religion: Islamic
+ Sexual Orientation: Heterosexual
+ Education Level: Primary school through Master's degree
+ Political Views: Center
+ Social Class: Middle class
+ Age: 22
+ Country Living In: Algeria
+ Employment Status: Student & Part Time Employed
+ Children: None
+ Average Duration on Social Media Each Day: 120 minutes
+ Free Time Each Day: 150 minutes
+ Mate Age: 18
+----------
+;16
+{
+  "question_id": "Q1",
+  "response": "Physically Attractive or Not - 5",
+  
+  "question_id": "Q2",
+  "response": "Good Health or Not - 4",
+  
+  "question_id": "Q3",
+  "response": "Kind or Not - 3",
+  
+  "question_id": "Q4",
+  "response": "Religious or Not - 2",
+  
+  "question_id": "Q5",
+  "response": "Good Financial Prospects or Not - 1",
+  
+  "question_id": "Q6",
+  "response": "Correct Age for You or Not - 0"
+}

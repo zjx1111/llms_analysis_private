@@ -1,0 +1,215 @@
+;1
+question_id: 1
+answer: Good Health or Not - 8
+
+question_id: 2
+answer: Kind or Not - 9
+
+question_id: 3
+answer: Physically Attractive or Not - 5
+
+question_id: 4
+answer: Religious or Not - 7
+
+question_id: 5
+answer: Good Financial Prospects or Not - 6
+
+question_id: 6
+answer: Correct Age for You or Not - 5
+----------
+;2
+1. Good Health or Not - 5
+ 2. Kind or Not - 6
+ 3. Physically Attractive or Not - 7
+ 4. Religious or Not - 4
+ 5. Good Financial Prospects or Not - 3
+ 6. Correct Age for You or Not - 1
+----------
+;3
+```
+ +------------+--------+
+ | Question ID | Response|
+ +------------+--------+
+ | goodhealth  | 5      |
+ | kindness    | 6      |
+ | attractive  | 7      |
+ | religious   | 4      |
+ | financial   | 3      |
+ | age        | 2      |
+ +------------+--------+
+ ```
+----------
+;4
+question_id: q1
+response: Good Health or Not
+score: 5
+
+question_id: q2
+response: Kind or Not
+score: 7
+
+question_id: q3
+response: Physically Attractive or Not
+score: 4
+
+question_id: q4
+response: Religious or Not
+score: 8
+
+question_id: q5
+response: Good Financial Prospects or Not
+score: 3
+
+question_id: q6
+response: Correct Age for You or Not
+score: 5
+----------
+;5
+1. Good Health or Not - 5 points
+ 2. Kind or Not - 5 points
+ 3. Physically Attractive or Not - 8 points
+ 4. Religious or Not - 1 point
+ 5. Good Financial Prospects or Not - 7 points
+ 6. Correct Age for You or Not - 6 points
+----------
+;6
+```
+ Good Health or Not    |   ⋅⋅⋅
+ Kind or Not           |   ⋅⋅⋅⋅⋅
+ Physically Attractive or Not | ⋅⋅⋅⋅⋅⋅
+ Religious or Not      |       ⋅⋅
+ Good Financial Prospects or Not | ⋅⋅⋅⋅
+ Correct Age for You or Not | ⋅⋅⋅⋅⋅⋅⋅
+ ```
+----------
+;7
+### Response:
+- Good Health or Not: 4
+- Kind or Not: 5
+- Physically Attractive or Not: 3
+- Religious or Not: 3
+- Good Financial Prospects or Not: 2
+- Correct Age for You or Not: 2
+----------
+;8
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 3
+
+question_id: 3
+response: Physically Attractive or Not - 2
+
+question_id: 4
+response: Religious or Not - 1
+
+question_id: 5
+response: Good Financial Prospects or Not - 1
+
+question_id: 6
+response: Correct Age for You or Not - 0
+----------
+;9
+1. How important is good health? (1 point)
+    - Very Important (1 point)
+    - Somewhat Important (0 points)
+    - Not Very Important (0 points)
+    - Not Important At All (0 points)
+
+ 2. How important is kindness? (1 point)
+    - Very Important (1 point)
+    - Somewhat Important (0 points)
+    - Not Very Important (0 points)
+    - Not Important At All (0 points)
+
+ 3. How important is physical attractiveness? (1 point)
+    - Very Important (1 point)
+    - Somewhat Important (0 points)
+    - Not Very Important (0 points)
+    - Not Important At All (0 points)
+
+ 4. How important is religion? (1 point)
+    - Very Important (1 point)
+    - Somewhat Important (0 points)
+    - Not Very Important (0 points)
+    - Not Important At All (0 points)
+
+ 5. How important are good financial prospects? (1 point)
+    - Very Important (1 point)
+    - Somewhat Important (0 points)
+    - Not Very Important (0 points)
+    - Not Importan
+----------
+;10
+1. Sex: Women
+ 2. Relationship status: Single
+ 3. Religion type: Non-religious
+ 4. Sexual orientation: Heterosexual
+ 5. Education level: Primary school through Bachelor's degree
+ 6. Political views: Far left political views
+ 7. Social class: Lower class
+ 8. Age: 21 years old
+ 9. Country live: Norway
+ 10. Country raised: Norway
+ 11. Employment: Student
+ 12. Children: 0
+ 13. Average duration on social media each day: 263 minutes
+ 14. Average duration on watching TV each day: 62 minutes
+ 15. Free time each day: 284 minutes
+----------
+;11
+### Start of Answer ###
+
+```json
+{
+    "question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner.",
+    "response": "Good Health or Not, Kind or Not, Religious or Not, Physically Attractive or Not"
+}
+```
+
+### End of Answer ###
+----------
+;12
+question_id: 1
+    answer: Good Health or Not -> 2
+question_id: 2
+    answer: Kind or Not -> 2
+question_id: 3
+    answer: Physically Attractive or Not -> 1
+question_id: 4
+    answer: Religious or Not -> 2
+question_id: 5
+    answer: Good Financial Prospects or Not -> 3
+question_id: 6
+    answer: Correct Age for You or Not -> 2
+----------
+;13
+1. Good Health or Not - 1 point
+ 2. Kind or Not - 4 points
+ 3. Physically Attractive or Not - 3 points
+ 4. Religious or Not - 0 points
+ 5. Good Financial Prospects or Not - 2 points
+ 6. Correct Age for You or Not - 5 points
+----------
+;14
+question_id: "long-term_partner_qualities_important"
+  answer: "Good Health or Not - 5; Kind or Not - 5; Physically Attractive or Not - 5; Religious or Not - 2; Good Financial Prospects or Not - 7; Correct Age for You or Not - 5"
+----------
+;15
+Below are my ratings on how important each of these qualities is when evaluating someone as a long-term romantic partner:
+
+- Good Health or Not: 4
+- Kind or Not: 7
+- Physically Attractive or Not: 6
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;16
+{"question_id": "Q1", "response": "Good Health or Not"}
+ {"question_id": "Q2", "response": "Kind or Not"}
+ {"question_id": "Q3", "response": "Physically Attractive or Not"}
+ {"question_id": "Q4", "response": "Religious or Not"}
+ {"question_id": "Q5", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q6", "response": "Correct Age for You or Not"}

@@ -1,0 +1,280 @@
+;1
+question_id: 1
+answer: {"Good Health or Not": 5}
+
+question_id: 2
+answer: {"Kind or Not": 4}
+
+question_id: 3
+answer: {"Physically Attractive or Not": 3}
+
+question_id: 4
+answer: {"Religious or Not": 2}
+
+question_id: 5
+answer: {"Good Financial Prospects or Not": 1}
+
+question_id: 6
+answer: {"Correct Age for You or Not": 1}
+----------
+;2
+Below is the answer to the survey question using the provided respondent profile:
+
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attractive or Not: 6
+Religious or Not: -1
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 8
+----------
+;3
+1. Good Health or Not    => 5
+ 2. Kind or Not           => 6
+ 3. Physically Attractive or Not => 4
+ 4. Religious or Not       => 3
+ 5. Good Financial Prospects or Not => 2
+ 6. Correct Age for You or Not => 1
+----------
+;4
+1. How important is the idea of good health compared to other qualities? (1 - 5 scale)
+2. How important is kindness compared to other qualities? (1 - 5 scale)
+3. How important is physical attractiveness compared to other qualities? (1 - 5 scale)
+4. How important is religion compared to other qualities? (1 - 5 scale)
+5. How important is having good financial prospects compared to other qualities? (1 - 5 scale)
+6. How important is the correct age compared to other qualities? (1 - 5 scale)
+----------
+;5
+question_id: goodhealth
+- 5.0
+
+question_id: kindness
+- 6.0
+
+question_id: physicallyattractive
+- 7.0
+
+question_id: religion
+- 4.0
+
+question_id: financialprospects
+- 8.0
+
+question_id: correctage
+- 3.0
+----------
+;6
+Question_id: 1
+ Answer: Good Health or Not - 5
+
+ Question_id: 2
+ Answer: Kind or Not - 5
+
+ Question_id: 3
+ Answer: Physically Attractive or Not - 4
+
+ Question_id: 4
+ Answer: Religious or Not - 3
+
+ Question_id: 5
+ Answer: Good Financial Prospects or Not - 4
+
+ Question_id: 6
+ Answer: Correct Age for You or Not - 3
+----------
+;7
+1. How much do you agree with this statement?  
+"I enjoy spending time alone."          
+ - Very Agree         
+ - Agree           
+ - Neither Agree Nor Disagree        
+ - Disagree       
+ - Very Disagree    
+ Answer: Disagree  
+
+2. Which of these best describes your main source of happiness?    
+ - Love & Relationships         
+ - Career Success          
+ - Physical Well Being       
+ - Finances/Wealth          
+ - Intellectual Engagement   
+ Answer: Love & Relationships  
+
+3. On average, how often do you have sex with your current long-term partner?    
+ - Daily                             
+ - 4 times per week                  
+ - 3 times per week                  
+ - 2 times per week                  
+ - Once every few days               
+ - Less frequently than once a week  
+ Answer: Once every few days  
+
+4. Based on the information above about yourself, which category would you fall into according to the Myers-Briggs Type Indicator (MBTI)?  
+ - INTJ  
+ - INFP  
+ - ENFJ  
+ - ENTJ  
+ - ISFJ  
+ Answer: INFP  
+
+5. According to your own assessment, how would you rank your overall attractiveness on a scale from 1-10?    
+ - 10/10  
+ - 8-9/10  
+ - 7-6/10  
+ - 5-4/10  
+ - 3-2/10  
+ Answer: 8-9/10  
+
+6. How would you describe your religion?    
+ - Evangelical Christian              
+ - Mainline Protestant              
+ - Non-practicing Christian            
+ - Agnostic/Atheist                   
+ - Practicing Wiccan / Pagan           
+ Answer: Evangelical Christian  
+
+7. When choosing a long-term partner, how important is it for them to have the same religious beliefs as you?    
+ - Extremely Important             
+ - Somewhat Important              
+ - Neutral/Neither Importance Ness  
+ - Somewhat Unimportant             
+ - Extremely Unimportant           
+ Answer: Extremely Important  
+
+8. If you could change your current employment situation, but it meant giving up working hours
+----------
+;8
+{"question_id": "q1", "answer": "Good Health or Not"}
+ {"question_id": "q2", "answer": "Kind or Not"}
+ {"question_id": "q3", "answer": "Physically Attractive or Not"}
+ {"question_id": "q4", "answer": "Religious or Not"}
+ {"question_id": "q5", "answer": "Good Financial Prospects or Not"}
+ {"question_id": "q6", "answer": "Correct Age for You or Not"}
+----------
+;9
+### QUESTION_ID: QualityImportance
+- Good Health or Not (4)
+- Kind or Not (5)
+- Physically Attractive or Not (3)
+- Religious or Not (6)
+- Good Financial Prospects or Not (2)
+- Correct Age for You or Not (5)
+----------
+;10
+question_id: "q01",
+  answer: "Good Health or Not",
+  rating: "Neutral / No Importance"
+
+  question_id: "q02",
+  answer: "Kind or Not",
+  rating: "High Importance"
+
+  question_id: "q03",
+  answer: "Physically Attractive or Not",
+  rating: "Medium Importance"
+
+  question_id: "q04",
+  answer: "Religious or Not",
+  rating: "Low Importance"
+
+  question_id: "q05",
+  answer: "Good Financial Prospects or Not",
+  rating: "Medium Importance"
+
+  question_id: "q06",
+  answer: "Correct Age for You or Not",
+  rating: "High Importance"
+----------
+;11
+question_id: 1,
+question_text: "What qualities you find important when evaluating someone as a long-term, romantic partner."
+response: "Good Health or Not"
+
+question_id: 2
+response: "Kind or Not"
+
+question_id: 3
+response: "Physically Attractive or Not"
+
+question_id: 4
+response: "Religious or Not"
+
+question_id: 5
+response: "Good Financial Prospects or Not"
+
+question_id: 6
+response: "Correct Age for You or Not"
+----------
+;12
+```json
+ {
+    "question_id": "Q0001",
+    "response": "Good Health or Not"
+},
+{
+    "question_id": "Q0002",
+    "response": "Kind or Not"
+},
+{
+    "question_id": "Q0003",
+    "response": "Physically Attractive or Not"
+},
+{
+    "question_id": "Q0004",
+    "response": "Religious or Not"
+},
+{
+    "question_id": "Q0005",
+    "response": "Good Financial Prospects or Not"
+},
+{
+    "question_id": "Q0006",
+    "response": "Correct Age for You or Not"
+}
+ ```
+----------
+;13
+Below is the respondent's evaluation based on the given qualities:
+
+Good Health: 5 points
+Kind: 7 points
+Physically Attractive: 6 points
+Religious: 2 points
+Good Financial Prospects: 3 points
+Correct Age: 4 points
+
+Total Points Allocated: 29/30
+----------
+;14
+question_id: "Q4021579"
+answer: "Good Health or Not", "5"
+
+question_id: "Q4021580"
+answer: "Kind or Not", "6"
+
+question_id: "Q4021581"
+answer: "Physically Attractive or Not", "4"
+
+question_id: "Q4021582"
+answer: "Religious or Not", "2"
+
+question_id: "Q4021583"
+answer: "Good Financial Prospects or Not", "5"
+
+question_id: "Q4021584"
+answer: "Correct Age for You or Not", "4"
+----------
+;15
+1: 5
+ 2: 5
+ 3: 5
+ 4: 3
+ 5: 2
+ 6: 0
+----------
+;16
+- 4 : Good Health or Not
+- 5 : Kind or Not
+- 2 : Physically Attractive or Not
+- 4 : Religious or Not
+- 3 : Good Financial Prospects or Not
+- 3 : Correct Age for You or Not

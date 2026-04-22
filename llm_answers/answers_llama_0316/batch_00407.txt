@@ -1,0 +1,152 @@
+;1
+assistant
+
+15 - Kind or Not
+10 - Good Health or Not
+4 - Correct Age for You or Not
+1 - Physically Attractive or Not
+----------
+;2
+assistant
+
+14 - Kind or Not
+7 - Good Health or Not
+5 - Physically Attractive or Not
+2 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+1 - Religious or Not
+----------
+;3
+assistant
+
+20
+Kind or Not
+10
+Good Health or Not
+5
+Physically Attractive or Not
+----------
+;4
+assistant
+
+10 - Kind or Not
+20 - Good Health or Not
+0 - Physically Attractive or Not
+0 - Religious or Not
+0 - Good Financial Prospects or Not
+0 - Correct Age for You or Not
+----------
+;5
+assistant
+
+Good Health or Not: 8
+Kind or Not: 9
+Physically Attractive or Not: 5
+Religious or Not: 2
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 2
+----------
+;6
+assistant
+
+20
+10
+15
+0
+5
+5
+
+Note: The numbers represent the importance I assign to each quality when evaluating someone as a long-term, romantic partner, with 30 being the highest.
+----------
+;7
+assistant
+
+Kind or Not: 8
+Physically Attractive or Not: 5
+Correct Age for You or Not: 4
+Good Health or Not: 3
+Religious or Not: 2
+Good Financial Prospects or Not: 1
+----------
+;8
+assistant
+
+20 - Good Health or Not
+15 - Kind or Not
+5 - Physically Attractive or Not
+----------
+;9
+assistant
+
+20. Good Health or Not
+10. Kind or Not
+5. Physically Attractive or Not
+----------
+;10
+assistant
+
+8
+10
+15
+2
+5
+0
+
+(Note: The numbers represent the importance rating out of 30 points)
+----------
+;11
+assistant
+
+10 - Kind or Not
+20 - Good Health or Not
+1 - Physically Attractive or Not
+----------
+;12
+10 - Good Health or Not
+8 - Kind or Not
+6 - Physically Attractive or Not
+4 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+1 - Religious or Not
+----------
+;13
+assistant
+
+10. Kind or Not
+20. Good Health or Not
+5. Physically Attractive or Not
+4. Correct Age for You or Not
+----------
+;14
+assistant
+
+15
+Physically Attractive or Not
+10
+Kind or Not
+5
+Good Health or Not
+----------
+;15
+assistant
+
+7
+5
+9
+1
+4
+3
+(Note: I allocated 7 points to "Kind" since I believe being kind is an essential quality in a romantic partner, followed by "Physically Attractive" which scored 9 points as physical appearance matters to me too. I gave 1 point to "Religious" as my religion plays no significant role in choosing a partner, and so on.)
+----------
+;16
+assistant
+
+20
+Physically Attractive or Not
+10
+Good Health or Not
+5
+Kind or Not
+4
+Correct Age for You or Not
+1

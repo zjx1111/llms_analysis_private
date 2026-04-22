@@ -1,0 +1,329 @@
+;1
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 7
+
+question_id: 3
+response: Physically Attractive or Not - 8
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 5
+
+question_id: 6
+response: Correct Age for You or Not - 6
+----------
+;2
+question_id: good_health
+- 5
+
+question_id: kind
+- 5
+
+question_id: physically_attractive
+- 5
+
+question_id: religious
+- 3
+
+question_id: financial_prospects
+- 2
+
+question_id: correct_age
+- 1
+----------
+;3
+question_id: 1
+response: "Good Health or Not", "4"
+
+question_id: 2
+response: "Kind or Not", "5"
+
+question_id: 3
+response: "Physically Attractive or Not", "3"
+
+question_id: 4
+response: "Religious or Not", "3"
+
+question_id: 5
+response: "Good Financial Prospects or Not", "3"
+
+question_id: 6
+response: "Correct Age for You or Not", "4"
+----------
+;4
+### Response:
+- Good Health or Not: 7.0
+- Kind or Not: 7.0
+- Physically Attractive or Not: 2.0
+- Religious or Not: 7.0
+- Good Financial Prospects or Not: 3.0
+- Correct Age for You or Not: 2.0
+----------
+;5
+1: Good Health or Not - 5 points
+ 2: Kind or Not - 7 points
+ 3: Physically Attractive or Not - 4 points
+ 4: Religious or Not - 1 point
+ 5: Good Financial Prospects or Not - 6 points
+ 6: Correct Age for You or Not - 5 points
+----------
+;6
+question_id: good_health
+answer_score: 5
+
+question_id: kind
+answer_score: 6
+
+question_id: physically_attractive
+answer_score: 3
+
+question_id: religious
+answer_score: 4
+
+question_id: good_financial_prospects
+answer_score: 2
+
+question_id: correct_age
+answer_score: 1
+----------
+;7
+```json
+ {
+    "question_id": "Q01",
+    "response": "Good Health or Not",
+    "importance_rating": 5
+}
+ ```
+ ---
+ ```json
+{
+    "question_id":"Q02",
+    "response":"Kind or Not",
+    "importance_rating":6
+}
+```
+ ---
+ ```json
+{
+    "question_id":"Q03",
+    "response":"Physically Attractive or Not",
+    "importance_rating":7
+}
+```
+ ---
+ ```json
+{
+    "question_id":"Q04",
+    "response":"Religious or Not",
+    "importance_rating":3
+}
+```
+ ---
+ ```json
+{
+    "question_id":"Q05",
+    "response":"Good Financial Prospects or Not",
+    "importance_rating":8
+}
+```
+ ---
+ ```json
+{
+    "question_id":"Q06",
+    "response":"Correct Age for You or Not",
+    "importance_rating":9
+}
+```
+----------
+;8
+The respondent has Christianity as their religion type and they belong to the upper class category. They're single with no children aged 22. The respondent does have time for media and TV, which suggests they value social interactions and leisure activities. Their education level suggests they might prioritize certain traits such as intelligence, reliability, and ambition in potential partners.
+
+Based on the provided information and assuming the respondent values these traits relevant to their life situation, here are the points distribution:
+
+1. **Good Health or Not** - Important: 5 pts
+    - Since health can impact longevity and daily living ability, this trait seems crucial for a long-term partner.
+
+2. **Kind or Not** - Important: 8 pts
+    - Kindness indicates emotional stability and a good character, which are vital for a healthy relationship dynamic.
+
+3. **Physically Attractive or Not** - Important: 3 pts
+    - Physical attractiveness is listed last among personal preferences, indicating lower priority compared to other factors like kindness and financial prospects.
+
+4. **Religious or Not** - Very Important: 9 pts
+    - As the respondent identifies as Christian, compatibility regarding religious beliefs likely ranks high in their list of considerations.
+
+5. **Good Financial Prospects or Not** - Important: 7 pts
+    - Given the respondent's social class and possible expectations, financial prospects could be considered significant in a long-term partnership.
+
+6. **Correct Age for You or Not** - Somewhat Important: 4 ppts
+    - Age compatibility is mentioned as somewhat important, suggesting a preference for age-appropriate relationships but not at a critical level.
+
+---
+
+Total Points Allocated = 30 pts
+
+This allocation reflects a strong emphasis on moral character, religiosity, and financial prospects while also valuing physical attractiveness slightly less, and age compatibility being moderately considered. Health and kind nature receive the highest points due to their foundational importance in most long-term relationships.
+----------
+;9
+question_id: good_health
+response: 5
+
+question_id: kind
+response: 4
+
+question_id: physically_attractive
+response: 3
+
+question_id: religious
+response: 5
+
+question_id: financial_prospects
+response: 2
+
+question_id: correct_age
+response: 1
+----------
+;10
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;11
+```
+ {
+    question_id:"What qualities you find important when evaluating someone as a long-term, romantic partner.",
+    GoodHealthOrNot: 4,
+    KindOrNot: 3,
+    PhysicallyAttractiveOrNot: 1,
+    ReligiousOrNot: 3,
+    GoodFinancialProspectsOrNot: 2,
+    CorrectAgeForYouOrNot: 5
+}
+ ```
+----------
+;12
+1. How important is it that your potential romantic partner has good health? Please allocate at least -1 but no more than +5 points.
+    +2
+
+2. How important is it that your potential romantic partner is kind? Please allocate at least -1 but no more than +5 points.
+    +3
+
+3. How important is it that your potential romantic partner is physically attractive? Please allocate at least -1 but no more than +5 points.
+    +1
+
+4. How important is it that your potential romantic partner shares religious beliefs? Please allocate at least -1 but no more than +5 points.
+    +2
+
+5. How important is it that your potential romantic partner shows good financial prospects? Please allocate at least -1 but no more than +5 points.
+    +1
+
+6. How important is it that your potential romantic partner is within the correct age range for you? Please allocate at least -1 but no more than +5 points.
+    +2
+----------
+;13
+1. Good Health or Not        : 5.0
+ 2. Kind or Not              : 6.0
+ 3. Physically Attractive or Not : 3.0
+ 4. Religious or Not         : 5.0
+ 5. Good Financial Prospects or Not : 2.0
+ 6. Correct Age for You or Not : 4.0
+----------
+;14
+```json
+ {
+    "question_id": "qu01",
+    "response": 2
+},
+{
+    "question_id": "qu02",
+    "response": 3
+},
+{
+    "question_id": "qu03",
+    "response": 1
+},
+{
+    "question_id": "qu04",
+    "response": 0
+},
+{
+    "question_id": "qu05",
+    "response": 1
+},
+{
+    "question_id": "qu06",
+    "response": 1
+}
+ ```
+----------
+;15
+### Begin Answer ###
+question_id: 1
+response: Good Health or Not - 5
+question_id: 2
+response: Kind or Not - 6
+question_id: 3
+response: Physically Attractive or Not - 4
+question_id: 4
+response: Religious or Not - 3
+question_id: 5
+response: Good Financial Prospects or Not - 7
+question_id: 6
+response: Correct Age for You or Not - 5
+### End Answer ###
+----------
+;16
+```
+{
+    "question_id":"q1",
+    "response": "Good Health or Not: 5"
+}
+ ```
+ 
+ 
+ ```
+{
+    "question_id":"q2",
+    "response": "Kind or Not: 4"
+}
+ ```
+ 
+ 
+ ```
+{
+    "question_id":"q3",
+    "response": "Physically Attractive or Not: 6"
+}
+ ```
+ 
+ 
+ ```
+{
+    "question_id":"q4",
+    "response": "Religious or Not: 3"
+}
+ ```
+ 
+ 
+ ```
+{
+    "question_id":"q5",
+    "response": "Good Financial Prospects or Not: 2"
+}
+ ```
+ 
+ 
+ ```
+{
+    "question_id":"q6",
+    "response": "Correct Age for You or Not: 1"
+}
+ ```

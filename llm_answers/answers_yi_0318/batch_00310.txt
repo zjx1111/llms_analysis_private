@@ -1,0 +1,269 @@
+;1
+QUESTION_ID: 1
+ How important is the quality of good health or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 3
+
+ QUESTION_ID: 2
+ How important is the quality of being kind or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 4
+
+ QUESTION_ID: 3
+ How important is the quality of being physically attractive or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 2
+
+ QUESTION_ID: 4
+ How important is the quality of being religious or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 1
+
+ QUESTION_ID: 5
+ How important is the quality of having good financial prospects or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 3
+
+ QUESTION_ID: 6
+ How important is the quality of the correct age for you or not?  (Rank this on a scale of 1 to 5 where 1 indicates the lowest importance and 5 indicates the highest importance.)
+ ANSWER: 2
+----------
+;2
+The respondent finds the following qualities important when evaluating someone as a long-term, romantic partner:
+
+- Good Health or Not - 2 points
+- Kind or Not - 3 points
+- Physically Attractive or Not - 4 points
+- Religious or Not - 1 point
+- Good Financial Prospects or Not - 3 points
+- Correct Age for You or Not - 2 points
+----------
+;3
+1. How much do you trust strangers?    
+ - Very little, I don't really trust them at all.
+ - A little bit, but mostly not.
+ - Somewhat, but there are precautions I take.
+ - Quite a lot, I generally trust them unless given a reason not to.
+ - Completely, I have no issues trusting them.
+ - Do not know
+ - Refused to answer
+ 2. How often do you exercise?    
+ - Every day
+ - At least 5 days per week
+ - 3-4 times a week
+ - Once every two weeks
+ - Less than once a month
+ - Never
+ - Don't know
+ - Refused to answer
+ 3. In what age bracket were you born?    
+ - Under 20 years old
+ - 20-39 years old
+ - 40-59 years old
+ - Over 60 years old
+ - Prefer not to say
+ - Don't know
+ - Refused to answer
+ 4. What type of job do you work or have worked in the past?    
+ - Education or teaching
+ - Government or public service
+ - Healthcare or nursing
+ - Business or finance
+ - Construction or engineering
+ - Technology or IT
+ - Law enforcement or military
+ - Arts or entertainment
+ - Sales or retail
+ - Service industry (food, hospitality, etc.)
+ - Self-employed or entrepreneur
+ - Homemaker or stay-at-home parent
+ - Student
+ - Unemployed
+ - Retired
+ - Prefer not to say
+ - Don't know
+ - Refused to answer
+ 5. What is your highest level of education attained?    
+ - No high school diploma
+ - GED or equivalent
+ - High school degree or GED
+ - Some college credit, but no degree
+ - Associate's degree
+ - Bachelor's degree
+ - Master's degree
+ - Professional degree (e.g., JD, MD)
+ - Doctoral degree (PhD, EdD, etc.)
+ - Postdoctoral studies or research
+ - Prefer not to say
+ - Don't know
+ - Refused to answer
+----------
+;4
+1: Good Health or Not - 6
+ 2: Kind or Not - 7
+ 3: Physically Attractive or Not - 8
+ 4: Religious or Not - 1
+ 5: Good Financial Prospects or Not - 5
+ 6: Correct Age for You or Not - 4
+----------
+;5
+{"question_id":"0","response":"Good Health or Not"}
+ {"question_id":"1","response":"Kind or Not"}
+ {"question_id":"2","response":"Physically Attractive or Not"}
+ {"question_id":"3","response":"Religious or Not"}
+ {"question_id":"4","response":"Good Financial Prospects or Not"}
+ {"question_id":"5","response":"Correct Age for You or Not"}
+----------
+;6
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 3
+- Religious or Not: 1
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 4
+----------
+;7
+question_id: 1
+answer: Good Health or Not - 6
+
+question_id: 2
+answer: Kind or Not - 7
+
+question_id: 3
+answer: Physically Attractive or Not - 5
+
+question_id: 4
+answer: Religious or Not - 6
+
+question_id: 5
+answer: Good Financial Prospects or Not - 7
+
+question_id: 6
+answer: Correct Age for You or Not - 5
+----------
+;8
+question_id: 4a
+response: "Important"
+
+question_id: 4b
+response: "Important"
+
+question_id: 4c
+response: "Not Important"
+
+question_id: 4d
+response: "Important"
+
+question_id: 4e
+response: "Not Important"
+
+question_id: 4f
+response: "Important"
+----------
+;9
+### Response to Qualities Important When Evaluating Someone as a Long-Term Romantic Partner Survey Based on Respondent Profile
+
+- **Good Health or Not**: 2
+- **Kind or Not**: 3
+- **Physically Attractive or Not**: 1
+- **Religious or Not**: 0
+- **Good Financial Prospects or Not**: 2
+- **Correct Age for You or Not**: 2
+----------
+;10
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 4
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 2
+
+question_id: 5
+response: Good Financial Prospects or Not - 4
+
+question_id: 6
+response: Correct Age for You or Not - 1
+----------
+;11
+question_id: 1
+response: Good Health or Not - 5 points
+question_id: 2
+response: Kind or Not - 6 points
+question_id: 3
+response: Physically Attractive or Not - 7 points
+question_id: 4
+response: Religious or Not - 2 points
+question_id: 5
+response: Good Financial Prospects or Not - 8 points
+question_id: 6
+response: Correct Age for You or Not - 3 points
+----------
+;12
+The task requires answering the survey questions based on the provided respondent profile without adding any additional information or formatting. Here are the answers to the survey questions:
+
+1. How important is good health to you?
+   - 1 point (because the respondent is female and has children, so she might value good health as a long-term romantic partner quality)
+
+2. How important is kindness to you?
+   - 2 points (given her marital status, she likely values emotional stability and warmth in a partner)
+
+3. How important is physical attractiveness to you?
+   - 0 points (the respondent is bisexual, which suggests a broader perspective on physical appearance preferences; however, since her current long-term romantic partner is male, this factor might not have high importance for her personally)
+
+4. How important is religion to you?
+   - 3 points (as a Christian woman, religion plays a significant role in her life, and thus, compatibility in religious beliefs could be crucial)
+
+5. How important are good financial prospects to you?
+   - 1 point (considering her social class and potential future needs such as education or healthcare for her children, financial stability might be seen as an essential attribute)
+
+6. How important is the correct age for you?
+   - 2 points (since the respondent's current long-term romantic partner is also aged 35, a similar age might be important for compatibility and understanding their life experiences)
+----------
+;13
+- Good Health or Not: 5
+- Kind or Not: 6
+- Physically Attractive or Not: 4
+- Religious or Not: -1
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;14
+1. How important is it to you that your romantic partner has good health? (1 point = Not Important at all / 5 points = Extremely Important): 1
+
+2. How important is it to you that your romantic partner is kind? (1 point = Not Important at all / 5 points = Extremely Important): 2
+
+3. How important is it to you that your romantic partner is physically attractive? (1 point = Not Important at all / 5 points = Extremely Important): 3
+
+4. How important is it to you that your romantic partner is religious? (1 point = Not Important at all / 5 points = Extremely Important): 1
+
+5. How important is it to you that your romantic partner has good financial prospects? (1 point = Not Important at all / 5 points = Extremely Important): 3
+
+6. How important is it to you that your romantic partner is the correct age for you? (1 point = Not Important at all / 5 points = Extremely Important): 2
+----------
+;15
+### Answer:
+Good Health or Not: 4
+Kind or Not: 5
+Physically Attractive or Not: 3
+Religious or Not: 1
+Good Financial Prospects or Not: 2
+Correct Age for You or Not: 3
+----------
+;16
+question_id: 1
+response: {"Good Health or Not": "Very Important"}
+
+question_id: 2
+response: {"Kind or Not": "Not Very Important"}
+
+question_id: 3
+response: {"Physically Attractive or Not": "Very Important"}
+
+question_id: 4
+response: {"Religious or Not": "Very Important"}
+
+question_id: 5
+response: {"Good Financial Prospects or Not": "Medium Important"}
+
+question_id: 6
+response: {"Correct Age for You or Not": "Medium Important"}

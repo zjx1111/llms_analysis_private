@@ -1,0 +1,275 @@
+;1
+### QUESTION_ID: 1
+Importance of Good Health or Not: 8
+
+### QUESTION_ID: 2
+Importance of Kind or Not: 7
+
+### QUESTION_ID: 3
+Importance of Physically Attractive or Not: 4
+
+### QUESTION_ID: 4
+Importance of Religious or Not: 0
+
+### QUESTION_ID: 5
+Importance of Good Financial Prospects or Not: 6
+
+### QUESTION_ID: 6
+Importance of Correct Age for You or Not: 5
+----------
+;2
+1. Good Health or Not - 5
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 9
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 8
+ 6. Correct Age for You or Not - 6
+----------
+;3
+question_id: 1
+answer: Good Health or Not - 8.0
+
+question_id: 2
+answer: Kind or Not - 7.0
+
+question_id: 3
+answer: Physically Attractive or Not - 6.0
+
+question_id: 4
+answer: Religious or Not - 5.0
+
+question_id: 5
+answer: Good Financial Prospects or Not - 4.0
+
+question_id: 6
+answer: Correct Age for You or Not - 1.0
+----------
+;4
+1. How important is it for your long-term, romantic partner to have good health?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+
+ 2. How important is it for your long-term, romantic partner to be kind?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+
+ 3. How important is it for your long-term, romantic partner to be physically attractive?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+
+ 4. How important is it for your long-term, romantic partner to share religious beliefs?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+
+ 5. How important is it for your long-term, romantic partner to have good financial prospects?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+
+ 6. How important is it for your long-term, romantic partner to be the correct age for you?
+    - Very Important
+    - Somewhat Important
+    - Not too Important
+    - Neutral
+    - Don't Know
+----------
+;5
+```
+ +--------------------+--------------------+
+ |    Good Health or Not|       5            |
+ +--------------------+--------------------+
+ |    Kind or Not      |       5            |
+ +--------------------+--------------------+
+ |  Physically Attractive|       5          |
+ +--------------------+--------------------+
+ |    Religious or Not |       0            |
+ +--------------------+--------------------+
+ | Good Financial Prospects or Not |       1        |
+ +--------------------+--------------------+
+ |  Correct Age for You or Not |       1         |
+ +--------------------+--------------------+
+ ```
+----------
+;6
+question_id: "GoodHealthOrNot",
+    answer: true,
+  question_id: "KindOrNot",
+    answer: true,
+  question_id: "PhysicallyAttractiveOrNot",
+    answer: true,
+  question_id: "ReligiousOrNot",
+    answer: false,
+  question_id: "GoodFinancialProspectsOrNot",
+    answer: true,
+  question_id: "CorrectAgeForYouOrNot",
+    answer: true
+----------
+;7
+question_id: good_health
+answer: 7
+
+question_id: kind
+answer: 8
+
+question_id: physically_attractive
+answer: 6
+
+question_id: religious
+answer: 9
+
+question_id: good_financial_prospects
+answer: 5
+
+question_id: correct_age
+answer: 4
+----------
+;8
+question_id: importance_of_good_health
+answer: 4
+
+question_id: importance_of_kindness
+answer: 5
+
+question_id: importance_of_physical_attractiveness
+answer: 3
+
+question_id: importance_of_religion
+answer: 2
+
+question_id: importance_of_financial_prospects
+answer: 1
+
+question_id: importance_of_correct_age
+answer: 1
+----------
+;9
+question_id: 43e6a6c6-8fba-40d9-bf7e-95b5f67b9273
+response: {"Good_Health_or_Not": 4}
+
+question_id: b8d1be86-4791-4256-adf6-fdbab69cae8f
+response: {"Kind_or_Not": 6}
+
+question_id: cdfafe4e-aaec-4ffa-baac-1a955f5caced
+response: {"Physically_Attractive_or_Not": 2}
+
+question_id: e0f0bddf-94e2-4d85-b99a-c9b0a07a3152
+response: {"Religious_or_Not": 4}
+
+question_id: 12dc75ce-0f35-45ed-afca-748c9c28c0da
+response: {"Good_Financial_Prospects_or_Not": 2}
+
+question_id: f69feef5-b128-4d7d-bd8f-b2f27b56fd7d
+response: {"Correct_Age_for_You_or_Not": 2}
+----------
+;10
+1. How important is having good health?  
+    - 5 points
+ 2. How important is kindness?  
+    - 6 points
+ 3. How important is physical attractiveness?  
+    - 4 points
+ 4. How important is religiousness?  
+    - 2 points
+ 5. How important is having good financial prospects?  
+    - 7 points
+ 6. How important is the correct age difference?  
+    - 3 points
+----------
+;11
+The task requires me to generate an answer based solely on the provided respondent profile without adding any extra context or formatting. Here are the answers according to the respondent's characteristics and preferences:
+
+question_id: goodhealth_romanticpartner
+    response: 2
+question_id: kindness_romanticpartner
+    response: 5
+question_id: physicalattractiveness_romanticpartner
+    response: 3
+question_id: religious_romanticpartner
+    response: 8
+question_id: financialprospects_romanticpartner
+    response: 1
+question_id: correctage_romanticpartner
+    response: 2
+----------
+;12
+### Start of Answer ###
+question_id: importance_of_good_health_or_not
+- 2
+
+question_id: importance_of_kind_or_not
+- 3
+
+question_id: importance_of_physically_attractive_or_not
+- 1
+
+question_id: importance_of_religious_or_not
+- 0
+
+question_id: importance_of_good_financial_prospects_or_not
+- 2
+
+question_id: importance_of_correct_age_for_you_or_not
+- 1
+----------
+;13
+question_id: good_health_importance
+Answer: 5
+
+question_id: kind_importance
+Answer: 7
+
+question_id: physically_attractive_importance
+Answer: 8
+
+question_id: religious_importance
+Answer: 1
+
+question_id: financial_prospects_importance
+Answer: 4
+
+question_id: correct_age_importance
+Answer: 3
+----------
+;14
+### Answer to Survey Questions ###
+question_id: good-health
+- 4
+question_id: kind
+- 5
+question_id: physically-attractive
+- 3
+question_id: religious
+- 1
+question_id: good-financial-prospects
+- 2
+question_id: correct-age
+- 1
+----------
+;15
+1. How important is it for someone to have good health to be considered a desirable romantic partner?
+    - Very Important
+    - Somewhat Important
+    - Not Important
+----------
+;16
+### Response:
+Good Health - 5
+Kind - 7
+Physically Attractive - 6
+Religious - 8
+Good Financial Prospects - 2
+Correct Age - 4

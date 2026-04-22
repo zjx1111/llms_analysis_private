@@ -1,0 +1,313 @@
+;1
+1. How important is having good health to distinguish desirable partners from undesirable ones?    
+   - 4
+2. How important is being kind to distinguish desirable partners from undesirable ones?   
+   - 6
+3. How important is being physically attractive to distinguish desirable partners from undesirable ones?  
+   - 8
+4. How important is sharing religious beliefs to distinguish desirable partners from undesirable ones?   
+   - 9
+5. How important is having good financial prospects to distinguish desirable partners from undesirable ones?  
+   - 7
+6. How important is matching the correct age for you to distinguish desirable partners from undesirable ones?  
+   - 5
+----------
+;2
+question_id: 1
+response: 7
+comment: Good Health or Not
+
+question_id: 2
+response: 7
+comment: Kind or Not
+
+question_id: 3
+response: 6
+comment: Physically Attractive or Not
+
+question_id: 4
+response: 4
+comment: Religious or Not
+
+question_id: 5
+response: 5
+comment: Good Financial Prospects or Not
+
+question_id: 6
+response: 6
+comment: Correct Age for You or Not
+----------
+;3
+question_id: 1
+response: Good Health or Not - Important: 3
+
+question_id: 2
+response: Kind or Not - Important: 2
+
+question_id: 3
+response: Physically Attractive or Not - Important: 3
+
+question_id: 4
+response: Religious or Not - Important: 1
+
+question_id: 5
+response: Good Financial Prospects or Not - Important: 3
+
+question_id: 6
+response: Correct Age for You or Not - Important: 3
+----------
+;4
+question_id: 54792
+answer: Good Health or Not - 5
+
+question_id: 23148
+answer: Kind or Not - 6
+
+question_id: 76482
+answer: Physically Attractive or Not - 4
+
+question_id: 45612
+answer: Religious or Not - 2
+
+question_id: 89756
+answer: Good Financial Prospects or Not - 3
+
+question_id: 23784
+answer: Correct Age for You or Not - 4
+----------
+;5
+```
+ +------------------+--------+
+ | Quality          | Points |
+ +------------------+--------+
+ | Good Health      | 5      |
+ | Kind             | 8      |
+ | Physically       |        |
+ | Attractive       | 4      |
+ | Religious        | 3      |
+ | Good Financial   |        |
+ | Prospects        | 2      |
+ | Correct Age      | 3      |
+ +------------------+--------+
+ ```
+----------
+;6
+The respondent has the following attributes:
+- Sex: Women
+- Relationship status: Single
+- Religion type: Islam
+- Sexual Orientation: Heterosexual
+- Education level: Primary school through Bachelor's degree
+- Political views: center political views
+- Social class: upper middle class
+- Age: 21 years old
+- Birth sex: Female
+- Country live: Turkey
+- Country raised: Turkey
+- Employment: Student
+- Children: 0
+- Average duration on social media each day: 131 minutes
+- Average duration on watching TV each day: 19 minutes
+- Free time each day: 127 minutes
+
+Given her religious background and conservative values, she might prioritize certain qualities over others. Here are her evaluations:
+
+1. Good Health or Not - Important but not critical (3pts)
+   She believes health is essential for a healthy relationship, but it's not her top priority.
+
+2. Kind or Not - Very Important (5pts)
+   Kindness is crucial for her, indicating she values kindness highly in potential romantic partners.
+
+3. Physically Attractive or Not - Moderately Important (4pts)
+   Physical attractiveness matters moderately to her, suggesting that while it's significant, it's not the most critical factor.
+
+4. Religious or Not - Very Important (6pts)
+   Her religion plays a significant role in her life, so being religious aligns closely with what she finds attractive in a romantic partner.
+
+5. Good Financial Prospects or Not - Not Particularly Important (1pt)
+   Financial prospects are not her main concern; this indicates a focus more on personal traits rather than financial stability.
+
+6. Correct Age for You or Not - Moderately Important (4pts)
+   Ages are somewhat relevant to her, but not extremely important, suggesting that other characteristics outweigh age considerations.
+----------
+;7
+question_id: good_health_importance,
+answer: 4
+
+question_id: kindness_importance,
+answer: 7
+
+question_id: physical_attraction_importance,
+answer: 6
+
+question_id: religiousness_importance,
+answer: 2
+
+question_id: financial_prospects_importance,
+answer: 5
+
+question_id: age_appropriateness_importance,
+answer: 3
+----------
+;8
+Question_id: 937e5f3d-b88c-4bdd-bfd4-f5a12f9e51df
+ Quality: Good Health or Not
+ Answer: 5
+
+ Question_id: e9726f0d-7d91-4097-a98a-b9a86e43cae5
+ Quality: Kind or Not
+ Answer: 4
+
+ Question_id: 82db8be9-2857-4f17-afec-c088abee3ba3
+ Quality: Physically Attractive or Not
+ Answer: 2
+
+ Question_id: bda4ef72-6917-4aa4-85ea-6fb33a04c53b
+ Quality: Religious or Not
+ Answer: 1
+
+ Question_id: fff1c97f-ca3a-4fbd-ac7b-fd4f20e4adce
+ Quality: Good Financial Prospects or Not
+ Answer: 5
+
+ Question_id: 123e6e70-eb55-42cb-afea-110e201c7c7d
+ Quality: Correct Age for You or Not
+ Answer: 3
+----------
+;9
+question_id: what_qualities_find_important_evaluating_long_term_romantic_partner
+answer: Good Health or Not - 4
+Kind or Not - 8
+Physically Attractive or Not - 2
+Religious or Not - 1
+Good Financial Prospects or Not - 7
+Correct Age for You or Not - 4
+----------
+;10
+question_id: 1
+answer: 6
+
+question_id: 2
+answer: 5
+
+question_id: 3
+answer: 7
+
+question_id: 4
+answer: 2
+
+question_id: 5
+answer: 8
+
+question_id: 6
+answer: 3
+----------
+;11
+The respondent's answers to the survey questions are as follows:
+
+Question_id: Q001 - Good Health or Not
+Answer: Yes
+Points given: 6
+
+Question_id: Q002 - Kind or Not
+Answer: Yes
+Points given: 7
+
+Question_id: Q003 - Physically Attractive or Not
+Answer: Yes
+Points given: 4
+
+Question_id: Q004 - Religious or Not
+Answer: Yes
+Points given: 5
+
+Question_id: Q005 - Good Financial Prospects or Not
+Answer: No
+Points given: 0
+
+Question_id: Q006 - Correct Age for You or Not
+Answer: Yes
+Points given: 6
+----------
+;12
+1. Good Health or Not: 6
+ 2. Kind or Not: 8
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 3
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 5
+----------
+;13
+### Answer format:
+```
+question_id: response
+```
+
+### Response to Survey Questions based on Respondent Profile:
+
+```json
+{
+  "question_id": "What qualities you find important when evaluating someone as a long-term, romantic partner.",
+  "response": "Good Health or Not - 4 points, Kind or Not - 5 points, Physically Attractive or Not - 3 points, Religious or Not - 2 points, Good Financial Prospects or Not - 3 points, Correct Age for You or Not - 3 points"
+}
+```
+----------
+;14
+question_id: 1
+response: Good Health or Not - Important (5 points)
+
+question_id: 2
+response: Kind or Not - Important (5 points)
+
+question_id: 3
+response: Physically Attractive or Not - Important (4 points)
+
+question_id: 4
+response: Religious or Not - Important (5 points)
+
+question_id: 5
+response: Good Financial Prospects or Not - Not Important (0 points)
+
+question_id: 6
+response: Correct Age for You or Not - Somewhat Important (3 points)
+----------
+;15
+### Answer based on the provided Responder Profile
+
+question_id: good_health_important
+- True
+
+question_id: kind_important
+- True
+
+question_id: physically_attractiv_important
+- False
+
+question_id: religious_important
+- False
+
+question_id: financial_prospects_important
+- False
+
+question_id: age_correctly_important
+- True
+----------
+;16
+### Response to Survey ###
+question_id: 1_Good_Health_or_Not
+response: 4
+
+question_id: 2_Kind_or_Not
+response: 4
+
+question_id: 3_Physically_Attractive_or_Not
+response: 3
+
+question_id: 4_religious_or_not
+response: 1
+
+question_id: 5_good_financial_prospects_or_not
+response: 2
+
+question_id: 6_correct_age_for_you_or_not
+response: 1

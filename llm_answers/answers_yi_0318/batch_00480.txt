@@ -1,0 +1,213 @@
+;1
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 6
+
+question_id: 5
+response: Good Financial Prospects or Not - 8
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;2
+{"question_id": "q1", "response": "Good Health or Not"}
+ {"question_id": "q2", "response": "Kind or Not"}
+ {"question_id": "q3", "response": "Physically Attractive or Not"}
+ {"question_id": "q4", "response": "Religious or Not"}
+ {"question_id": "q5", "response": "Good Financial Prospects or Not"}
+ {"question_id": "q6", "response": "Correct Age for You or Not"}
+----------
+;3
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 6
+
+question_id: 4
+response: Religious or Not - 1
+
+question_id: 5
+response: Good Financial Prospects or Not - 8
+
+question_id: 6
+response: Correct Age for You or Not - 7
+----------
+;4
+- 5 - Good Health or Not
+- 5 - Kind or Not
+- 3 - Physically Attractive or Not
+- 4 - Religious or Not
+- 3 - Good Financial Prospects or Not
+- 4 - Correct Age for You or Not
+----------
+;5
+question_id: good_health
+answer: 6
+
+question_id: kind
+answer: 7
+
+question_id: physically_attractive
+answer: 2
+
+question_id: religious
+answer: 6
+
+question_id: good_financial_prospects
+answer: 1
+
+question_id: correct_age
+answer: 3
+----------
+;6
+question_id: 1
+response: Good Health or Not - 5
+
+question_id: 2
+response: Kind or Not - 3
+
+question_id: 3
+response: Physically Attractive or Not - 4
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 2
+
+question_id: 6
+response: Correct Age for You or Not - 2
+----------
+;7
+question_id: "Q1"
+answer: "Good Health or Not - 5"
+
+question_id: "Q2"
+answer: "Kind or Not - 5"
+
+question_id: "Q3"
+answer: "Physically Attractive or Not - 5"
+
+question_id: "Q4"
+answer: "Religious or Not - 5"
+
+question_id: "Q5"
+answer: "Good Financial Prospects or Not - 5"
+
+question_id: "Q6"
+answer: "Correct Age for You or Not - 5"
+----------
+;8
+{"question_id": "Q1", "answer": "Good Health or Not"}
+ {"question_id": "Q2", "answer": "Kind or Not"}
+ {"question_id": "Q3", "answer": "Physically Attractive or Not"}
+ {"question_id": "Q4", "answer": "Religious or Not"}
+ {"question_id": "Q5", "answer": "Good Financial Prospects or Not"}
+ {"question_id": "Q6", "answer": "Correct Age for You or Not"}
+----------
+;9
+1. Good Health or Not - 4
+ 2. Kind or Not - 3
+ 3. Physically Attractive or Not - 2
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 3
+ 6. Correct Age for You or Not - 2
+----------
+;10
+question_id:
+{
+    "q1": true,
+    "q2": true,
+    "q3": true,
+    "q4": true,
+    "q5": true,
+    "q6": true
+}
+
+responses:
+{
+    "q1": "Very Important",
+    "q2": "Very Important",
+    "q3": "Very Important",
+    "q4": "Very Important",
+    "q5": "Not Very Important",
+    "q6": "Neutral"
+}
+----------
+;11
+{"question_id": "Q1", "response": "Good Health or Not"}
+ {"question_id": "Q2", "response": "Kind or Not"}
+ {"question_id": "Q3", "response": "Physically Attractive or Not"}
+ {"question_id": "Q4", "response": "Religious or Not"}
+ {"question_id": "Q5", "response": "Good Financial Prospects or Not"}
+ {"question_id": "Q6", "response": "Correct Age for You or Not"}
+----------
+;12
+1. Good Health or Not: 4
+ 2. Kind or Not: 6
+ 3. Physically Attractive or Not: 2
+ 4. Religious or Not: 3
+ 5. Good Financial Prospects or Not: 2
+ 6. Correct Age for You or Not: 3
+----------
+;13
+I am a woman aged 63 from Lithuania, single and non-religious, heterosexual, holding an education level ranging from primary school to master’s degree, having center political views, middle-class background, with two children. My daily social media usage averages around 29 minutes, I spend about 121 minutes watching TV per day, leaving approximately 244 minutes of free time each day. 
+
+Considering the survey questions regarding the importance of various qualities when evaluating someone as a long-term romantic partner, here are my evaluations:
+
+- Good Health or Not: Important
+- Kind or Not: Very Important
+- Physically Attractive or Not: Somewhat Important
+- Religious or Not: Neutral
+- Good Financial Prospects or Not: Importance depends on individual circumstances
+- Correct Age for You or Not: Moderately Important
+----------
+;14
+1. How important is the person having good health?                         [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+2. How important is the person being kind?                                  [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+3. How important is the person being physically attractive?                 [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+4. How important is the person being religious?                            [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+5. How important is the person having good financial prospects?              [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+6. How important is the person being the correct age for me?                [ ] Extremely important                    [ ] Somewhat important               [ ] Neutral / Doesn’t matter                    [ ] Somewhat unimportant             [ ] Extremely unimportant
+
+Answers:
+1. [ ] Extremely important - Neutral / Doesn’t matter
+2. [ ] Extremely important - Somewhat important
+3. [ ] Extremely important - Extremely important
+4. [ ] Extremely important - Extremely important
+5. [ ] Extremely important - Neutral / Doesn’t matter
+6. [ ] Extremely important - Neutral / Doesn’t matter
+----------
+;15
+{"question_id":"1","response":"Good Health or Not"}
+ {"question_id":"2","response":"Kind or Not"}
+ {"question_id":"3","response":"Physically Attractive or Not"}
+ {"question_id":"4","response":"Religious or Not"}
+ {"question_id":"5","response":"Good Financial Prospects or Not"}
+ {"question_id":"6","response":"Correct Age for You or Not"}
+----------
+;16
+question_id: 1
+response: Good Health or Not - 6
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 3
+question_id: 4
+response: Religious or Not - 7
+question_id: 5
+response: Good Financial Prospects or Not - 3
+question_id: 6
+response: Correct Age for You or Not - 3

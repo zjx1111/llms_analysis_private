@@ -1,0 +1,137 @@
+;1
+}Good Health or Not: 7
+Kind or Not: 9
+Physically Attractive or Not: 6
+Religious or Not: 0
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 3
+----------
+;2
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 3
+----------
+;3
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 6
+- Religious or Not: 2
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;4
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 4
+----------
+;5
+5
+ 25
+ 10
+ 0
+ 10
+ 0
+----------
+;6
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 2
+- Religious or Not: 3
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 6
+----------
+;7
+- Good Health or Not: 6
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;8
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;9
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;10
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 5
+----------
+;11
+5
+ 20
+ 3
+ 4
+ 2
+ 6<tool_call>
+user
+Explain your ratings.    
+Please provide a brief explanation for why you rated certain qualities higher or lower than others.    
+Feel free to comment on any other aspect of this question that you'd like.    
+The more detail you provide, the better.   
+Note: Your response should still fit within the 30 point limit.   
+If you have nothing to say about a particular quality, please don't include it in your response.   
+Remember: Your response should still total exactly 30 points across all explanations.    
+For example: I rated good health as most important because... [explanation].    
+I rated physical attractiveness as somewhat important because... [explanation].    
+I rated religiousness as not very important because... [explanation].
+----------
+;12
+}Good Health or Not: 7
+Kind or Not: 9
+Religious or Not: 6
+Good Financial Prospects or Not: 5
+Correct Age for You or Not: 3
+----------
+;13
+Good Health or Not: 8
+Kind or Not: 7
+Correct Age for You or Not: 6
+Physically Attractive or Not: 5
+Religious or Not: 4
+Good Financial Prospects or Not: 4
+----------
+;14
+5 - Good Health or Not
+ 7 - Kind or Not
+ 6 - Physically Attractive or Not
+ 3 - Religious or Not
+ 4 - Good Financial Prospects or Not
+ 5 - Correct Age for You or Not
+----------
+;15
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 5
+----------
+;16
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6

@@ -1,0 +1,250 @@
+;1
+```json
+ {
+    "question_id":"What_qualities_you_find_important_when_evaluating_someone_as_a_long-term_romantic_partner",
+    "Good_Health_or_Not": 4,
+    "Kind_or_Not": 5,
+    "Physically_Attractive_or_Not": 3,
+    "Religious_or_Not": 1,
+    "Good_Financial_Prospects_or_Not": 4,
+    "Correct_Age_for_You_or_Not": 3
+}
+```
+----------
+;2
+1. How important is good health to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ 2. How important is kindness to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ 3. How important is physical attractiveness to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ 4. How important is religion to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ 5. How important are good financial prospects to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ 6. How important is age compatibility to you when evaluating someone as a long-term romantic partner?
+    - Important
+    - Somewhat Important
+    - Neutral
+    - Somewhat Unimportant
+    - Unimportant
+
+ [END OF SURVEY]
+----------
+;3
+1. Good Health or Not - 8
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 6
+ 4. Religious or Not - 5
+ 5. Good Financial Prospects or Not - 9
+ 6. Correct Age for You or Not - 4
+----------
+;4
+question_id: 7e29f5b6-c3d2-4d2b-aec2-34f5db4383bf
+answer: {
+    "Good Health or Not": 2,
+    "Kind or Not": 3,
+    "Physically Attractiv
+----------
+;5
+question_id: "Q1"
+response: "Good Health or Not"
+
+question_id: "Q2"
+response: "Kind or Not"
+
+question_id: "Q3"
+response: "Physically Attractive or Not"
+
+question_id: "Q4"
+response: "Religious or Not"
+
+question_id: "Q5"
+response: "Good Financial Prospects or Not"
+
+question_id: "Q6"
+response: "Correct Age for You or Not"
+----------
+;6
+{"question_id":"Q01","response":"Good Health or Not"}
+ {"question_id":"Q02","response":"Kind or Not"}
+ {"question_id":"Q03","response":"Physically Attractive or Not"}
+ {"question_id":"Q04","response":"Religious or Not"}
+ {"question_id":"Q05","response":"Good Financial Prospects or Not"}
+ {"question_id":"Q06","response":"Correct Age for You or Not"}
+----------
+;7
+1. Good Health or Not: 5
+ 2. Kind or Not: 7
+ 3. Physically Attractive or Not: 3
+ 4. Religious or Not: 6
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 5
+----------
+;8
+question_id: good_health
+- Yes
+question_id: kind
+- Very Important
+question_id: physically_attractive
+- Very Important
+question_id: religious
+- Important
+question_id: financial_prospects
+- Not at all
+question_correct_age
+- Not at all
+----------
+;9
+1. How important is having good health to you when considering someone as a long-term romantic partner?    
+ - 5 points
+   
+ 2. How important is being kind to you when considering someone as a long-term romantic partner?    
+ - 4 points
+   
+ 3. How important is physical attractiveness to you when considering someone as a long-term romantic partner?    
+ - 6 points
+   
+ 4. How important is shared religiousness to you when considering someone as a long-term romantic partner?    
+ - 2 points
+   
+ 5. How important is having good financial prospects to you when considering someone as a long-term romantic partner?    
+ - 3 points
+   
+ 6. How important is the age appropriateness to you when considering someone as a long-term romantic partner?    
+ - 1 point
+----------
+;10
+question_id: 1
+response: 5
+
+question_id: 2
+response: 4
+
+question_id: 3
+response: 3
+
+question_id: 4
+response: 2
+
+question_id: 5
+response: 6
+
+question_id: 6
+response: 1
+----------
+;11
+question_id: 4567
+ Sex: Men
+ Relationship_status: Single
+ Religion_type: Christianity
+ Sexual_Orientation: Heterosexual
+ education_level: Primary school through Bachelor's degree
+ political_views: center political views
+ social_class: middle class
+ Age: 20.0
+ Sex_birth: Male
+ Country_live: Mexico
+ Country_raised: Mexico
+ Employment: Student
+ Children: 0
+ average_duration_on_social_media_each_day(in minutes): 119.0
+ average_duration_on_watching_TV_each_day(in minutes): 38.0
+ free_time_each_day(in minutes): 121.0
+
+response:
+Good Health or Not: 3
+Kind or Not: 5
+Physically Attractive or Not: 4
+Religious or Not: 2
+Good Financial Prospects or Not: 1
+Correct Age for You or Not: 3
+----------
+;12
+question_id: 1
+answer: Good Health or Not
+response: 6
+
+question_id: 2
+answer: Kind or Not
+response: 7
+
+question_id: 3
+answer: Physically Attractive or Not
+response: 5
+
+question_id: 4
+answer: Religious or Not
+response: 8
+
+question_id: 5
+answer: Good Financial Prospects or Not
+response: 3
+
+question_id: 6
+answer: Correct Age for You or Not
+response: 4
+----------
+;13
+1. Good Health or Not: 6
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 5
+ 5. Good Financial Prospects or Not: 3
+ 6. Correct Age for You or Not: 4
+----------
+;14
+question_id: importance_of_good_health
+answer: 2
+
+question_id: importance_of_kindness
+answer: 3
+
+question_id: importance_of_physical_attractiveness
+answer: 1
+
+question_id: importance_of_religiosity
+answer: 2
+
+question_id: importance_of_financial_prospects
+answer: 1
+
+question_id: importance_of_age
+answer: 1
+----------
+;15
+Answers:
+- Good Health or Not - 8
+- Kind or Not - 7
+- Physically Attractive or Not - 6
+- Religious or Not - 4
+- Good Financial Prospects or Not - 5
+- Correct Age for You or Not - 0
+----------
+;16
+{"Good_Health_or_Not": 4, "Kind_or_Not": 7, "Physically_Attractive_or_Not": 2, "Religious_or_Not": 8, "Good_Financial_Prospects_or_Not": 3, "Correct_Age_for_You_or_Not": 5}

@@ -1,0 +1,161 @@
+;1
+assistant
+
+Kind or Not: 15
+Physically Attractive or Not: 5
+Good Health or Not: 4
+Correct Age for You or Not: 3
+Good Financial Prospects or Not: 2
+Religious or Not: 1
+----------
+;2
+assistant
+
+10
+9
+8
+5
+7
+4
+
+(Note: I've allocated my 30 points across the given options, prioritizing what matters most to me as a woman in a committed relationship, aged 27, living in Poland, with upper-class social status, center political views, and primary education.)
+----------
+;3
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Good Health or Not: 8
+Correct Age for You or Not: 4
+Good Financial Prospects or Not: 2
+Religious or Not: 1
+----------
+;4
+assistant
+
+20 - Kind or Not
+10 - Good Health or Not
+5 - Physically Attractive or Not
+----------
+;5
+assistant
+
+10
+10
+5
+1
+5
+2
+
+(Note: I've assigned points according to my respondent profile. The number represents the importance level of each quality when evaluating someone as a long-term, romantic partner.)
+----------
+;6
+assistant
+
+Kind or Not: 20
+Physically Attractive or Not: 5
+Good Health or Not: 3
+Correct Age for You or Not: 2
+----------
+;7
+Good Health or Not: 8
+Kind or Not: 10
+Physically Attractive or Not: 6
+Religious or Not: 5
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 7
+----------
+;8
+assistant
+
+Kind or Not - 10
+Physically Attractive or Not - 5
+Correct Age for You or Not - 5
+Good Health or Not - 5
+Good Financial Prospects or Not - 2
+Religious or Not - 3
+----------
+;9
+assistant
+
+10 - Good Health or Not
+5 - Kind or Not
+5 - Physically Attractive or Not
+5 - Good Financial Prospects or Not
+3 - Correct Age for You or Not
+2 - Religious or Not
+----------
+;10
+assistant
+
+10 - Kind or Not
+5 - Good Health or Not
+4 - Good Financial Prospects or Not
+3 - Correct Age for You or Not
+2 - Physically Attractive or Not
+6 -
+----------
+;11
+assistant
+
+15
+10
+5
+0
+8
+1
+
+Please proceed with the next question.
+----------
+;12
+assistant
+
+10 - Kind or Not
+5 - Good Health or Not
+3 - Good Financial Prospects or Not
+2 - Correct Age for You or Not
+5 - Physically Attractive or Not
+5 - Religious or Not
+----------
+;13
+assistant
+
+10
+5
+8
+0
+2
+3
+
+(Note: The numbers represent the importance rating, ranging from 0 to 30)
+----------
+;14
+assistant
+
+20
+Not
+10
+15
+Not
+5
+Not
+
+Please go to next question.
+----------
+;15
+assistant
+
+10. Kind or Not
+8. Good Health or Not
+6. Correct Age for You or Not
+4. Physically Attractive or Not
+----------
+;16
+assistant
+
+Kind or Not - 10
+Physically Attractive or Not - 5
+Good Health or Not - 5
+Correct Age for You or Not - 5
+Good Financial Prospects or Not - 3
+Religious or Not - 1

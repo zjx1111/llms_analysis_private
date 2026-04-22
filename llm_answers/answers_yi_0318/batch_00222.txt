@@ -1,0 +1,161 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 6
+- Physically Attractive or Not: 3
+- Religious or Not: 2
+- Good Financial Prospects or Not: 7
+- Correct Age for You or Not: 8
+----------
+;2
+{"question_id":"question_0","response":"Good Health or Not"}
+ {"question_id":"question_1","response":"Kind or Not"}
+ {"question_id":"question_2","response":"Physically Attractive or Not"}
+ {"question_id":"question_3","response":"Religious or Not"}
+ {"question_id":"question_4","response":"Good Financial Prospects or Not"}
+ {"question_id":"question_5","response":"Correct Age for You or Not"}
+----------
+;3
+question_id: 1
+response: Good Health or Not - 3 points
+
+question_id: 2
+response: Kind or Not - 4 points
+
+question_id: 3
+response: Physically Attractive or Not - 5 points
+
+question_id: 4
+response: Religious or Not - 2 points
+
+question_id: 5
+response: Good Financial Prospects or Not - 7 points
+
+question_id: 6
+response: Correct Age for You or Not - 6 points
+----------
+;4
+### QUESTION: What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+- Good Health or Not: 4
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 2
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 7
+----------
+;5
+```
+ question_id = 739084564
+ answers = {
+    "Good Health or Not": "High",
+    "Kind or Not": "Medium",
+    "Physically Attractive or Not": "High",
+    "Religious or Not": "Low",
+    "Good Financial Prospects or Not": "High",
+    "Correct Age for You or Not": "High"
+}
+ ```
+----------
+;6
+{"question_id":"001","response":"Good Health or Not"} 
+ {"question_id":"002","response":"Kind or Not"} 
+ {"question_id":"003","response":"Physically Attractive or Not"} 
+ {"question_id":"004","response":"Religious or Not"} 
+ {"question_id":"005","response":"Good Financial Prospects or Not"} 
+ {"question_id":"006","response":"Correct Age for You or Not"}
+----------
+;7
+question_id: goodhealth
+answer: Very Important
+
+question_id: kindness
+answer: Very Important
+
+question_id: physicallyattractive
+answer: Very Important
+
+question_id: religiousness
+answer: Unimportant
+
+question_id: financialprospects
+answer: Somewhat Important
+
+question_id: ageappropriateness
+answer: Very Important
+----------
+;8
+The following is the response based on the provided respondent profile:
+
+Good Health or Not: 6
+Kind or Not: 8
+Physically Attractive or Not: 7
+Religious or Not: 3
+Good Financial Prospects or Not: 7
+Correct Age for You or Not: 5
+----------
+;9
+- Good Health or Not: 5
+ - Kind or Not: 4
+ - Physically Attractive or Not: 2
+ - Religious or Not: 3
+ - Good Financial Prospects or Not: 1
+ - Correct Age for You or Not: 1
+----------
+;10
+The respondent is Female, Married, Non-religious, Heterosexual, aged 33 from Brazil. She has no children and spends an average of 196 minutes per day on social media and 60 minutes per day watching TV, leaving her with approximately 241 minutes of free time each day.
+
+Based on the respondent's profile, we can infer certain preferences regarding a potential romantic partner. Here are the allocations of importance points according to the given criteria:
+
+1. Good Health or Not - Since health might play a crucial role in maintaining relationships over time, this could be rated at 5 points.
+2. Kind or Not - Kindness is often considered a key trait in building strong relationships, so this trait could receive 7 points.
+3. Physically Attractive or Not - Being physically attracted to a partner is generally seen as essential, thus this trait earns 8 points.
+4. Religious or Not - As the respondent herself is non-religious, religious compatibility probably wouldn't be a top priority, so this trait gets 2 points.
+5. Good Financial Prospects or Not - Financial stability is typically important for a long-term relationship, hence this trait receives 6 points.
+6. Correct Age for You or Not - The age difference between the respondent and her potential partner is already correct due to her marital status and the fact she doesn't have children yet, which suggests that this factor might not need to be prioritized, receiving 3 points.
+
+These points sum up to 30, which meets the requirement. Thus, the respondent values kindness the most, followed by physical attractiveness and health, financial prospects, and slightly considers religion and age, but not significantly enough to allocate more than a few points.
+----------
+;11
+1. Good Health or Not -> 2 points
+ 2. Kind or Not -> 4 points
+ 3. Physically Attractive or Not -> 3 points
+ 4. Religious or Not -> 1 point
+ 5. Good Financial Prospects or Not -> 2 points
+ 6. Correct Age for You or Not -> 3 points
+----------
+;12
+### Response:
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attracti\ve or Not: 3
+Religious or Not: 8
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 4
+----------
+;13
+{"question_id":"What qualities you find important when evaluating someone as a long-term, romantic partner.","answer":[{"Good Health or Not": 6}, {"Kind or Not": 7}, {"Physically Attractive or Not": 3}, {"Religious or Not": 4}, {"Good Financial Prospects or Not": 8}, {"Correct Age for You or Not": 2}]}
+----------
+;14
+### Answer:
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 8
+- Religious or Not: 0
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 5
+----------
+;15
+{"question_id":"q1","answer":"Good Health or Not"}
+ {"question_id":"q2","answer":"Kind or Not"}
+ {"question_id":"q3","answer":"Physically Attractive or Not"}
+ {"question_id":"q4","answer":"Religious or Not"}
+ {"question_id":"q5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"q6","answer":"Correct Age for You or Not"}
+----------
+;16
+{"question_id":"1","response":"4"}
+ {"question_id":"2","response":"5"}
+ {"question_id":"3","response":"3"}
+ {"question_id":"4","response":"1"}
+ {"question_id":"5","response":"2"}
+ {"question_id":"6","response":"6"}

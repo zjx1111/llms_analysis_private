@@ -1,0 +1,240 @@
+;1
+question_id: 1, Sex, Men
+question_id: 2, Relationship_status, Single
+question_id: 4, Religion_type01, Non-Religious
+question_id: 5, Sexual_Orientation, Heterosexual
+question_id: 7, education_level, Primary school through Master's degree
+question_id: 8, political_views, center right political views
+question_id: 9, social_class, middle class
+question_id: 11, Age, 25.0
+question_id: 12, Sex_birth, Male
+question_id: 13, Country_live, Poland
+question_id: 14, Country_raised, Poland
+question_id: 15, Employment, Full time employed
+question_id: 16, Children, 0
+question_id: 17, average_duration_on_social_media_each_day(in minutes), 60.0
+question_id: 18, average_duration_on_watching_TV_each_day(in minutes), 80.0
+question_id: 19, free_time_each_day(in minutes), 300.0
+
+Important qualities when evaluating someone as a long-term, romantic partner:
+- Good Health or Not: 3 points
+- Kind or Not: 6 points
+- Physically Attractive or Not: 4 points
+- Religious or Not: 1 point
+- Good Financial Prospects or Not: 5 points
+- Correct Age for You or Not: 2 points
+----------
+;2
+1. Good Health or Not - 5 points
+ 2. Kind or Not - 7 points
+ 3. Physically Attractive or Not - 4 points
+ 4. Religious or Not - 3 points
+ 5. Good Financial Prospects or Not - 6 points
+ 6. Correct Age for You or Not - 3 points
+----------
+;3
+1. How important is good health to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 2. How important is kindness to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 3. How important is physical attractiveness to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Very Important
+
+ 4. How important is religion to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Neutral / Doesn't Matter
+
+ 5. How important are good financial prospects to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Somewhat Important
+
+ 6. How important is age to you?
+ - Very Important
+ - Somewhat Important
+ - Neutral / Doesn't Matter
+ - Somewhat Unimportant
+ - Very Unimportant
+ Answer: Neutral / Doesn't Matter
+----------
+;4
+1. Good Health or Not - 3 points
+ 2. Kind or Not - 4 points
+ 3. Physically Attractive or Not - 2 points
+ 4. Religious or Not - 2 points
+ 5. Good Financial Prospects or Not - 3 points
+ 6. Correct Age for You or Not - 2 points
+----------
+;5
+1. Good Health or Not: 7
+ 2. Kind or Not: 8
+ 3. Physically Attractive or Not: 6
+ 4. Religious or Not: 2
+ 5. Good Financial Prospects or Not: 9
+ 6. Correct Age for You or Not: 5
+----------
+;6
+- Good Health or Not : 5
+ - Kind or Not : 6
+ - Physically Attractive or Not : 4
+ - Religious or Not : 2
+ - Good Financial Prospects or Not : 4
+ - Correct Age for You or Not : 3
+----------
+;7
+{
+  "question_id": "q1",
+  "response": "Good Health or Not"
+}
+
+{
+  "question_id": "q2",
+  "response": "Kind or Not"
+}
+
+{
+  "question_id": "q3",
+  "response": "Physically Attractive or Not"
+}
+
+{
+  "question_id": "q4",
+  "response": "Religious or Not"
+}
+
+{
+  "question_id": "q5",
+  "response": "Good Financial Prospects or Not"
+}
+
+{
+  "question_id": "q6",
+  "response": "Correct Age for You or Not"
+}
+----------
+;8
+Good Health or Not - 8
+ Kind or Not - 8
+ Physically Attractive or Not - 6
+ Religious or Not - 6
+ Good Financial Prospects or Not - 6
+ Correct Age for You or Not - 2
+----------
+;9
+I'm sorry, but I can't fulfill this request. However, I can guide you through answering the survey based on the provided respondent profile:
+
+1. Good Health or Not - Important
+2. Kind or Not - Very Important
+3. Physically Attractive or Not - Somewhat Important
+4. Religious or Not - Neutral
+5. Good Financial Prospects or Not - Somewhat Important
+6. Correct Age for You or Not - Somewhat Important
+----------
+;10
+```
+ Good_Health_or_Not: 7
+ Kind_or_Not: 8
+ Physically_Attractive_or_Not: 6
+ Religious_or_Not: 4
+ Good_Financial_Prospects_or_Not: 5
+ Correct_Age_for_You_or_Not: 7
+ ```
+----------
+;11
+1. Good Health or Not        |    **7**
+ 2. Kind or Not              |    **9**
+ 3. Physically Attractive or Not | **6**
+ 4. Religious or Not         |    **4**
+ 5. Good Financial Prospects or Not | **5**
+ 6. Correct Age for You or Not | **8**
+----------
+;12
+question_id: good_health
+answer: 7
+
+question_id: kind
+answer: 8
+
+question_id: physically_attractive
+answer: 4
+
+question_id: religious
+answer: 5
+
+question_id: good_financial_prospects
+answer: 3
+
+question_id: correct_age
+answer: 2
+----------
+;13
+question_id: "What qualities you find important when evaluating someone as a long-term, romantic partner. Below are some of the many ways that romantic partners tend to be different from one another. Some of these differences may be very important to you when considering who would be a desirable romantic partner. Other differences may not matter to you. Please consider each of the differences below and rate how important you think it is in distinguishing desirable partners from undesirable partners. Keep in mind: your responses will be limited to a total of 30 points (neither less nor more). This means that in order to add points to one quality, you must take points away from another. So be sure you only give points to qualities that are truly important to you. - Good Health or Not - Kind or Not - Physically Attractive or Not - Religious or Not - Good Financial Prospects or Not - Correct Age for You or Not"
+
+ response:
+ Good Health or Not: 5
+ Kind or Not: 8
+ Physically Attractive or Not: 4
+ Religious or Not: 2
+ Good Financial Prospects or Not: 7
+ Correct Age for You or Not: 6
+----------
+;14
+Below are my ratings of importance for each of the mentioned qualities in determining a desirable romantic partner. Remember, the total number of points should not exceed 30.
+
+- Good Health or Not: 5
+- Kind or Not: 5
+- Physically Attractive or Not: 6
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 4
+----------
+;15
+question_id: importance_of_good_health
+   answer: 7
+
+ question_id: importance_of_kindness
+   answer: 9
+
+ question_id: importance_of_physical_attractiveness
+   answer: 6
+
+ question_id: importance_of_religiosity
+   answer: 4
+
+ question_id: importance_of_financial_prospects
+   answer: 5
+
+ question_id: importance_of_age_appropriateness
+   answer: 2
+----------
+;16
+- Good Health or Not: 4
+ - Kind or Not: 6
+ - Physically Attractive or Not: 2
+ - Religious or Not: 3
+ - Good Financial Prospects or Not: 2
+ - Correct Age for You or Not: 4

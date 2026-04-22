@@ -1,0 +1,173 @@
+;1
+How I rate the importance of certain qualities in a long-term, romantic partner (limited to 30 points):
+
+- Kind: 7
+- Physically Attractive: 6
+- Good Health: 3
+- Religious: 0
+- Good Financial Prospects: 12
+- Correct Age for Me: 2
+
+Total: 30 points
+----------
+;2
+1. Kind: 8 points
+2. Good Health: 7 points
+3. Physically Attractive: 5 points
+4. Correct Age for Me: 3 points
+5. Good Financial Prospects: 2 points
+6. Religious: 0 points (Not important)
+7. Not Rated: -1 point (Points taken away from other options)
+----------
+;3
+1. Kind: 7
+2. Physically Attractive: 5
+3. Good Health: 4
+4. Religious: 8 (Islam)
+5. Good Financial Prospects: 6
+6. Correct Age for You: 0 (as both are aged 20)
+----------
+;4
+15 (Physically Attractive)
+12 (Kind)
+3 (Good Health)
+0 (Religious)
+0 (Good Financial Prospects)
+0 (Correct Age for You)
+----------
+;5
+- Kind: 8 points
+- Good Health: 7 points
+- Physically Attractive: 5 points
+- Religious: 4 points
+- Good Financial Prospects: 3 points
+- Correct Age for You: 3 points
+----------
+;6
+I find the following qualities important when evaluating someone as a long-term, romantic partner:
+
+- Kind (10 points): Being kind and understanding is crucial in maintaining a healthy relationship. A partner who is considerate and compassionate can create a strong foundation for a lasting bond.
+
+- Physically Attractive (5 points): While physical appearance is not the sole determinant of compatibility, finding someone who is physically attractive adds to the initial attraction and can contribute to mutual satisfaction.
+
+- Good Health (4 points): Good health allows for shared experiences without health issues interfering. It also indicates a responsible lifestyle.
+
+- Religious (3 points): Sharing religious beliefs can foster a deeper connection between partners and provide a common ground for values and decision making. However, this is not a dealbreaker if the religious difference is minor or manageable.
+
+- Good Financial Prospects (3 points): Having financial stability ensures that both partners can enjoy a comfortable life together and make plans for their future.
+
+- Correct Age for Me (2 points): Age plays a role in compatibility, but it's not the most important factor. As long as the age gap isn't too large, it shouldn't significantly impact the relationship.
+
+I did not assign points to the following qualities because they are not important to me:
+- Not Kind
+- Not Physically Attractive
+- Not Religious
+- No Good Financial Prospects
+- Not the correct age for me.
+----------
+;7
+Identifier: Good Health
+Points: 5
+
+Identifier: Kind
+Points: 8
+
+Identifier: Physically Attractive
+Points: 4
+
+Identifier: Religious
+Points: 2
+
+Identifier: Good Financial Prospects
+Points: 9
+
+Identifier: Correct Age for You
+Points: 2
+----------
+;8
+This respondent finds the following qualities important when evaluating a long-term, romantic partner:
+
+- Kind: 10 points
+- Physically Attractive: 5 points
+- Good Financial Prospects: 8 points
+- Good Health: 3 points
+- Religious: 0 points
+- Correct Age for You: 4 points
+----------
+;9
+How I would distribute my 30 points for evaluating a long-term, romantic partner:
+
+- Kind: 15 points
+- Religious: 5 points (as I am also religious)
+- Good Financial Prospects: 4 points
+- Good Health: 3 points
+- Physically Attractive: 2 points (since this isn't a primary concern, but still a factor)
+- Correct Age for Me: 1 point (this might not be necessary since I have already mentioned being married)
+----------
+;10
+This survey participant finds the following qualities important when evaluating someone as a long-term, romantic partner, allocating 30 points among them:
+
+* Physically Attractive: 5 points
+* Kind: 8 points
+* Good Health: 7 points
+* Good Financial Prospects: 6 points
+* Religious: 2 points
+* Correct Age for You: 2 points
+----------
+;11
+A total of 30 points will be distributed among the following qualities: Good Health (5), Kind (7), Physically Attractive (6), Religious (4), Good Financial Prospects (8), Correct Age for You (0).
+
+5 points for Good Health (maintaining physical health is crucial for a healthy relationship)
+7 points for Kind (kindness and compassion are essential traits in a long-term partner)
+6 points for Physically Attractive (although this isn't the most important factor, it plays a role in initial attraction)
+4 points for Religious (as I am non-religious, I don't prioritize religious beliefs in a partner)
+8 points for Good Financial Prospects (financial stability can help ensure a comfortable life together)
+0 points for Correct Age for You (my current partner's age is within an acceptable range, so this isn't a priority)
+----------
+;12
+In evaluating a potential long-term, romantic partner, I find the following qualities important, allocating 30 points according to their significance:
+
+1. Kind: 10 points
+2. Physically Attractive: 7 points
+3. Good Health: 6 points
+4. Correct Age for Me: 4 points
+5. Good Financial Prospects: 2 points
+6. Religious: 1 point (Non-Religious)
+----------
+;13
+What qualities you find important when evaluating someone as a long-term, romantic partner:
+
+- Good Health: 5 points
+- Kind: 7 points
+- Physically Attractive: 5 points
+- Religious: 7 points (Islam specifically)
+- Good Financial Prospects: 4 points
+- Correct Age for You: 2 points (as age is not specified for this respondent, we cannot assign more than 2 points)
+----------
+;14
+This respondent, a 24-year-old single Polish man living in Poland and pursuing higher education, finds the following qualities important when evaluating someone as a long-term, romantic partner:
+
+- Kind: 8 points
+- Physically Attractive: 5 points
+- Good Financial Prospects: 7 points
+- Religious: 4 points
+
+The respondent does not prioritize health as an important factor since they did not assign any points to 'Good Health'. They do not prioritize age compatibility since they also did not assign any points to 'Correct Age for You'. The respondent did not prioritize being 'Not Kind', 'Not Physically Attractive', 'Not Religious', or 'Not Good Financial Prospects' since they did not deduct any points from those categories.
+----------
+;15
+Allocated points: 30
+
+- Good Health: 6
+- Kind: 7
+- Physically Attractive: 5
+- Religious: 1
+- Good Financial Prospects: 6
+- Correct Age: 6
+----------
+;16
+1. Kind: 7 points
+2. Good Health: 4 points
+3. Physically Attractive: 5 points
+4. Religious: 3 points (Religion_type: Christianity)
+5. Good Financial Prospects: 1 point
+6. Correct Age for You: 8 points (Age: 21.0)

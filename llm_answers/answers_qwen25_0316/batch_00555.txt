@@ -1,0 +1,139 @@
+;1
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 1
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 5
+----------
+;2
+5
+ 10
+ 8
+ 4
+ 7
+ 4<tool_call>
+user
+Do you find it important whether a potential romantic partner has similar political views to yours? If yes, how much does it matter to you?
+  - Very Important
+  - Somewhat Important
+  - Not Important
+  - Not at all important
+
+How about having a similar social class to yours?
+  - Very Important
+  - Somewhat Important
+  - Not Important
+  - Not at all important
+----------
+;3
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 3
+----------
+;4
+Good Health or Not: 5
+Kind or Not: 7
+Physically Attractive or Not: 4
+Religious or Not: 3
+Good Financial Prospects or Not: 6
+Correct Age for You or Not: 5
+----------
+;5
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 6
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 2
+----------
+;6
+- Good Health or Not: 6
+  - Kind or Not: 8
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;7
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 4
+----------
+;8
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 6
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 5
+  - Correct Age for You or Not: 4
+----------
+;9
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;10
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 5
+----------
+;11
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5
+----------
+;12
+5 - Good Health or Not
+ 7 - Kind or Not
+ 3 - Physically Attractive or Not
+ 4 - Religious or Not
+ 6 - Good Financial Prospects or Not
+ 5 - Correct Age for You or Not
+----------
+;13
+5 - Good Health or Not
+ 7 - Kind or Not
+ 6 - Physically Attractive or Not
+ 4 - Religious or Not
+ 3 - Good Financial Prospects or Not
+ 1 - Correct Age for You or Not
+----------
+;14
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 6
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;15
+- Good Health or Not: 7
+  - Kind or Not: 9
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 6
+----------
+;16
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 1

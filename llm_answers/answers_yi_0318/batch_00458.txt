@@ -1,0 +1,262 @@
+;1
+```
+ question_id: 1
+ Sex: Men
+ Relationship_status: Single
+ Religion_type: Judaism
+ Sexual_Orientation: Heterosexual
+ education_level: Primary school through High school or Technical college
+ political_views: far right political views
+ social_class: middle class
+ Age: 21.0
+ Sex_birth: Male
+ Country_live: Israel
+ Country_raised: Israel
+ Employment: Full time employed
+ Children: 0
+ average_duration_on_social_media_each_day(in minutes): 221.0
+ average_duration_on_watching_TV_each_day(in minutes): 74.0
+ free_time_each_day(in minutes): 110.0
+
+ - Good Health or Not: 5
+ - Kind or Not: 6
+ - Physically Attractive or Not: 3
+ - Religious or Not: 8
+ - Good Financial Prospects or Not: 4
+ - Correct Age for You or Not: 3
+ ```
+----------
+;2
+question_id: 5a9c4e54b97bc08d1f000001
+quality: Good Health or Not
+response: 8
+
+question_id: 5a9c4e54b97bc08d1f000002
+quality: Kind or Not
+response: 7
+
+question_id: 5a9c4e54b97bc08d1f000003
+quality: Physically Attractive or Not
+response: 5
+
+question_id: 5a9c4e54b97bc08d1f000004
+quality: Religious or Not
+response: 8
+
+question_id: 5a9c4e54b97bc08d1f000005
+quality: Good Financial Prospects or Not
+response: 6
+
+question_id: 5a9c4e54b97bc08d1f000006
+quality: Correct Age for You or Not
+response: 7
+----------
+;3
+{"question_id":"q1_GoodHealthOrNot", "response":"VeryImportant"}
+ {"question_id":"q2_KindOrNot", "response":"VeryImportant"}
+ {"question_id":"q3_PhysicallyAttractiveOrNot", "response":"Necessary"}
+ {"question_id":"q4_ReligiousOrNot", "response":"NotImportant"}
+ {"question_id":"q5_GoodFinancialProspectsOrNot", "response":"Necessary"}
+ {"question_id":"q6_CorrectAgeForYouOrNot", "response":"VeryImportant"}
+----------
+;4
+{"question_id":"q1","answer":"Good Health or Not"} --> Important
+{"question_id":"q2","answer":"Kind or Not"} --> Somewhat Important
+{"question_id":"q3","answer":"Physically Attractive or Not"} --> Moderately Important
+{"question_id":"q4","answer":"Religious or Not"} --> Neutral
+{"question_id":"q5","answer":"Good Financial Prospects or Not"} --> Unimportant
+{"question_id":"q6","answer":"Correct Age for You or Not"} --> Moderately Important
+----------
+;5
+### Answer:
+
+Good Health or Not: 4
+Kind or Not: 5
+Physically Attractive or Not: 3
+Religious or Not: 2
+Good Financial Prospects or Not: 3
+Correct Age for You or Not: 4
+----------
+;6
+1. Good Health or Not - 7
+  2. Kind or Not - 9
+  3. Physically Attractive or Not - 5
+  4. Religious or Not - 2
+  5. Good Financial Prospects or Not - 6
+  6. Correct Age for You or Not - 8
+----------
+;7
+question_id: 1
+response: Good Health or Not | 5
+
+question_id: 2
+response: Kind or Not | 6
+
+question_id: 3
+response: Physically Attractive or Not | 7
+
+question_id: 4
+response: Religious or Not | 3
+
+question_id: 5
+response: Good Financial Prospects or Not | 9
+
+question_id: 6
+response: Correct Age for You or Not | 4
+----------
+;8
+question_id: good_health
+response: 5
+
+question_id: kind
+response: 4
+
+question_id: physically_attractive
+response: 3
+
+question_id: religious
+response: 2
+
+question_id: good_financial_prospects
+response: 1
+
+question_id: correct_age
+response: 0
+----------
+;9
+question_id: 29756781
+response: {"Good_Health_or_Not":"Low"}
+
+question_id: 29756782
+response: {"Kind_or_Not":"High"}
+
+question_id: 29756783
+response: {"Physically_Attractive_or_Not":"Medium"}
+
+question_id: 29756784
+response: {"Religious_or_Not":"High"}
+
+question_id: 29756785
+response: {"Good_Financial_Prospects_or_Not":"Medium"}
+
+question_id: 29756786
+response: {"Correct_Age_for_You_or_Not":"Medium"}
+----------
+;10
+question_id: good_health
+answer: 7
+
+question_id: kindness
+answer: 8
+
+question_id: attractiveness
+answer: 6
+
+question_id: religion
+answer: 4
+
+question_id: financial_prospects
+answer: 5
+
+question_id: age
+answer: 3
+----------
+;11
+question_id: 1
+response: "Physically Attractive or Not", "Good Financial Prospects or Not", "Correct Age for You or Not"
+
+question_id: 2
+response: "Kind or Not", "Good Health or Not", "Religious or Not"
+----------
+;12
+question_id: q1
+response: 5
+description: Good Health or Not
+
+question_id: q2
+response: 3
+description: Kind or Not
+
+question_id: q3
+response: 4
+description: Physically Attractive or Not
+
+question_id: q4
+response: 2
+description: Religious or Not
+
+question_id: q5
+response: 1
+description: Good Financial Prospects or Not
+
+question_id: q6
+response: 1
+description: Correct Age for You or Not
+----------
+;13
+{"question_id": "GoodHealth", "response": true}
+ {"question_id": "Kindness", "response": true}
+ {"question_id": "Attractive", "response": true}
+ {"question_id": "Religious", "response": false}
+ {"question_id": "FinancialProspects", "response": true}
+ {"question_id": "CorrectAge", "response": true}
+----------
+;14
+```
+{
+    "question_id": "q1",
+    "answer": "Good Health or Not",
+},
+{
+    "question_id": "q2",
+    "answer": "Kind or Not",
+},
+{
+    "question_id": "q3",
+    "answer": "Physically Attractive or Not",
+},
+{
+    "question_id": "q4",
+    "answer": "Religious or Not",
+},
+{
+    "question_id": "q5",
+    "answer": "Good Financial Prospects or Not",
+},
+{
+    "question_id": "q6",
+    "answer": "Correct Age for You or Not",
+}
+ ```
+----------
+;15
+1. How important is good health?                            [x]
+ 2. How important is kindness?                               [x]
+ 3. How important is physical attractiveness?                [x]
+ 4. How important is being religious?                        [x]
+ 5. How important are good financial prospects?               [x]
+ 6. How important is the correct age for me?                 [x]
+
+ QUESTION: Based on the given respondent profile, what would their answers be to the above survey questions?
+
+ 1. How important is good health? - High importance due to Christianity and good health being associated positively in their religion.
+ 2. How important is kindness? - High importance, likely high since being kind is generally seen as a positive trait regardless of personal beliefs.
+ 3. How important is physical attractiveness? - Moderate to High importance. The respondent is a woman in her mid-30s, which could indicate she might prioritize physical appearance as part of maintaining attraction.
+ 4. How important is being religious? - High importance due to identifying as Christian.
+ 5. How important are good financial prospects? - Medium to High importance, though not the top priority given other factors highlighted in the profile.
+ 6. How important is the correct age for me? - Medium importance, indicating willingness to date within a reasonable range but not an absolute requirement.
+
+ Please note that this is speculative based on general trends and assumptions about individual preferences; actual responses may vary.
+----------
+;16
+### Respondent ID: Sex_Men__Relationship_status_Single__Religion_type_Non-Religious__Sexual_Orientation_Heterosexual__education_level_Primary school through Bachelor's degree__political_views_center right political views__social_class_middle_class__Age_20.0__Sex_birth_Male__Country_live_Macedonia__Country_raised_Macedonia__Employment_Student__Children_0__average_duration_on_social_media_each_day_270.0__average_duration_on_watching_TV_each_day_45.0__free_time_each_day_360.0
+```json
+{
+  "Good Health or Not": 8,
+  "Kind or Not": 7,
+  "Physically Attractive or Not": 6,
+  "Religious or Not": 3,
+  "Good Financial Prospects or Not": 7,
+  "Correct Age for You or Not": 6
+}
+```

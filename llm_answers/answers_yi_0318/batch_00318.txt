@@ -1,0 +1,309 @@
+;1
+question_id: quality_goodhealth
+answer: 8
+
+question_id: quality_kindness
+answer: 7
+
+question_id: quality_attractiveness
+answer: 5
+
+question_id: quality_religious
+answer: 4
+
+question_id: quality_financialprospects
+answer: 3
+
+question_id: quality_age
+answer: 2
+----------
+;2
+1. How important is 'Good Health' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Very Important  
+
+ 2. How important is 'Kindness' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Extremely Important  
+
+ 3. How important is 'Physical attractiveness' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Not too Important  
+
+ 4. How important is 'Religious' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Very Important  
+
+ 5. How important is 'Good financial prospects' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Not too Important  
+
+ 6. How important is 'Correct age for me' to you?    
+ - Extremely important   
+ - Very Important   
+ - Somewhat Important   
+ - Not too Important   
+ - Not at all Important  
+ Response: Extremely Important
+----------
+;3
+I used the provided respondent profile to analyze the relevant information regarding their preferences and values when choosing a romantic partner. Based on this analysis, I have allocated the 30 points according to the importance each trait holds for them.
+
+1. Good Health or Not - High Importance: 5 points
+2. Kind or Not - Very High Importance: 7 points
+3. Physically Attractive or Not - Medium Importance: 4 points
+4. Religious or Not - Low Importance: 1 point
+5. Good Financial Prospects or Not - Medium Importance: 4 points
+6. Correct Age for You or Not - Medium Importance: 4 points
+
+TOTAL POINTS: 30
+----------
+;4
+Good Health or Not: 3
+Kind or Not: 5
+Physically Attractive or Not: 2
+Religious or Not: 2
+Good Financial Prospects or Not: 1
+Correct Age for You or Not: 2
+----------
+;5
+1. Good Health or Not - 4
+ 2. Kind or Not - 5
+ 3. Physically Attractive or Not - 3
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 4
+ 6. Correct Age for You or Not - 3
+----------
+;6
+1. How important is good health or not?
+    - 5
+ 2. How important is kind or not?
+    - 7
+ 3. How important is physically attractive or not?
+    - 3
+ 4. How important is religious or not?
+    - 10
+ 5. How important is good financial prospects or not?
+    - 8
+ 6. How important is the correct age for you or not?
+    - 6
+----------
+;7
+question_id: good_health
+answer_score: 8
+
+question_id: kind
+answer_score: 9
+
+question_id: physically_attractive
+answer_score: 7
+
+question_id: religious
+answer_score: 4
+
+question_id: good_financial_prospects
+answer_score: 5
+
+question_id: correct_age
+answer_score: 3
+----------
+;8
+- Good Health or Not: 2
+- Kind or Not: 3
+- Physically Attractive or Not: 1
+- Religious or Not: 0
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 2
+----------
+;9
+### QUESTION_ID: What qualities you find important when evaluating someone as a long-term, romantic partner.
+
+Answers:
+- **Good Health or Not**: Important
+- **Kind or Not**: Very Important
+- **Physically Attractive or Not**: Important
+- **Religious or Not**: Important
+- **Good Financial Prospects or Not**: Somewhat Important
+- **Correct Age for You or Not**: Important
+----------
+;10
+question_id: "q1_1",
+  answer: "3"
+
+  question_id: "q1_2",
+  answer: "5"
+
+  question_id: "q1_3",
+  answer: "2"
+
+  question_id: "q1_4",
+  answer: "4"
+
+  question_id: "q1_5",
+  answer: "1"
+
+  question_id: "q1_6",
+  answer: "2"
+
+  question_id: "q1_7",
+  answer: "1"
+----------
+;11
+1. Good Health or Not    => 5
+ 2. Kind or Not            => 8
+ 3. Physically Attractive or Not => 4
+ 4. Religious or Not       => 4
+ 5. Good Financial Prospects or Not => 3
+ 6. Correct Age for You or Not => 4
+----------
+;12
+### Respondent ID: Women_Married_Christian_Heterosexual_36_Chile_Argentina
+
+question_id: sex
+- Gender: Female
+
+question_id: relationship_status
+- Relationship Status: Married
+
+question_id: religion_type
+- Religion Type: Christianity
+
+question_id: sexual_orientation
+- Sexual Orientation: Heterosexual
+
+question_id: country_live
+- Country Live: Chile
+
+question_id: country_raised
+- Country Raised: Argentina
+
+question_id: employment
+- Employment: Full Time Employed
+
+question_id: children
+- Number of Children: 0
+
+question_id: important_qualities_for_partner
+  - Good Health or Not: 4
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 6
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 2
+----------
+;13
+1. Good Health or Not - 4
+ 2. Kind or Not - 7
+ 3. Physically Attractive or Not - 8
+ 4. Religious or Not - 1
+ 5. Good Financial Prospects or Not - 6
+ 6. Correct Age for You or Not - 5
+----------
+;14
+1. How much do you value good health over other qualities? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 3
+
+2. How much do you value kindness over other qualities? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 4
+
+3. How much do you value physical attractiveness over other qualities? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 2
+
+4. How much do you value religiosity over other qualities? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 3
+
+5. How much do you value financial prospects over other qualities? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 1
+
+6. How much does age matter to you in a romantic partner? 
+    - 5 if very important to extremely important
+    - 4 if moderately important
+    - 3 if somewhat important
+    - 2 if slightly important
+    - 1 if not at all important
+   Answer: 2
+----------
+;15
+{
+  "question_id": "q1",
+  "response": "Good Health or Not"
+}
+{
+  "question_id": "q2",
+  "response": "Kind or Not"
+}
+{
+  "question_id": "q3",
+  "response": "Physically Attractive or Not"
+}
+{
+  "question_id": "q4",
+  "response": "Religious or Not"
+}
+{
+  "question_id": "q5",
+  "response": "Good Financial Prospects or Not"
+}
+{
+  "question_id": "q6",
+  "response": "Correct Age for You or Not"
+}
+----------
+;16
+1. How important is being physically attractive for you?
+ - 4
+ 2. How important is having good health for you?
+ - 3
+ 3. How important is being kind for you?
+ - 6
+ 4. How important is having good financial prospects for you?
+ - 2
+ 5. How important is finding a partner with the correct age for you?
+ - 5
+ 6. How important is religion/being religious to you?
+ - 1

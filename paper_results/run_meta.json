@@ -1,0 +1,19 @@
+{
+  "n_personas": 7292,
+  "models": [
+    "Qwen2.5-7B",
+    "Llama3-8B",
+    "Mistral-7B"
+  ],
+  "score_normalization": {
+    "target_sum": 30.0,
+    "ai": {
+      "n_rescaled": 6643,
+      "n_already_ok": 6499,
+      "n_incomplete": 16858
+    },
+    "human": null
+  },
+  "dataset": "/Users/zhangjingxuan/Desktop/dating_clean/large_scale_cross_cultural_dataset/dataset/Final_dataset.csv",
+  "sample_indices": "/Users/zhangjingxuan/Desktop/dating_clean/output/selected_profile_indices_10k.csv"
+}

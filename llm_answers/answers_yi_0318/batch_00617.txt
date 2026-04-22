@@ -1,0 +1,227 @@
+;1
+question_id: good_health_importance
+Answer: 5
+
+question_id: kindness_importance
+Answer: 6
+
+question_id: physical_attractiveness_importance
+Answer: 3
+
+question_id: religion_importance
+Answer: 4
+
+question_id: financial_prospects_importance
+Answer: 2
+
+question_id: age_importance
+Answer: 3
+----------
+;2
+1. How important is it for someone to have good health?    
+ - 5 points
+
+ 2. How important is it for someone to be kind?    
+ - 7 points
+
+ 3. How important is it for someone to be physically attractive?    
+ - 6 points
+
+ 4. How important is it for someone to be religious?    
+ - 2 points
+
+ 5. How important is it for someone to have good financial prospects?    
+ - 5 points
+
+ 6. How important is it for someone to be the correct age for you?    
+ - 4 points
+----------
+;3
+question_id: 1
+response: Good Health or Not - 5
+question_id: 2
+response: Kind or Not - 4
+question_id: 3
+response: Physically Attractive or Not - 3
+question_id: 4
+response: Religious or Not - 2
+question_id: 5
+response: Good Financial Prospects or Not - 5
+question_id: 6
+response: Correct Age for You or Not - 3
+----------
+;4
+Question_id: 1
+ Answer: Good Health or Not - 5
+
+ Question_id: 2
+ Answer: Kind or Not - 7
+
+ Question_id: 3
+ Answer: Physically Attractive or Not - 8
+
+ Question_id: 4
+ Answer: Religious or Not - 3
+
+ Question_id: 5
+ Answer: Good Financial Prospects or Not - 6
+
+ Question_id: 6
+ Answer: Correct Age for You or Not - 4
+----------
+;5
+1. Good Health or Not - 5
+2. Kind or Not - 4
+3. Physically Attractiv
+----------
+;6
+- 5 - Good Health or Not
+- 4 - Kind or Not
+- 4 - Physically Attractivel or Not
+- 3 - Religious or Not
+- 2 - Good Financial Prospects or Not
+- 3 - Correct Age for You or Not
+----------
+;7
+1. Good Health or Not: 8
+ 2. Kind or Not: 9
+ 3. Physically Attractive or Not: 5
+ 4. Religious or Not: 2
+ 5. Good Financial Prospects or Not: 7
+ 6. Correct Age for You or Not: 6
+----------
+;8
+1. How important is "Good Health"?      
+ - Very Important (1 point)
+ - Somewhat Important (2 points)
+ - Neutral / Doesn't Matter (0 points)
+
+ 2. How important is "Kind"?       
+ - Very Important (2 points)
+ - Somewhat Important (4 points)
+ - Neutral / Doesn't Matter (0 points)
+
+ 3. How important is "Physically Attractive"?      
+ - Very Important (2 points)
+ - Somewhat Important (3 points)
+ - Neutral / Doesn't Matter (0 points)
+
+ 4. How important is "Religious"?       
+ - Very Important (2 points)
+ - Somewhat Important (3 points)
+ - Neutral / Doesn't Matter (0 points)
+
+ 5. How important is "Good Financial Prospects"?      
+ - Very Important (1 point)
+ - Somewhat Important (3 points)
+ - Neutral / Doesn't Matter (0 points)
+
+ 6. How important is "Correct Age for You"?      
+ - Very Important (2 points)
+ - Somewhat Important (4 points)
+ - Neutral / Doesn't Matter (0 points)
+----------
+;9
+I used the given respondent profile to analyze their characteristics and priorities to answer the survey questions related to what qualities they find important when evaluating someone as a long-term romantic partner. Based on their religion type (Hinduism), education level (Primary school through Bachelor's degree), relationship status (Married), sexual orientation (Heterosexual), political views (center right), social class (upper class), and children (1), here are the responses:
+
+- Good Health or Not: Yes
+- Kind or Not: Yes
+- Physically Attractive or Not: Less likely to prioritize physical attractiveness but could still consider it.
+- Religious or Not: Prioritize religiousness due to own religion (Hinduism)
+- Good Financial Prospects or Not: Yes
+- Correct Age for You or Not: Yes
+----------
+;10
+### Answer to Survey Questions ###
+
+question_id: good_health_or_not
+answer: 6
+
+question_id: kind_or_not
+answer: 7
+
+question_id: physically_attractive_or_not
+answer: 8
+
+question_id: religious_or_not
+answer: 2
+
+question_id: good_financial_prospects_or_not
+answer: 4
+
+question_id: correct_age_for_you_or_not
+answer: 3
+----------
+;11
+{"question_id":"1","answer":"Good Health or Not"}
+ {"question_id":"2","answer":"Kind or Not"}
+ {"question_id":"3","answer":"Physically Attractive or Not"}
+ {"question_id":"4","answer":"Religious or Not"}
+ {"question_id":"5","answer":"Good Financial Prospects or Not"}
+ {"question_id":"6","answer":"Correct Age for You or Not"}
+----------
+;12
+question_id: 1_1
+response: Good Health or Not - 6
+
+question_id: 1_2
+response: Kind or Not - 8
+
+question_id: 1_3
+response: Physically Attractive or Not - 7
+
+question_id: 1_4
+response: Religious or Not - 3
+
+question_id: 1_5
+response: Good Financial Prospects or Not - 9
+
+question_id: 1_6
+response: Correct Age for You or Not - 4
+----------
+;13
+question_id: goodhealth
+answer: 5
+
+question_id: kindness
+answer: 4
+
+question_id: attractiveness
+answer: 2
+
+question_id: religion
+answer: 6
+
+question_id: financialprospects
+answer: 1
+
+question_id: age
+answer: 2
+----------
+;14
+question_id: 1
+ answer: 6
+ 
+ question_id: 2
+ answer: 9
+ 
+ question_id: 3
+ answer: 4
+ 
+ question_id: 4
+ answer: 5
+ 
+ question_id: 5
+ answer: 2
+ 
+ question_id: 6
+ answer: 3
+----------
+;15
+1. Good Health or Not - 5
+ 2. Kind or Not - 7
+ 3. Physically Attractiv
+----------
+;16
+```
+ +------------------+-----------+-------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

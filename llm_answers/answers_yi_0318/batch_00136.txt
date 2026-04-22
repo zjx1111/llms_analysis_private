@@ -1,0 +1,286 @@
+;1
+question_id: good_health
+answer_score: 5
+
+question_id: kind
+answer_score: 7
+
+question_id: physically_attractive
+answer_score: 3
+
+question_id: religious
+answer_score: 1
+
+question_id: good_financial_prospects
+answer_score: 4
+
+question_id: correct_age
+answer_score: 2
+----------
+;2
+question_id: 5d6aefc9f8e9ea3e7b1ba8e6
+answer: 5d6b0000f8e9ea3e7b1ba8e7
+quality_importance: 0
+
+question_id: 5d6b0000f8e9ea3e7b1ba8e8
+answer: 5d6b003df8e9ea3e7b1ba8e9
+quality_importance: 0
+
+question_id: 5d6b003df8e9ea3e7b1ba8ea
+answer: 5d6b007af8e9ea3e7b1ba8eb
+quality_importance: 2
+
+question_id: 5d6b007af8e9ea3e7b1ba8ec
+answer: 5d6b00bbf8e9ea3e7b1ba8ed
+quality_importance: 1
+
+question_id: 5d6b00bbf8e9ea3e7b1ba8ee
+answer: 5d6b00ff8e9ea3e7b1ba8ef
+quality_importance: 1
+
+question_id: 5d6b00ff8e9ea3e7b1ba8f0
+answer: 5d6b01348e9ea3e7b1ba8f1
+quality_importance: 2
+----------
+;3
+```json
+{
+    "question_id": "q1",
+    "response": "Good Health or Not",
+    "score": 5
+},
+{
+    "question_id": "q2",
+    "response": "Kind or Not",
+    "score": 5
+},
+{
+    "question_id": "q3",
+    "response": "Physically Attractive or Not",
+    "score": 4
+},
+{
+    "question_id": "q4",
+    "response": "Religious or Not",
+    "score": 2
+},
+{
+    "question_id": "q5",
+    "response": "Good Financial Prospects or Not",
+    "score": 3
+},
+{
+    "question_id": "q6",
+    "response": "Correct Age for You or Not",
+    "score": 4
+}
+```
+----------
+;4
+```
+ {
+    "question_id": "Q01",
+    "response": "Good Health or Not",
+    "score": "2"
+}
+ ```
+----------
+;5
+1. Good Health or Not: 5
+2. Kind or Not: 4
+3. Physically Attractive or Not: 3
+4. Religious or Not: 2
+5. Good Financial Prospects or Not: 1
+6. Correct Age for You or Not: 0
+----------
+;6
+1. How important is good health to you?
+ - 5 points
+ 2. How important is kindness to you?
+ - 4 points
+ 3. How important is physical attractiveness to you?
+ - 3 points
+ 4. How important is religion to you?
+ - 5 points
+ 5. How important is having good financial prospects to you?
+ - 2 points
+ 6. How important is age appropriateness to you?
+ - 1 point
+----------
+;7
+- Good Health or Not: 5
+- Kind or Not: 5
+- Physically Attractive or Not: 4
+- Religious or Not: 3
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;8
+The respondent is female, single, non-religious, heterosexual, between 21 and 25 years old, with far left political views, middle-class status, lives in Chile, has primary through bachelor's education level, spends around 119 minutes per day on social media, 61 minutes watching TV daily, and has about 241 minutes of free time. She is a student and does not have children.
+
+Based on the respondent's profile and the survey questions, here are her answers:
+
+- Good Health or Not: Important
+- Kind or Not: Very Important
+- Physically Attractive or Not: Somewhat Important
+- Religious or Not: Unimportant
+- Good Financial Prospects or Not: Somewhat Important
+- Correct Age for You or Not: Somewhat Important
+----------
+;9
+1. How important is having good health for their romantic partners?
+ - 7 points
+ 2. How important is being kind to you?
+ - 8 points
+ 3. How important do you find physical attractiveness in a romantic partner?
+ - 7 points
+ 4. How significant is religion or religiousness to you when choosing a romantic partner?
+ - 3 points
+ 5. Do you consider financial prospects an essential aspect when selecting a romantic partner?
+ - 6 points
+ 6. How crucial is the age compatibility to you in a romantic relationship?
+ - 4 points
+----------
+;10
+1: 5 - Good Health or Not
+ 2: 5 - Kind or Not
+ 3: 5 - Physically Attractive or Not
+ 4: 0 - Religious or Not
+ 5: 0 - Good Financial Prospects or Not
+ 6: 5 - Correct Age for You or Not
+----------
+;11
+question_id: 1
+    response: 5
+  question_id: 2
+    response: 6
+  question_id: 3
+    response: 4
+  question_id: 4
+    response: 3
+  question_id: 5
+    response: 7
+  question_id: 6
+    response: 2
+----------
+;12
+question_id: good_health
+answer: Yes
+
+question_id: kindness
+answer: Yes
+
+question_id: physical_attractiveness
+answer: Yes
+
+question_id: religion
+answer: Yes
+
+question_id: financial_prospects
+answer: No
+
+question_id: age
+answer: Yes
+----------
+;13
+- Good Health or Not: 3
+- Kind or Not: 2
+- Physically Attractive or Not: 2
+- Religious or Not: 1
+- Good Financial Prospects or Not: 1
+- Correct Age for You or Not: 1
+----------
+;14
+question_id: 1
+response: "Good Health or Not", "Important"
+
+question_id: 2
+response: "Kind or Not", "Very Important"
+
+question_id: 3
+response: "Physically Attractive or Not", "Neutral"
+
+question_id: 4
+response: "Religious or Not", "Very Important"
+
+question_id: 5
+response: "Good Financial Prospects or Not", "Not Important"
+
+question_id: 6
+response: "Correct Age for You or Not", "Very Important"
+----------
+;15
+### Answer the following questions about your experience using social media platforms.
+1. How often do you use social media?
+- Frequently
+
+2. Which social media platform do you visit most often?
+- Instagram
+
+3. Do you share personal information on social media?
+- Yes
+
+4. Have you ever experienced negative consequences due to your actions on social media?
+- No
+
+5. What features do you like best about social media?
+- Sharing content, easy access to news
+
+6. How does social media affect your mental health?
+- Neutral / Minor impact
+
+7. Do you feel that social media has had a positive or negative impact on society?
+- Mixed impact
+
+### Answer the following questions about your experience watching TV shows and movies.
+1. How often do you watch TV shows or movies?
+- Daily
+
+2. Do you prefer live TV or recorded programming?
+- Recorded programming
+
+3. Are there specific genres of TV shows or movies you enjoy watching?
+- Yes, Drama & Romance
+
+4. Does watching TV or movies affect your sleep at all?
+- Minimal effect
+
+5. Do you believe TV and movie content is getting better or worse over time?
+- Getting better
+
+### Your preferences regarding potential romantic partners
+1. How important is good health compared to other qualities when evaluating a romantic partner?
+   - 1 point
+
+2. How kind do you need your potential romantic partner to be?
+   - 2 points
+
+3. How attractive do you find it necessary for your potential romantic partner to be?
+   - 2 points
+
+4. Would you require your potential romantic partner to have a strong religious background?
+   - 0 points
+
+5. How important are good financial prospects for your potential romantic partner?
+   - 2 points
+
+6. How essential is your potential romantic partner's age to you?
+   - 1 point
+----------
+;16
+The task requires me to base my answers solely on the provided respondent profile. Given the profile, here are the scores I'd assign to each of the listed qualities for this respondent:
+
+1. **Good Health or Not**: Not Very Important
+2. **Kind or Not**: More Important
+3. **Physically Attractive or Not**: More Important
+4. **Religious or Not**: More Important
+5. **Good Financial Prospects or Not**: Not Very Important
+6. **Correct Age for You or Not**: More Important
+
+Justification:
+- **Good Health or Not**: As the respondent is dating, kindness and physical attractiveness are likely to play significant roles in their preferences for a partner. Good health might not rank as high unless it becomes an issue that affects compatibility.
+- **Kind or Not**: Given the context of being in a relationship, kindness is crucial for maintaining a harmonious partnership. It aligns with the importance of finding someone kind as a dating preference.
+- **Physically Attractive or Not**: The preference for a physically attractive partner is directly mentioned in the respondent profile, making this factor highly relevant.
+- **Religious or Not**: Being religiously inclined herself, religion could be a significant aspect of her character compatibility criteria, making it relatively important.
+- **Good Financial Prospects or Not**: Since she's in a dating scenario rather than professional partnerships, financial prospects might not be as critical a criterion for her current life stage and situation.
+- **Correct Age for You or Not**: Given the emphasis on dating and personal compatibility, age can be seen as a significant factor, especially since she's young and potentially looking for a partner around her own age group.

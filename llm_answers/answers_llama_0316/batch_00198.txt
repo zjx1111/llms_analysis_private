@@ -1,0 +1,179 @@
+;1
+assistant
+
+10
+5
+15
+2
+8
+0
+
+(Note: The numbers represent how important I find each quality when evaluating someone as a long-term, romantic partner. I allocated my 30 points accordingly.)
+----------
+;2
+assistant
+
+20 - Kind or Not
+5 - Good Health or Not
+3 - Physically Attractive or Not
+1 - Religious or Not
+1 - Good Financial Prospects or Not
+0 - Correct Age for You or Not
+----------
+;3
+assistant
+
+25 - Good Health or Not
+15 - Kind or Not
+5 - Physically Attractive or Not
+3 - Religious or Not
+1 - Good Financial Prospects or Not
+1 - Correct Age for You or Not
+----------
+;4
+10
+9
+8
+4
+6
+7
+
+(Note: I've rated the importance of each quality on a scale of 1-10, with higher ratings indicating greater importance.)
+----------
+;5
+assistant
+
+20
+9
+10
+0
+5
+11
+12
+15
+----------
+;6
+assistant
+
+15
+14
+10
+2
+6
+4
+
+(Note: I've answered the questions according to the RESPONDENT_PROFILE provided)
+----------
+;7
+assistant
+
+10 - Good Health or Not
+5 - Physically Attractive or Not
+4 - Good Financial Prospects or Not
+3 - Correct Age for You or Not
+8 - Kind or Not
+----------
+;8
+assistant
+
+Kind or Not: 15 points
+Physically Attractive or Not: 6 points
+Good Health or Not: 5 points
+Correct Age for You or Not: 3 points
+Good Financial Prospects or Not: 1 point
+Religious or Not: 0 points
+----------
+;9
+assistant
+
+1. Kind or Not: 10
+2. Physically Attractive or Not: 5
+3. Good Health or Not: 6
+4. Religious or Not: 0
+5. Good Financial Prospects or Not: 4
+6. Correct Age for You or Not: 5
+----------
+;10
+assistant
+
+Kind or Not: 10
+Physically Attractive or Not: 5
+Good Health or Not: 8
+Correct Age for You or Not: 3
+Religious or Not: 2
+Good Financial Prospects or Not: 2
+----------
+;11
+assistant
+
+20
+10
+15
+0
+5
+10
+
+(Note: I answered based on the RESPONDENT_PROFILE)
+----------
+;12
+assistant
+
+7
+Kind or Not
+8
+Good Health or Not
+5
+Physically Attractive or Not
+4
+Correct Age for You or Not
+3
+Good Financial Prospects or Not
+2
+Religious or Not
+----------
+;13
+assistant
+
+20 - Good Health or Not
+15 - Kind or Not
+5 - Physically Attractive or Not
+----------
+;14
+assistant
+
+20
+25
+10
+0
+15
+5
+
+(Note: The numbers represent the importance rating for each quality, out of a possible 30 points.)
+----------
+;15
+assistant
+
+15
+10
+12
+2
+6
+5
+
+(Note: I've allocated the 30 points across the options as follows:
+
+* Good Health: 15 (very important)
+* Kind: 10 (important)
+* Physically Attractive: 12 (somewhat important)
+* Religious: 2 (not very important)
+* Good Financial Prospects: 6 (somewhat important)
+* Correct Age: 5 (not very important))
+----------
+;16
+assistant
+
+10 - Kind or Not
+9 - Good Health or Not
+6 - Good Financial Prospects or Not
+4 - Physically Attractive or Not
+1 - Correct Age for You or Not

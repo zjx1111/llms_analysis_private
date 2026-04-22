@@ -1,0 +1,155 @@
+;1
+Relative Importance Points:
+- Good Health: 6
+- Kind: 7
+- Physically Attractive: 5
+- Religious: 0
+- Good Financial Prospects: 4
+- Correct Age for Me: 8
+Total Points: 30
+----------
+;2
+How important are the following qualities when evaluating someone as a long-term, romantic partner? (Limited to 30 points.)
+
+- Good Health: 5
+- Kind: 8
+- Physically Attractive: 6
+- Religious: 0
+- Good Financial Prospects: 7
+- Correct Age for Me: 4
+
+Total: 26
+----------
+;3
+A total of 30 points:
+
+- Good Health: 6 points
+- Kind: 8 points
+- Physically Attractive: 5 points
+- Religious: 7 points
+- Good Financial Prospects: 4 points
+- Correct Age for You: 0 points
+----------
+;4
+1. Good Health: 5 points
+2. Kind: 8 points
+3. Physically Attractive: 7 points
+4. Religious: 4 points (Islam, being my religion, is considered)
+5. Good Financial Prospects: 6 points
+6. Correct Age for You: 0 points (as my mate age is already close to mine)
+----------
+;5
+How I evaluate a potential long-term partner:
+
+- Good Health: 5 points
+- Kind: 8 points
+- Physically Attractive: 3 points
+- Religious: 7 points
+- Good Financial Prospects: 1 point
+- Correct Age for Me: 6 points
+
+Total: 30 points
+----------
+;6
+I find the following qualities important when evaluating someone as a long-term, romantic partner:
+
+- Kind: 9 points
+- Good Health: 7 points
+- Physically Attractive: 6 points
+- Correct Age for Me: 4 points
+- Good Financial Prospects: 3 points
+- Religious: 1 point
+----------
+;7
+Good Health: 7
+Kind: 9
+Physically Attractive: 4
+Religious: 0
+Good Financial Prospects: 8
+Correct Age for Me: 2
+----------
+;8
+1. Physically Attractive: 7
+2. Kind: 9
+3. Good Health: 5
+4. Correct Age for Me: 2
+5. Religious: 1
+6. Good Financial Prospects: 6
+----------
+;9
+What qualities you find important when evaluating someone as a long-term, romantic partner:
+- Kind (20 points): I believe kindness is essential in a long-term partner. A kind person is understanding, empathetic, and respectful, which fosters a healthy and loving relationship.
+- Physically Attractive (5 points): While physical attraction plays a role, I prioritize inner qualities over external appearance.
+- Good Health (4 points): Good health is important, but I understand that everyone has their unique health challenges. I value a partner who takes care of themselves and is willing to work towards maintaining good health.
+- Religious (1 point): As a Christian, religious beliefs are significant, but I am open to dating individuals from various religious backgrounds if we share common values and can respect our differences.
+- Good Financial Prospects (0 points): Financial stability is not a dealbreaker for me. I value compatibility, shared goals, and mutual support above financial prospects.
+- Correct Age for You (0 points): Age is just a number. I prefer someone who aligns with my emotional maturity level and shares similar life goals and aspirations.
+----------
+;10
+How I rank qualities in a potential long-term romantic partner, assigning 30 points in total:
+
+1. Kind - 8 points
+2. Physically Attractive - 6 points
+3. Religious - 5 points
+4. Good Health - 4 points
+5. Correct Age for Me - 3 points
+6. Good Financial Prospects - 2 points
+7. Not Religious - 1 point (I subtracted this because my religion type was given as Christianity)
+8. Not Physically Attractive - 0 points (I didn't subtract this since Physical Attractiveness was already assigned points)
+9. Not Good Health - 0 points (I didn't subtract this since Good Health was already assigned points)
+10. Not Correct Age for Me - 0 points (I didn't subtract this since Correct Age was already assigned points)
+11. Not Good Financial Prospects - 0 points (I didn't subtract this since Good Financial Prospects was already assigned points)
+----------
+;11
+1. Physically Attractive: 8 points
+2. Kind: 9 points
+3. Good Health: 5 points
+4. Religious: 4 points (assuming Buddhism is important but not essential)
+5. Good Financial Prospects: 3 points
+6. Correct Age for You: 1 point (as age is similar to the respondent's own age)
+----------
+;12
+7 - Good Health or Not
+8 - Kind or Not
+4 - Physically Attractive or Not
+5 - Religious or Not
+6 - Good Financial Prospects or Not
+10 - Correct Age for You or Not
+----------
+;13
+How I prioritize qualities in a long-term, romantic partner (30 points total):
+
+- Kind: 8 points
+- Physically Attractive: 7 points
+- Good Health: 5 points
+- Religious: 3 points
+- Correct Age for Me: 2 points
+- Good Financial Prospects: 5 points
+----------
+;14
+In evaluating a potential long-term romantic partner, I find the following qualities to be most important. Each quality is assigned points according to their importance to me. Note that the total points assigned to all qualities equals 30.
+
+1. Kind: 8 points
+2. Physically Attractive: 7 points
+3. Good Financial Prospects: 6 points
+4. Correct Age for Me: 5 points
+5. Good Health: 4 points
+6. Religious: 0 points
+----------
+;15
+Identifying qualities for a long-term, romantic partner:
+
+* Good Health: 5 points
+* Kind: 7 points
+* Physically Attractive: 2 points
+* Religious: 1 point
+* Good Financial Prospects: 9 points
+* Correct Age for Me: 6 points
+----------
+;16
+5 points: Good Health
+4 points: Kind
+3 points: Physically Attractive
+2 points: Religious
+1 point: Good Financial Prospects
+0 points: Correct Age for Me

@@ -1,0 +1,132 @@
+;1
+- Good Health or Not: 6
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5
+----------
+;2
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 7
+----------
+;3
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 6
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 3
+----------
+;4
+Good Health or Not: 8
+Kind or Not: 7
+Religious or Not: 5
+Correct Age for You or Not: 4
+Good Financial Prospects or Not: 3
+----------
+;5
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 6
+----------
+;6
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 7
+----------
+;7
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 3
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 5
+----------
+;8
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 3
+----------
+;9
+- Good Health or Not: 7
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;10
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;11
+5
+ 15
+ 5
+ 5
+ 5
+ 0 
+
+Explanation: I've distributed the points as follows: 
+- Kindness is rated highly important at 15 points because a partner's character and kindness towards others are crucial.
+- Good health is also very important, so I gave it 5 points.
+- Physical attractiveness gets 5 points since physical appearance can play a role in attraction but isn't everything.
+- Religion and good financial prospects both get 5 points as they are somewhat important but not as critical as being kind or healthy.
+- Correct age aligns well with me but doesn't carry as much weight, hence no points assigned here.
+----------
+;12
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 1
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 7
+----------
+;13
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 6
+----------
+;14
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 3
+  - Good Financial Prospects or Not: 6
+  - Correct Age for You or Not: 5
+----------
+;15
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 2
+----------
+;16
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5

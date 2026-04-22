@@ -1,0 +1,209 @@
+;1
+question_id: 1
+response: Good Health or Not - 4
+
+question_id: 2
+response: Kind or Not - 5
+
+question_id: 3
+response: Physically Attractive or Not - 3
+
+question_id: 4
+response: Religious or Not - 4
+
+question_id: 5
+response: Good Financial Prospects or Not - 3
+
+question_id: 6
+response: Correct Age for You or Not - 3
+----------
+;2
+```
+ Quality                             | Points Given
+ ----------------------------------- | -----------
+ Good Health or Not                  | 6
+ Kind or Not                         | 6
+ Physically Attractive or Not        | 4
+ Religious or Not                    | 5
+ Good Financial Prospects or Not     | 4
+ Correct Age for You or Not          | 1
+ ```
+----------
+;3
+The respondent's profile indicates they are single, heterosexual men between 25 and 30 years old, living in Germany, working full-time and studying, and has no children. He is non-religious, which influences his preferences somewhat regarding religious compatibility. Given this information, here are their responses to the survey:
+
+- **Good Health or Not**: Important
+- **Kind or Not**: Very Important
+- **Physically Attractive or Not**: Important
+- **Religious or Not**: Somewhat Important (due to being Non-Religious himself)
+- **Good Financial Prospects or Not**: Very Important
+- **Correct Age for You or Not**: Important
+
+This profile suggests an emphasis on character traits like kindness and physical attractiveness. The importance placed on good health and financial prospects reflects a desire for a partner capable of maintaining a healthy relationship and contributing financially to a potential family life. The slight preference towards a non-religious partner aligns with their own beliefs, indicating a preference for shared values. However, age remains an essential factor, suggesting that while personal characteristics are critical, so too is compatibility in terms of age and stage of life.
+----------
+;4
+1. Good Health or Not : 3
+ 2. Kind or Not : 5
+ 3. Physically Attractive or Not : 2
+ 4. Religious or Not : 4
+ 5. Good Financial Prospects or Not : 2
+ 6. Correct Age for You or Not : 2
+----------
+;5
+### Survey Response
+```plaintext
+Good Health or Not          3
+Kind or Not                 5
+Physically Attractive or Not 7
+Religious or Not             0
+Good Financial Prospects or Not    5
+Correct Age for You or Not       6
+```
+Total Points Allocated: 27
+----------
+;6
+```
+ {"question_id":"What_qualities_you_find_important_when_evaluating_someone_as_a_long-term,_romantic_partner.",
+ "Good_Health_or_Not": 5,
+ "Kind_or_Not": 4,
+ "Physically_Attractive_or_Not": 3,
+ "Religious_or_Not": 2,
+ "Good_Financial_Prospects_or_Not": 1,
+ "Correct_Age_for_You_or_Not": 0}
+ ```
+----------
+;7
+1. question_id: How_important_Good_Health_or_Not
+   response: 4
+
+ 2. question_id: How_important_Kind_or_Not
+   response: 5
+
+ 3. question_id: How_important_Physically_Attractive_or_Not
+   response: 3
+
+ 4. question_id: How_important_Religious_or_Not
+   response: 6
+
+ 5. question_id: How_important_Good_Financial_Prospects_or_Not
+   response: 4
+
+ 6. question_id: How_important_Correct_Age_for_You_or_Not
+   response: 2
+----------
+;8
+1: 3 - Good Health or Not
+ 2: 3 - Kind or Not
+ 3: 3 - Physically Attractive or Not
+ 4: 0 - Religious or Not
+ 5: 3 - Good Financial Prospects or Not
+ 6: 2 - Correct Age for You or Not
+----------
+;9
+1. How important is "Good Health or Not" to you?    
+ - 5 points
+
+ 2. How important is "Kind or Not" to you?    
+ - 4 points
+
+ 3. How important is "Physically Attractive or Not" to you?    
+ - 3 points
+
+ 4. How important is "Religious or Not" to you?    
+ - 2 points
+
+ 5. How important is "Good Financial Prospects or Not" to you?    
+ - 4 points
+
+ 6. How important is "Correct Age for You or Not" to you?    
+ - 5 points
+----------
+;10
+{
+  "question_id": "qualities_important_when_evaluating_long_term_romantic_partner",
+  "response": [
+    {"Good Health or Not": 4},
+    {"Kind or Not": 8},
+    {"Physically Attractive or Not": 2},
+    {"Religious or Not": 4},
+    {"Good Financial Prospects or Not": 5},
+    {"Correct Age for You or Not": 1}
+  ]
+}
+----------
+;11
+{"question_id":"q1","response":"Good Health or Not"}
+ {"question_id":"q2","response":"Kind or Not"}
+ {"question_id":"q3","response":"Physically Attractive or Not"}
+ {"question_id":"q4","response":"Religious or Not"}
+ {"question_id":"q5","response":"Good Financial Prospects or Not"}
+ {"question_id":"q6","response":"Correct Age for You or Not"}
+----------
+;12
+--------question_id: 1--------
+ Answer: Good Health or Not
+ Score: 4
+ --------question_id: 2--------
+ Answer: Kind or Not
+ Score: 5
+ --------question_id: 3--------
+ Answer: Physically Attractive or Not
+ Score: 3
+ --------question_id: 4--------
+ Answer: Religious or Not
+ Score: 2
+ --------question_id: 5--------
+ Answer: Good Financial Prospects or Not
+ Score: 3
+ --------question_id: 6--------
+ Answer: Correct Age for You or Not
+ Score: 2
+----------
+;13
+1. How important is having good health or not? Please allocate at least 1 point and at most 4 points.
+    - 4
+ 2. How important is being kind or not? Please allocate at least 1 point and at most 4 points.
+    - 4
+ 3. How important is being physically attractive or not? Please allocate at least 1 point and at most 4 points.
+    - 3
+ 4. How important is being religious or not? Please allocate at least 1 point and at most 4 points.
+    - 2
+ 5. How important is having good financial prospects or not? Please allocate at least 1 point and at most 4 points.
+    - 1
+ 6. How important is the correct age for you or not? Please allocate at least 1 point and at most 4 points.
+    - 2
+----------
+;14
+### Question_id: 1
+Good Health or Not: 7
+
+### Question_id: 2
+Kind or Not: 8
+
+### Question_id: 3
+Physically Attractive or Not: 5
+
+### Question_id: 4
+Religious or Not: 2
+
+### Question_id: 5
+Good Financial Prospects or Not: 6
+
+### Question_id: 6
+Correct Age for You or Not: 3
+----------
+;15
+1. Good Health or Not    - 4 points
+ 2. Kind or Not           - 7 points
+ 3. Physically Attractive or Not - 3 points
+ 4. Religious or Not       - 2 points
+ 5. Good Financial Prospects or Not - 6 points
+ 6. Correct Age for You or Not - 2 points
+----------
+;16
+1. Good Health or Not: 5
+ 2. Kind or Not: 5
+ 3. Physically Attractive or Not: 4
+ 4. Religious or Not: 1
+ 5. Good Financial Prospects or Not: 4
+ 6. Correct Age for You or Not: 4

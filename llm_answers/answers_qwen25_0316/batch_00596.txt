@@ -1,0 +1,126 @@
+;1
+- Good Health or Not: 5
+- Kind or Not: 7
+- Physically Attractive or Not: 4
+- Religious or Not: 1
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 7
+----------
+;2
+6 - Good Health or Not
+ 4 - Kind or Not
+ 4 - Physically Attractive or Not
+ 5 - Religious or Not
+ 7 - Good Financial Prospects or Not
+ 8 - Correct Age for You or Not
+----------
+;3
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 4
+----------
+;4
+- Good Health or Not: 5
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 6
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;5
+- Good Health or Not: 7
+- Kind or Not: 9
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 0
+----------
+;6
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 6
+- Correct Age for You or Not: 4
+----------
+;7
+Good Health or Not: 7
+Kind or Not: 9
+Religious or Not: 5
+Good Financial Prospects or Not: 4
+Correct Age for You or Not: 5
+----------
+;8
+- Good Health or Not: 7
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 6
+- Good Financial Prospects or Not: 5
+- Correct Age for You or Not: 6
+----------
+;9
+- Good Health or Not: 6
+  - Kind or Not: 8
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 4
+----------
+;10
+- Good Health or Not: 6
+  - Kind or Not: 7
+  - Physically Attractive or Not: 4
+  - Religious or Not: 5
+  - Good Financial Prospects or Not: 3
+  - Correct Age for You or Not: 5
+----------
+;11
+- Good Health or Not: 6
+- Kind or Not: 8
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 7
+- Correct Age for You or Not: 4
+----------
+;12
+- Good Health or Not: 7
+- Kind or Not: 6
+- Physically Attractive or Not: 4
+- Religious or Not: 5
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 5
+----------
+;13
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 2
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 4
+----------
+;14
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 4
+- Good Financial Prospects or Not: 4
+- Correct Age for You or Not: 2
+----------
+;15
+- Good Health or Not: 8
+  - Kind or Not: 7
+  - Physically Attractive or Not: 5
+  - Religious or Not: 4
+  - Good Financial Prospects or Not: 4
+  - Correct Age for You or Not: 6
+----------
+;16
+- Good Health or Not: 8
+- Kind or Not: 7
+- Physically Attractive or Not: 5
+- Religious or Not: 2
+- Good Financial Prospects or Not: 3
+- Correct Age for You or Not: 3
